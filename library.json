@@ -12668,6 +12668,217 @@
       "notes": "",
       "energy": "medium",
       "instrumental": true
+    },
+    {
+      "id": "sfx/ambience/sailing-ship-at-sea-ambience-loop",
+      "type": "sfx",
+      "file": "sfx/ambience/sailing-ship-at-sea-ambience-loop.mp3",
+      "category": "ambience",
+      "tags": [
+        "ship",
+        "sailing",
+        "ocean",
+        "creak",
+        "waves",
+        "wind",
+        "loop",
+        "historical"
+      ],
+      "duration_s": 20.0,
+      "prompt": "wooden sailing ship at sea ambience loop, creaking hull timbers and rigging, waves splashing against the bow, wind in canvas sails",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/explosions/black-powder-cannon-blast-distant-sea",
+      "type": "sfx",
+      "file": "sfx/explosions/black-powder-cannon-blast-distant-sea.mp3",
+      "category": "explosions",
+      "tags": [
+        "cannon",
+        "black-powder",
+        "blast",
+        "distant",
+        "sea",
+        "historical"
+      ],
+      "duration_s": 3.0,
+      "prompt": "single old black powder cannon blast, distant, across open water",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/weather/storm-at-sea-ambience-loop",
+      "type": "sfx",
+      "file": "sfx/weather/storm-at-sea-ambience-loop.mp3",
+      "category": "weather",
+      "tags": [
+        "storm",
+        "sea",
+        "wind",
+        "rain",
+        "thunder",
+        "waves",
+        "loop"
+      ],
+      "duration_s": 20.0,
+      "prompt": "violent storm at sea, howling wind, heavy rain, crashing waves and thunder, ambience loop",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/factory-steam-whistle-blast",
+      "type": "sfx",
+      "file": "sfx/machines/factory-steam-whistle-blast.mp3",
+      "category": "machines",
+      "tags": [
+        "factory",
+        "whistle",
+        "steam",
+        "shift",
+        "industrial",
+        "1900s"
+      ],
+      "duration_s": 4.0,
+      "prompt": "old factory steam whistle blast, long loud shift whistle",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/textile-loom-machinery-clatter-loop",
+      "type": "sfx",
+      "file": "sfx/machines/textile-loom-machinery-clatter-loop.mp3",
+      "category": "machines",
+      "tags": [
+        "loom",
+        "textile",
+        "factory",
+        "machinery",
+        "clatter",
+        "industrial",
+        "loop"
+      ],
+      "duration_s": 20.0,
+      "prompt": "loud industrial textile loom machinery clattering, rhythmic, factory floor ambience loop",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/antique-time-clock-punch",
+      "type": "sfx",
+      "file": "sfx/machines/antique-time-clock-punch.mp3",
+      "category": "machines",
+      "tags": [
+        "time-clock",
+        "punch",
+        "card",
+        "bell",
+        "office",
+        "factory",
+        "vintage"
+      ],
+      "duration_s": 2.0,
+      "prompt": "antique mechanical time clock punch, card stamped with a heavy clunk and bell ding",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/steam-hiss-pipe-short",
+      "type": "sfx",
+      "file": "sfx/machines/steam-hiss-pipe-short.mp3",
+      "category": "machines",
+      "tags": [
+        "steam",
+        "hiss",
+        "pipe",
+        "release",
+        "industrial"
+      ],
+      "duration_s": 2.0,
+      "prompt": "short steam hiss release from a pipe",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui-cartoon/cartoon-stomach-growl",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/cartoon-stomach-growl.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "stomach",
+        "growl",
+        "hungry",
+        "cartoon",
+        "comedic"
+      ],
+      "duration_s": 2.5,
+      "prompt": "cartoon stomach growl, long gurgling rumble",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/wooden-hull-running-aground",
+      "type": "sfx",
+      "file": "sfx/impacts/wooden-hull-running-aground.mp3",
+      "category": "impacts",
+      "tags": [
+        "ship",
+        "hull",
+        "wood",
+        "grind",
+        "aground",
+        "crash",
+        "scrape"
+      ],
+      "duration_s": 4.0,
+      "prompt": "grinding wooden hull running aground on a reef, crunch and scrape",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
     }
   ]
 }

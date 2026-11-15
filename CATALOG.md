@@ -229,6 +229,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ambience | `sfx/ambience/medieval-village-ambience-loop.mp3` | 15.0s | medieval, village, ambience, rooster, morning, loop |
 | sfx | ambience | `sfx/ambience/mountain-wind-howl-loop.mp3` | 20.0s | wind, mountain, howling, gusts, snow, cold, ambience, loop |
 | sfx | ambience | `sfx/ambience/night-crickets-ambience-loop.mp3` | 15.0s | night, crickets, ambience, calm, loop, dogs |
+| sfx | ambience | `sfx/ambience/sailing-ship-at-sea-ambience-loop.mp3` | 20.0s | ship, sailing, ocean, creak, waves, wind, loop, historical |
 | sfx | ambience | `sfx/ambience/seagulls-calling.mp3` | 6.0s | seagull, gulls, birds, beach, coast |
 | sfx | ambience | `sfx/ambience/station-interior-hum-loop.mp3` | 20.0s | room-tone, hum, ventilation, interior, station, ambience, loop |
 | sfx | ambience | `sfx/ambience/underwater-ambience.mp3` | 15.0s | underwater, ocean, bubbles, ambience, loop |
@@ -263,6 +264,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | crowds | `sfx/crowds/sitcom-audience-laugh.mp3` | 4.0s | laugh, laughter, sitcom, audience, crowd, comedy, funny |
 | sfx | crowds | `sfx/crowds/sitcom-audience-laughter.mp3` | 4.0s | laugh, laughter, sitcom, audience, crowd, comedy, reaction, funny |
 | sfx | crowds | `sfx/crowds/small-crowd-shocked-gasp.mp3` | 1.5s | crowd, gasp, shock, breath, reaction, group |
+| sfx | explosions | `sfx/explosions/black-powder-cannon-blast-distant-sea.mp3` | 3.0s | cannon, black-powder, blast, distant, sea, historical |
 | sfx | explosions | `sfx/explosions/boom.mp3` | 3.0s | explosion, boom, sub-bass, nuclear, huge |
 | sfx | explosions | `sfx/explosions/distant-artillery-barrage.mp3` | 6.0s | artillery, barrage, distant, rumble, war, ww1, booms |
 | sfx | explosions | `sfx/explosions/distant-blast-underground-rumble.mp3` | 7.0s | explosion, nuclear, rumble, shaking, debris, bunker, underground |
@@ -365,7 +367,9 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/trailer-impact-sub-boom.mp3` | 3.0s | trailer, impact, sub, boom |
 | sfx | impacts | `sfx/impacts/two-note-brand-sting.mp3` | 1.5s | brand, sting, logo, two-note, signature, synth-bass, bell, verdict, stinger |
 | sfx | impacts | `sfx/impacts/vault-door-slam-bolts.mp3` | 5.0s | vault, door, blast-door, bunker, slam, bolts, metal, lock |
+| sfx | impacts | `sfx/impacts/wooden-hull-running-aground.mp3` | 4.0s | ship, hull, wood, grind, aground, crash, scrape |
 | sfx | impacts | `sfx/impacts/wooden-plank-snap-fall.mp3` | 2.5s | wood, plank, snap, crack, break, fall, bridge, chasm |
+| sfx | machines | `sfx/machines/antique-time-clock-punch.mp3` | 2.0s | time-clock, punch, card, bell, office, factory, vintage |
 | sfx | machines | `sfx/machines/bunker-ventilation-hum.mp3` | 20.0s | ventilation, fan, hum, bunker, air, underground, loop, ambience |
 | sfx | machines | `sfx/machines/casino-slot-lever-reels-spin.mp3` | 3.0s | slot-machine, casino, lever, reels, spin, gambling, jackpot |
 | sfx | machines | `sfx/machines/clock-tick-loop.mp3` | 6.0s | clock, tick, timer, countdown, loop, tension |
@@ -373,6 +377,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/crt-tv-power-on-static.mp3` | 2.0s | tv, crt, static, power-on, whine, television |
 | sfx | machines | `sfx/machines/dialup-modem-handshake.mp3` | 6.0s | dial-up, modem, internet, 1990s, 2000s, retro, screech, computer |
 | sfx | machines | `sfx/machines/drone-hover-buzz.mp3` | 6.0s | drone, quadcopter, propeller, buzz, hover, loop, surveillance |
+| sfx | machines | `sfx/machines/factory-steam-whistle-blast.mp3` | 4.0s | factory, whistle, steam, shift, industrial, 1900s |
 | sfx | machines | `sfx/machines/fax-machine-printing.mp3` | 5.0s | fax, office, printer, paper, machine, beeps, retro |
 | sfx | machines | `sfx/machines/gas-generator-running-loop.mp3` | 8.0s | generator, engine, petrol, running, loop, power, backup |
 | sfx | machines | `sfx/machines/gas-valve-hiss.mp3` | 3.0s | gas, valve, hiss, leak, pipe, steady |
@@ -382,7 +387,9 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/power-grid-shutdown.mp3` | 4.0s | power, shutdown, blackout, hum, wind-down, electric, grid, lights-out |
 | sfx | machines | `sfx/machines/sewing-machine-burst.mp3` | 2.0s | sewing-machine, stitching, factory, garment, fashion, textile, fast |
 | sfx | machines | `sfx/machines/slot-reels-spin-stop.mp3` | 3.0s | slot-machine, reels, spin, clunk, casino, gambling |
+| sfx | machines | `sfx/machines/steam-hiss-pipe-short.mp3` | 2.0s | steam, hiss, pipe, release, industrial |
 | sfx | machines | `sfx/machines/steel-cable-tension-creak.mp3` | 3.0s | cable, steel, creak, groan, metal, elevator, shaft, tension |
+| sfx | machines | `sfx/machines/textile-loom-machinery-clatter-loop.mp3` | 20.0s | loom, textile, factory, machinery, clatter, industrial, loop |
 | sfx | machines | `sfx/machines/typewriter-line-bell.mp3` | 3.0s | typewriter, typing, keys, carriage-return, bell, vintage |
 | sfx | magic | `sfx/magic/angelic-choir-ahh-hit.mp3` | 2.5s | choir, ahh, angelic, heavenly, vocal, positive, reveal |
 | sfx | magic | `sfx/magic/angelic-choir-ahh-stinger.mp3` | 2.5s | choir, ahh, angelic, heavenly, stinger, positive, verdict |
@@ -452,6 +459,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui-cartoon | `sfx/ui-cartoon/cartoon-smoke-poof.mp3` | 1.2s | poof, smoke, vanish, disappear, cartoon, puff |
 | sfx | ui-cartoon | `sfx/ui-cartoon/cartoon-spring-boing.mp3` | 1.0s | boing, spring, cartoon, pop-up, comedy |
 | sfx | ui-cartoon | `sfx/ui-cartoon/cartoon-spring-boing-short.mp3` | 1.2s | boing, spring, cartoon, comedic, bounce, clown |
+| sfx | ui-cartoon | `sfx/ui-cartoon/cartoon-stomach-growl.mp3` | 2.5s | stomach, growl, hungry, cartoon, comedic |
 | sfx | ui-cartoon | `sfx/ui-cartoon/cartoon-straw-slurp.mp3` | 1.5s | slurp, straw, drink, cartoon, comedic, wet |
 | sfx | ui-cartoon | `sfx/ui-cartoon/cash-register-ching.mp3` | 1.5s | cash-register, cha-ching, money, price, comedic |
 | sfx | ui-cartoon | `sfx/ui-cartoon/chiptune-blip-select.mp3` | 0.7s | 8-bit, chiptune, blip, select, menu, retro, video-game, ui, square-wave |
@@ -525,3 +533,4 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | weapons | `sfx/weapons/machine-gun-burst-vintage.mp3` | 2.0s | machine-gun, gun, burst, gunfire, war, vintage, ww1, military, rapid-fire |
 | sfx | weather | `sfx/weather/polar-blizzard-wind-loop.mp3` | 22.0s | wind, blizzard, polar, antarctic, ambience, loop, snow |
 | sfx | weather | `sfx/weather/rain-on-mud-loop.mp3` | 12.0s | rain, mud, puddles, dripping, loop, ambience |
+| sfx | weather | `sfx/weather/storm-at-sea-ambience-loop.mp3` | 20.0s | storm, sea, wind, rain, thunder, waves, loop |
