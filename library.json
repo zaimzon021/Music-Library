@@ -11777,6 +11777,540 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/machines/power-grid-shutdown",
+      "type": "sfx",
+      "file": "sfx/machines/power-grid-shutdown.mp3",
+      "category": "machines",
+      "tags": [
+        "power",
+        "shutdown",
+        "blackout",
+        "hum",
+        "wind-down",
+        "electric",
+        "grid",
+        "lights-out"
+      ],
+      "duration_s": 4.0,
+      "prompt": "electrical power failure, big transformer hum winding down to silence with a final heavy relay clunk",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/light-switch-click",
+      "type": "sfx",
+      "file": "sfx/foley/light-switch-click.mp3",
+      "category": "foley",
+      "tags": [
+        "light-switch",
+        "click",
+        "switch",
+        "lights",
+        "off",
+        "on"
+      ],
+      "duration_s": 0.5,
+      "prompt": "single plastic wall light switch click, clean, close mic",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/gas-generator-running-loop",
+      "type": "sfx",
+      "file": "sfx/machines/gas-generator-running-loop.mp3",
+      "category": "machines",
+      "tags": [
+        "generator",
+        "engine",
+        "petrol",
+        "running",
+        "loop",
+        "power",
+        "backup"
+      ],
+      "duration_s": 8.0,
+      "prompt": "small portable gasoline generator starting with pull cord then running steady, loopable",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/hammer-on-anvil",
+      "type": "sfx",
+      "file": "sfx/foley/hammer-on-anvil.mp3",
+      "category": "foley",
+      "tags": [
+        "hammer",
+        "anvil",
+        "blacksmith",
+        "metal",
+        "strike",
+        "forge",
+        "building"
+      ],
+      "duration_s": 2.0,
+      "prompt": "blacksmith hammer striking an anvil three times, metallic ring",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/axe-chopping-wood",
+      "type": "sfx",
+      "file": "sfx/foley/axe-chopping-wood.mp3",
+      "category": "foley",
+      "tags": [
+        "axe",
+        "chop",
+        "wood",
+        "log",
+        "split",
+        "lumber"
+      ],
+      "duration_s": 2.0,
+      "prompt": "axe chopping into a wooden log twice, solid thunk and split",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/hand-saw-wood",
+      "type": "sfx",
+      "file": "sfx/foley/hand-saw-wood.mp3",
+      "category": "foley",
+      "tags": [
+        "saw",
+        "sawing",
+        "wood",
+        "plank",
+        "carpentry",
+        "building"
+      ],
+      "duration_s": 3.0,
+      "prompt": "hand saw sawing through a wooden plank, four strokes",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui-cartoon/cartoon-boing",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/cartoon-boing.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "boing",
+        "spring",
+        "bounce",
+        "cartoon",
+        "comedic"
+      ],
+      "duration_s": 0.8,
+      "prompt": "cartoon spring boing bounce, comedic, short",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/shopping-cart-rattle",
+      "type": "sfx",
+      "file": "sfx/foley/shopping-cart-rattle.mp3",
+      "category": "foley",
+      "tags": [
+        "shopping-cart",
+        "trolley",
+        "supermarket",
+        "rattle",
+        "rolling",
+        "store"
+      ],
+      "duration_s": 3.0,
+      "prompt": "empty metal supermarket shopping cart rolling and rattling across a tiled floor",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/can-opener-crank",
+      "type": "sfx",
+      "file": "sfx/foley/can-opener-crank.mp3",
+      "category": "foley",
+      "tags": [
+        "can",
+        "tin",
+        "can-opener",
+        "crank",
+        "food",
+        "kitchen"
+      ],
+      "duration_s": 2.5,
+      "prompt": "manual can opener cranking open a tin can, metallic clicks and lid pop",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/marker-scribble",
+      "type": "sfx",
+      "file": "sfx/foley/marker-scribble.mp3",
+      "category": "foley",
+      "tags": [
+        "marker",
+        "pen",
+        "scribble",
+        "drawing",
+        "paper",
+        "sketch",
+        "writing"
+      ],
+      "duration_s": 1.5,
+      "prompt": "felt marker pen quickly scribbling and drawing on paper",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/wolf-howl-distant",
+      "type": "sfx",
+      "file": "sfx/creatures/wolf-howl-distant.mp3",
+      "category": "creatures",
+      "tags": [
+        "wolf",
+        "howl",
+        "night",
+        "distant",
+        "lonely",
+        "wild"
+      ],
+      "duration_s": 4.0,
+      "prompt": "single lone wolf howling in the distance at night, echo",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/radio/radio-static-tuning",
+      "type": "sfx",
+      "file": "sfx/radio/radio-static-tuning.mp3",
+      "category": "radio",
+      "tags": [
+        "radio",
+        "static",
+        "tuning",
+        "dial",
+        "hiss",
+        "empty",
+        "signal"
+      ],
+      "duration_s": 4.0,
+      "prompt": "old radio dial tuning through empty static channels, hiss and crackle, no voices",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/stomach-growl",
+      "type": "sfx",
+      "file": "sfx/foley/stomach-growl.mp3",
+      "category": "foley",
+      "tags": [
+        "stomach",
+        "growl",
+        "hungry",
+        "rumble",
+        "comedic",
+        "belly"
+      ],
+      "duration_s": 2.0,
+      "prompt": "loud hungry stomach growl rumble, comedic",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/toaster-pop",
+      "type": "sfx",
+      "file": "sfx/foley/toaster-pop.mp3",
+      "category": "foley",
+      "tags": [
+        "toaster",
+        "pop",
+        "toast",
+        "kitchen",
+        "spring",
+        "ding"
+      ],
+      "duration_s": 1.5,
+      "prompt": "toaster popping up toast, spring clunk and ding",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/control-room-alarm-beeping",
+      "type": "sfx",
+      "file": "sfx/machines/control-room-alarm-beeping.mp3",
+      "category": "machines",
+      "tags": [
+        "alarm",
+        "beeping",
+        "warning",
+        "control-room",
+        "industrial",
+        "power-plant"
+      ],
+      "duration_s": 3.0,
+      "prompt": "industrial control room warning alarm beeping repeatedly, electronic",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/bicycle-bell",
+      "type": "sfx",
+      "file": "sfx/vehicles/bicycle-bell.mp3",
+      "category": "vehicles",
+      "tags": [
+        "bicycle",
+        "bike",
+        "bell",
+        "ring",
+        "cheerful"
+      ],
+      "duration_s": 1.0,
+      "prompt": "bicycle bell ringing twice, bright ring",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/goat-bleat",
+      "type": "sfx",
+      "file": "sfx/creatures/goat-bleat.mp3",
+      "category": "creatures",
+      "tags": [
+        "goat",
+        "bleat",
+        "farm",
+        "animal",
+        "comedic"
+      ],
+      "duration_s": 1.5,
+      "prompt": "single goat bleating, comedic",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui-cartoon/number-counter-rolling",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/number-counter-rolling.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "counter",
+        "ticking",
+        "rolling",
+        "numbers",
+        "scoreboard",
+        "tally",
+        "ui"
+      ],
+      "duration_s": 2.0,
+      "prompt": "fast mechanical number counter rolling and ticking, like a scoreboard or slot machine, ends with a click",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "music/comedic-documentary/quirky-synth-marimba-explainer-a",
+      "type": "music",
+      "file": "music/comedic-documentary/quirky-synth-marimba-explainer-a.mp3",
+      "category": "comedic-documentary",
+      "tags": [
+        "quirky",
+        "playful",
+        "synth",
+        "marimba",
+        "explainer",
+        "curious",
+        "what-if",
+        "science",
+        "bouncy",
+        "narration-bed"
+      ],
+      "duration_s": 184.5,
+      "prompt": "quirky playful analog synth and marimba explainer bed, bouncy and curious, light electronic percussion, plucky bass, whimsical science what-if mood, steady medium tempo, instrumental, intro build climax",
+      "generator": "elevenlabs-music via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/comedic-documentary/quirky-synth-marimba-explainer-b",
+      "type": "music",
+      "file": "music/comedic-documentary/quirky-synth-marimba-explainer-b.mp3",
+      "category": "comedic-documentary",
+      "tags": [
+        "quirky",
+        "playful",
+        "synth",
+        "marimba",
+        "explainer",
+        "curious",
+        "what-if",
+        "science",
+        "bouncy",
+        "narration-bed"
+      ],
+      "duration_s": 183.9,
+      "prompt": "quirky playful analog synth and marimba explainer bed, bouncy and curious, light electronic percussion, plucky bass, whimsical science what-if mood, steady medium tempo, instrumental, intro build climax",
+      "generator": "elevenlabs-music via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/tragic-dramatic/lonely-empty-world-ambient-a",
+      "type": "music",
+      "file": "music/tragic-dramatic/lonely-empty-world-ambient-a.mp3",
+      "category": "tragic-dramatic",
+      "tags": [
+        "lonely",
+        "empty",
+        "post-apocalyptic",
+        "ambient",
+        "piano",
+        "reverb-guitar",
+        "melancholic",
+        "beautiful",
+        "isolation",
+        "narration-bed"
+      ],
+      "duration_s": 234.0,
+      "prompt": "lonely post-apocalyptic empty city ambient, sparse felt piano, distant reverb guitar, soft airy pads, melancholic and beautiful, slow build to an emotional swell, instrumental",
+      "generator": "elevenlabs-music via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/tragic-dramatic/lonely-empty-world-ambient-b",
+      "type": "music",
+      "file": "music/tragic-dramatic/lonely-empty-world-ambient-b.mp3",
+      "category": "tragic-dramatic",
+      "tags": [
+        "lonely",
+        "empty",
+        "post-apocalyptic",
+        "ambient",
+        "piano",
+        "reverb-guitar",
+        "melancholic",
+        "beautiful",
+        "isolation",
+        "narration-bed"
+      ],
+      "duration_s": 254.0,
+      "prompt": "lonely post-apocalyptic empty city ambient, sparse felt piano, distant reverb guitar, soft airy pads, melancholic and beautiful, slow build to an emotional swell, instrumental",
+      "generator": "elevenlabs-music via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
     }
   ]
 }
