@@ -250,9 +250,11 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | creatures | `sfx/creatures/smug-man-chuckle.mp3` | 1.5s | chuckle, laugh, smug, man, villain, voice, mischievous |
 | sfx | creatures | `sfx/creatures/snake-hiss.mp3` | 2.0s | snake, hiss, serpent, danger, creepy |
 | sfx | creatures | `sfx/creatures/wolf-howl-distant.mp3` | 4.0s | wolf, howl, night, distant, lonely, wild |
+| sfx | crowds | `sfx/crowds/classroom-oooh-tease.mp3` | 2.5s | oooh, crowd, students, classroom, tease, reaction, surprise |
 | sfx | crowds | `sfx/crowds/crowd-cheer-applause.mp3` | 4.0s | crowd, cheer, applause, celebration, outdoor |
 | sfx | crowds | `sfx/crowds/crowd-panic-screaming.mp3` | 15.0s | crowd, screaming, panic, running, chaos, disaster |
 | sfx | crowds | `sfx/crowds/press-crowd-camera-flashes.mp3` | 6.0s | crowd, reporters, press, camera, shutter, flash, murmur |
+| sfx | crowds | `sfx/crowds/sitcom-audience-laugh.mp3` | 4.0s | laugh, laughter, sitcom, audience, crowd, comedy, funny |
 | sfx | crowds | `sfx/crowds/sitcom-audience-laughter.mp3` | 4.0s | laugh, laughter, sitcom, audience, crowd, comedy, reaction, funny |
 | sfx | crowds | `sfx/crowds/small-crowd-shocked-gasp.mp3` | 1.5s | crowd, gasp, shock, breath, reaction, group |
 | sfx | explosions | `sfx/explosions/boom.mp3` | 3.0s | explosion, boom, sub-bass, nuclear, huge |
@@ -344,6 +346,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/impact.mp3` | 1.2s | impact, hit, metal, heavy, stinger |
 | sfx | impacts | `sfx/impacts/latex-balloon-pop.mp3` | 1.0s | balloon, pop, burst, latex |
 | sfx | impacts | `sfx/impacts/mechanical-net-launch-thunk.mp3` | 1.5s | mechanical, launch, thunk, net, whip, spring |
+| sfx | impacts | `sfx/impacts/meme-bass-boom-thud.mp3` | 1.5s | meme, boom, bass, thud, reveal, comedic, vine-boom |
 | sfx | impacts | `sfx/impacts/meme-vine-boom.mp3` | 1.5s | vine-boom, meme, boom, bass, stinger, comedic, emphasis |
 | sfx | impacts | `sfx/impacts/metallic-title-boom.mp3` | 3.0s | metallic, title, boom |
 | sfx | impacts | `sfx/impacts/phone-screen-glass-crack.mp3` | 1.0s | glass, crack, phone, screen, break, sharp |
@@ -449,6 +452,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui-cartoon | `sfx/ui-cartoon/fail-piano-lose-sting.mp3` | 2.5s | fail, piano, lose, sting, comedic, descending, sad, game-over |
 | sfx | ui-cartoon | `sfx/ui-cartoon/fail-piano-lose-sting-alt.mp3` | 2.5s | fail, piano, lose, sting, comedic, game-over, descending |
 | sfx | ui-cartoon | `sfx/ui-cartoon/game-show-wrong-buzzer.mp3` | 1.0s | buzzer, wrong, error, fail, game-show, incorrect |
+| sfx | ui-cartoon | `sfx/ui-cartoon/game-show-wrong-buzzer.mp3` | 1.2s | buzzer, wrong, answer, game-show, fail, error, quiz |
 | sfx | ui-cartoon | `sfx/ui-cartoon/magic-shimmer-sparkle.mp3` | 1.5s | magic, shimmer, sparkle, whimsical, wizard |
 | sfx | ui-cartoon | `sfx/ui-cartoon/number-counter-rolling.mp3` | 2.0s | counter, ticking, rolling, numbers, scoreboard, tally, ui |
 | sfx | ui-cartoon | `sfx/ui-cartoon/pop.mp3` | 0.5s | pop, cartoon, ui, light, comedic |
