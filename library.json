@@ -12399,6 +12399,155 @@
       "added": "2026-11-17",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/memes/vine-boom",
+      "type": "sfx",
+      "file": "sfx/memes/vine-boom.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "boom",
+        "vine",
+        "reveal"
+      ],
+      "duration_s": 1.3,
+      "prompt": "Vine boom meme sound",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/bruh",
+      "type": "sfx",
+      "file": "sfx/memes/bruh.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "bruh",
+        "voice",
+        "reaction"
+      ],
+      "duration_s": 5.1,
+      "prompt": "Bruh meme voice",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/emotional-damage",
+      "type": "sfx",
+      "file": "sfx/memes/emotional-damage.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "voice",
+        "roast",
+        "damage"
+      ],
+      "duration_s": 3.4,
+      "prompt": "Emotional damage meme voice (Steven He)",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/taco-bell-bong",
+      "type": "sfx",
+      "file": "sfx/memes/taco-bell-bong.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "bong",
+        "reveal"
+      ],
+      "duration_s": 2.0,
+      "prompt": "Taco Bell bong meme",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/metal-pipe-clang",
+      "type": "sfx",
+      "file": "sfx/memes/metal-pipe-clang.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "clang",
+        "fail"
+      ],
+      "duration_s": 2.8,
+      "prompt": "Metal pipe falling clang meme",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/anime-wow",
+      "type": "sfx",
+      "file": "sfx/memes/anime-wow.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "wow",
+        "anime",
+        "impressed"
+      ],
+      "duration_s": 4.2,
+      "prompt": "Anime wow meme",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/huh-cat",
+      "type": "sfx",
+      "file": "sfx/memes/huh-cat.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "huh",
+        "confused",
+        "cat"
+      ],
+      "duration_s": 0.3,
+      "prompt": "Huh cat meme",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/rizz",
+      "type": "sfx",
+      "file": "sfx/memes/rizz.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "rizz",
+        "sparkle"
+      ],
+      "duration_s": 1.9,
+      "prompt": "Rizz meme sound",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

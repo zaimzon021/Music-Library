@@ -384,6 +384,14 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | magic | `sfx/magic/full-choir-divine-swell.mp3` | 5.0s | choir, swell, divine, epic, climax, reveal |
 | sfx | magic | `sfx/magic/heavenly-choir-ahh-stinger.mp3` | 2.5s | choir, ahh, angelic, heavenly, win, positive, stinger, reveal |
 | sfx | magic | `sfx/magic/magical-shimmer-swell.mp3` | 5.0s | shimmer, chimes, sparkle, magical, wonder, ethereal, swell, reveal |
+| sfx | memes | `sfx/memes/anime-wow.mp3` | 4.2s | meme, wow, anime, impressed |
+| sfx | memes | `sfx/memes/bruh.mp3` | 5.1s | meme, bruh, voice, reaction |
+| sfx | memes | `sfx/memes/emotional-damage.mp3` | 3.4s | meme, voice, roast, damage |
+| sfx | memes | `sfx/memes/huh-cat.mp3` | 0.3s | meme, huh, confused, cat |
+| sfx | memes | `sfx/memes/metal-pipe-clang.mp3` | 2.8s | meme, clang, fail |
+| sfx | memes | `sfx/memes/rizz.mp3` | 1.9s | meme, rizz, sparkle |
+| sfx | memes | `sfx/memes/taco-bell-bong.mp3` | 2.0s | meme, bong, reveal |
+| sfx | memes | `sfx/memes/vine-boom.mp3` | 1.3s | meme, boom, vine, reveal |
 | sfx | police | `sfx/police/handcuffs-ratchet-click.mp3` | 2.0s | handcuffs, metal, click, ratchet, arrest |
 | sfx | police | `sfx/police/police-dog-barking.mp3` | 3.0s | dog, k9, bark, police, outdoors |
 | sfx | police | `sfx/police/police-pa-feedback-click.mp3` | 1.5s | police, pa, loudspeaker, feedback, click |
