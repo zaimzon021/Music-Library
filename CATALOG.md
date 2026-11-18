@@ -124,6 +124,12 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | lofi | `music/lofi/italian-touch-lofi-rhodes-mandolin-b.mp3` | 189.6s | lofi, chill, hip-hop, rhodes, mandolin, nylon-guitar, vinyl, warm, hopeful, explainer, vlog, background, 85bpm |
 | music | mech-industrial | `music/mech-industrial/industrial-mech-stomp-a.mp3` | 195.3s | mech, robot, industrial, synth, metallic, heroic |
 | music | mech-industrial | `music/mech-industrial/industrial-mech-stomp-b.mp3` | 204.5s | mech, robot, industrial, synth, metallic, heroic |
+| music | meme-comedy | `music/meme-comedy/goofy-ukulele-whistle-a.mp3` | 164.4s | meme, ukulele, whistle, goofy, happy, claps, glockenspiel |
+| music | meme-comedy | `music/meme-comedy/goofy-ukulele-whistle-b.mp3` | 146.0s | meme, ukulele, whistle, goofy, happy, claps, glockenspiel |
+| music | meme-comedy | `music/meme-comedy/sad-violin-melodrama-a.mp3` | 204.9s | meme, sad, violin, melodrama, comedic, emotional |
+| music | meme-comedy | `music/meme-comedy/sad-violin-melodrama-b.mp3` | 193.6s | meme, sad, violin, melodrama, comedic, emotional |
+| music | meme-comedy | `music/meme-comedy/sneaky-bassoon-pizzicato-mischief-a.mp3` | 136.9s | meme, comedy, sneaky, bassoon, pizzicato, cartoon, playful |
+| music | meme-comedy | `music/meme-comedy/sneaky-bassoon-pizzicato-mischief-b.mp3` | 124.1s | meme, comedy, sneaky, bassoon, pizzicato, cartoon, playful |
 | music | military-disaster | `music/military-disaster/military-siren-disaster-a.mp3` | 193.6s | military, snare, sirens, disaster, explosions, action |
 | music | military-disaster | `music/military-disaster/military-siren-disaster-b.mp3` | 194.8s | military, snare, sirens, disaster, explosions, action |
 | music | military-disaster | `music/military-disaster/ww1-solemn-strings-elegy-a.mp3` | 204.6s | ww1, elegy, strings, snare, brass, somber, documentary, war |

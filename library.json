@@ -12548,6 +12548,148 @@
       "added": "2026-11-18",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "music/meme-comedy/sneaky-bassoon-pizzicato-mischief-a",
+      "type": "music",
+      "file": "music/meme-comedy/sneaky-bassoon-pizzicato-mischief-a.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "comedy",
+        "sneaky",
+        "bassoon",
+        "pizzicato",
+        "cartoon",
+        "playful"
+      ],
+      "duration_s": 136.9,
+      "prompt": "funny sneaky meme comedy music, bouncy bassoon and pizzicato strings, tiptoe cartoon mischief",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/sneaky-bassoon-pizzicato-mischief-b",
+      "type": "music",
+      "file": "music/meme-comedy/sneaky-bassoon-pizzicato-mischief-b.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "comedy",
+        "sneaky",
+        "bassoon",
+        "pizzicato",
+        "cartoon",
+        "playful"
+      ],
+      "duration_s": 124.1,
+      "prompt": "funny sneaky meme comedy music, bouncy bassoon and pizzicato strings, tiptoe cartoon mischief",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/sad-violin-melodrama-a",
+      "type": "music",
+      "file": "music/meme-comedy/sad-violin-melodrama-a.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "sad",
+        "violin",
+        "melodrama",
+        "comedic",
+        "emotional"
+      ],
+      "duration_s": 204.9,
+      "prompt": "over-the-top sad violin solo, comedic melodrama, meme sad moment",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/sad-violin-melodrama-b",
+      "type": "music",
+      "file": "music/meme-comedy/sad-violin-melodrama-b.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "sad",
+        "violin",
+        "melodrama",
+        "comedic",
+        "emotional"
+      ],
+      "duration_s": 193.6,
+      "prompt": "over-the-top sad violin solo, comedic melodrama, meme sad moment",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/goofy-ukulele-whistle-a",
+      "type": "music",
+      "file": "music/meme-comedy/goofy-ukulele-whistle-a.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "ukulele",
+        "whistle",
+        "goofy",
+        "happy",
+        "claps",
+        "glockenspiel"
+      ],
+      "duration_s": 164.4,
+      "prompt": "quirky ukulele and whistling, happy goofy meme background, light claps and glockenspiel",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/goofy-ukulele-whistle-b",
+      "type": "music",
+      "file": "music/meme-comedy/goofy-ukulele-whistle-b.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "ukulele",
+        "whistle",
+        "goofy",
+        "happy",
+        "claps",
+        "glockenspiel"
+      ],
+      "duration_s": 146.0,
+      "prompt": "quirky ukulele and whistling, happy goofy meme background, light claps and glockenspiel",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
     }
   ]
 }
