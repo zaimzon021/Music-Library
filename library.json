@@ -9940,6 +9940,57 @@
       "notes": "",
       "energy": "high",
       "instrumental": true
+    },
+    {
+      "id": "sfx/ui/text-message-sent-swoosh",
+      "type": "sfx",
+      "file": "sfx/ui/text-message-sent-swoosh.mp3",
+      "category": "ui",
+      "tags": [
+        "text",
+        "message",
+        "sent",
+        "swoosh",
+        "whoosh",
+        "imessage",
+        "phone",
+        "ui",
+        "chat"
+      ],
+      "duration_s": 0.7,
+      "prompt": "short soft text message sent swoosh, airy quick upward whoosh, clean smartphone UI sound, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "textstory-shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "textstory days 41-48"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/meme-bass-boom-reveal",
+      "type": "sfx",
+      "file": "sfx/impacts/meme-bass-boom-reveal.mp3",
+      "category": "impacts",
+      "tags": [
+        "meme",
+        "bass",
+        "boom",
+        "thud",
+        "reveal",
+        "comedic",
+        "vine-boom",
+        "impact"
+      ],
+      "duration_s": 1.5,
+      "prompt": "deep punchy meme bass boom hit with short reverb tail, comedic dramatic reveal thud",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "textstory-shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "textstory days 41-48"
+      ],
+      "notes": ""
     }
   ]
 }
