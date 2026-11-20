@@ -64,6 +64,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | epic-cinematic | `music/epic-cinematic/divine-dark-choir-final-boss-b.mp3` | 254.5s | choir, divine, sacred, organ, strings, soprano, dark, final-boss, godlike, epic, climax |
 | music | epic-cinematic | `music/epic-cinematic/escalating-size-build-a.mp3` | 203.7s | escalating, build, drums, brass, colossal, comparison |
 | music | epic-cinematic | `music/epic-cinematic/escalating-size-build-b.mp3` | 210.0s | escalating, build, drums, brass, colossal, comparison |
+| music | epic-cinematic | `music/epic-cinematic/gothic-villain-anthem-organ-choir-a.mp3` | 197.0s | villain, gothic, pipe-organ, choir, orchestra, menacing, waltz, war-drums, evil, climax |
+| music | epic-cinematic | `music/epic-cinematic/gothic-villain-anthem-organ-choir-b.mp3` | 217.7s | villain, gothic, pipe-organ, choir, orchestra, menacing, waltz, war-drums, evil, climax |
 | music | epic-cinematic | `music/epic-cinematic/highway-chase-hybrid-drums-a.mp3` | 194.8s | chase, action, taiko, electronic-drums, bass-ostinato, distorted, relentless, 140bpm |
 | music | epic-cinematic | `music/epic-cinematic/highway-chase-hybrid-drums-b.mp3` | 194.1s | chase, action, taiko, electronic-drums, bass-ostinato, distorted, relentless, 140bpm |
 | music | epic-cinematic | `music/epic-cinematic/kaiju-trailer-taiko-brass-a.mp3` | 179.6s | epic, trailer, taiko, brass, suspense, heroic, drops |

@@ -9882,6 +9882,64 @@
       "notes": "",
       "energy": "medium",
       "instrumental": true
+    },
+    {
+      "id": "music/epic-cinematic/gothic-villain-anthem-organ-choir-a",
+      "type": "music",
+      "file": "music/epic-cinematic/gothic-villain-anthem-organ-choir-a.mp3",
+      "category": "epic-cinematic",
+      "tags": [
+        "villain",
+        "gothic",
+        "pipe-organ",
+        "choir",
+        "orchestra",
+        "menacing",
+        "waltz",
+        "war-drums",
+        "evil",
+        "climax"
+      ],
+      "duration_s": 197.0,
+      "prompt": "Sinister villain anthem: gothic orchestra with pipe organ, dark choir chants, staccato strings, pounding war drums, menacing waltz feel, theatrical mad-genius energy, slow ominous intro, relentless build, explosive triumphant evil climax",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "aura-ranked",
+      "added": "2026-11-20",
+      "used_in": [
+        "aura-ranked #11 spider-man villains"
+      ],
+      "notes": "",
+      "energy": "high",
+      "instrumental": true
+    },
+    {
+      "id": "music/epic-cinematic/gothic-villain-anthem-organ-choir-b",
+      "type": "music",
+      "file": "music/epic-cinematic/gothic-villain-anthem-organ-choir-b.mp3",
+      "category": "epic-cinematic",
+      "tags": [
+        "villain",
+        "gothic",
+        "pipe-organ",
+        "choir",
+        "orchestra",
+        "menacing",
+        "waltz",
+        "war-drums",
+        "evil",
+        "climax"
+      ],
+      "duration_s": 217.7,
+      "prompt": "Sinister villain anthem: gothic orchestra with pipe organ, dark choir chants, staccato strings, pounding war drums, menacing waltz feel, theatrical mad-genius energy, slow ominous intro, relentless build, explosive triumphant evil climax",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "aura-ranked",
+      "added": "2026-11-20",
+      "used_in": [
+        "aura-ranked #11 spider-man villains"
+      ],
+      "notes": "",
+      "energy": "high",
+      "instrumental": true
     }
   ]
 }
