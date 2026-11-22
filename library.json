@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -11124,6 +11124,104 @@
       "generator": "ElevenLabs SFX v3 via AI33",
       "added_by": "Historias Oscuras ES",
       "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/bubblegum-bubble-pop",
+      "type": "sfx",
+      "file": "sfx/foley/bubblegum-bubble-pop.mp3",
+      "category": "foley",
+      "tags": [
+        "bubblegum",
+        "pop",
+        "wet",
+        "snap"
+      ],
+      "duration_s": 1.0,
+      "prompt": "realistic bubblegum bubble popping, wet sticky snap, close-up",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/latex-balloon-pop",
+      "type": "sfx",
+      "file": "sfx/impacts/latex-balloon-pop.mp3",
+      "category": "impacts",
+      "tags": [
+        "balloon",
+        "pop",
+        "burst",
+        "latex"
+      ],
+      "duration_s": 1.0,
+      "prompt": "latex balloon bursting loudly, sharp realistic pop with short room tail",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/transitions/dart-flyby-zip",
+      "type": "sfx",
+      "file": "sfx/transitions/dart-flyby-zip.mp3",
+      "category": "transitions",
+      "tags": [
+        "dart",
+        "flyby",
+        "zip",
+        "whiz",
+        "projectile"
+      ],
+      "duration_s": 1.0,
+      "prompt": "small dart whizzing past the microphone at high speed, short airy fly-by zip",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/fire-ring-flythrough-whoosh",
+      "type": "sfx",
+      "file": "sfx/foley/fire-ring-flythrough-whoosh.mp3",
+      "category": "foley",
+      "tags": [
+        "fire",
+        "whoosh",
+        "flame",
+        "ring",
+        "crackle"
+      ],
+      "duration_s": 2.0,
+      "prompt": "roaring fire whoosh as camera flies through a ring of flames, burst of flame and crackle",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/dart-hit-cork-thunk",
+      "type": "sfx",
+      "file": "sfx/impacts/dart-hit-cork-thunk.mp3",
+      "category": "impacts",
+      "tags": [
+        "dart",
+        "thunk",
+        "target",
+        "cork",
+        "hit"
+      ],
+      "duration_s": 1.2,
+      "prompt": "steel-tipped dart hitting a cork dartboard target, solid tight thunk with slight wobble vibration",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
       "used_in": [],
       "notes": ""
     }
