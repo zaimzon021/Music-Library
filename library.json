@@ -11280,6 +11280,481 @@
       "notes": "",
       "energy": "medium",
       "instrumental": true
+    },
+    {
+      "id": "music/lofi/corporate-lofi-rhodes-explainer-bed-a",
+      "type": "music",
+      "file": "music/lofi/corporate-lofi-rhodes-explainer-bed-a.mp3",
+      "category": "lofi",
+      "tags": [
+        "lofi",
+        "corporate",
+        "business",
+        "finance",
+        "explainer",
+        "documentary",
+        "narration-bed",
+        "rhodes",
+        "marimba",
+        "sub-bass",
+        "calm",
+        "curious",
+        "118bpm"
+      ],
+      "duration_s": 196.9,
+      "prompt": "Soft corporate lo-fi business documentary narration bed, warm Rhodes electric piano chords, muted marimba plucks, deep round sub-bass, soft dusty kick and shaker, steady 118 BPM, calm and curious, unobtrusive under voice-over, gentle intro, slow build, warm climax, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Full-length instrumental cue with intro, build and climax; sits well as a constant bed ~24 dB under voice.",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "music/lofi/corporate-lofi-rhodes-explainer-bed-b",
+      "type": "music",
+      "file": "music/lofi/corporate-lofi-rhodes-explainer-bed-b.mp3",
+      "category": "lofi",
+      "tags": [
+        "lofi",
+        "corporate",
+        "business",
+        "finance",
+        "explainer",
+        "documentary",
+        "narration-bed",
+        "rhodes",
+        "marimba",
+        "sub-bass",
+        "calm",
+        "curious",
+        "118bpm"
+      ],
+      "duration_s": 203.2,
+      "prompt": "Soft corporate lo-fi business documentary narration bed, warm Rhodes electric piano chords, muted marimba plucks, deep round sub-bass, soft dusty kick and shaker, steady 118 BPM, calm and curious, unobtrusive under voice-over, gentle intro, slow build, warm climax, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Full-length instrumental cue with intro, build and climax; sits well as a constant bed ~24 dB under voice.",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "music/dark-electronic/dark-tech-finance-pulse-bed-a",
+      "type": "music",
+      "file": "music/dark-electronic/dark-tech-finance-pulse-bed-a.mp3",
+      "category": "dark-electronic",
+      "tags": [
+        "dark",
+        "minimal",
+        "tech",
+        "finance",
+        "business",
+        "documentary",
+        "narration-bed",
+        "sub-bass",
+        "four-on-the-floor",
+        "ticking",
+        "uneasy",
+        "tension",
+        "124bpm"
+      ],
+      "duration_s": 220.1,
+      "prompt": "Dark minimal tech-finance documentary underscore, deep sub-bass pulse, muted four-on-the-floor kick at 124 BPM, ticking hi-hats, sparse detuned synth stabs, uneasy but controlled, slow build to a tense climax, narration bed, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Full-length instrumental cue with intro, build and climax; sits well as a constant bed ~24 dB under voice.",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/dark-electronic/dark-tech-finance-pulse-bed-b",
+      "type": "music",
+      "file": "music/dark-electronic/dark-tech-finance-pulse-bed-b.mp3",
+      "category": "dark-electronic",
+      "tags": [
+        "dark",
+        "minimal",
+        "tech",
+        "finance",
+        "business",
+        "documentary",
+        "narration-bed",
+        "sub-bass",
+        "four-on-the-floor",
+        "ticking",
+        "uneasy",
+        "tension",
+        "124bpm"
+      ],
+      "duration_s": 209.6,
+      "prompt": "Dark minimal tech-finance documentary underscore, deep sub-bass pulse, muted four-on-the-floor kick at 124 BPM, ticking hi-hats, sparse detuned synth stabs, uneasy but controlled, slow build to a tense climax, narration bed, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Full-length instrumental cue with intro, build and climax; sits well as a constant bed ~24 dB under voice.",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/foley/paper-clipping-slap-desk-crisp",
+      "type": "sfx",
+      "file": "sfx/foley/paper-clipping-slap-desk-crisp.mp3",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "slap",
+        "clipping",
+        "newspaper",
+        "desk",
+        "crisp",
+        "dry",
+        "collage",
+        "cutout"
+      ],
+      "duration_s": 0.4,
+      "prompt": "Single crisp paper newspaper clipping slapped flat onto a wooden desk, dry close-up slap, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/paper-stack-slap-heavy",
+      "type": "sfx",
+      "file": "sfx/foley/paper-stack-slap-heavy.mp3",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "slap",
+        "documents",
+        "stack",
+        "desk",
+        "thick",
+        "heavy",
+        "collage"
+      ],
+      "duration_s": 0.6,
+      "prompt": "Heavy stack of paper documents slapped down onto a wooden desk, single thick paper slap, dry, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/paper-cutout-slap-light",
+      "type": "sfx",
+      "file": "sfx/foley/paper-cutout-slap-light.mp3",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "slap",
+        "cutout",
+        "photo",
+        "corkboard",
+        "light",
+        "short",
+        "collage"
+      ],
+      "duration_s": 0.3,
+      "prompt": "Light paper photo cutout slapping onto a corkboard, single short paper slap, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/transitions/long-airy-whoosh-passby",
+      "type": "sfx",
+      "file": "sfx/transitions/long-airy-whoosh-passby.mp3",
+      "category": "transitions",
+      "tags": [
+        "whoosh",
+        "swoosh",
+        "long",
+        "airy",
+        "pass-by",
+        "smooth",
+        "transition",
+        "clean"
+      ],
+      "duration_s": 1.4,
+      "prompt": "Long smooth airy whoosh pass-by, two seconds, clean transition, no impact, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/impacts/digital-pixel-shatter",
+      "type": "sfx",
+      "file": "sfx/impacts/digital-pixel-shatter.mp3",
+      "category": "impacts",
+      "tags": [
+        "shatter",
+        "pixel",
+        "digital",
+        "glass",
+        "crystalline",
+        "particles",
+        "sparkle",
+        "disintegrate",
+        "sci-fi",
+        "ui"
+      ],
+      "duration_s": 1.5,
+      "prompt": "Digital pixel shatter, glassy crystalline break dissolving into tiny sparkling particles, sci-fi UI, single sound",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/ui-cartoon/balloon-pixel-burst-shatter",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/balloon-pixel-burst-shatter.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "balloon",
+        "burst",
+        "pop",
+        "pixel",
+        "particles",
+        "glitch",
+        "shatter",
+        "cartoon",
+        "bubble"
+      ],
+      "duration_s": 1.3,
+      "prompt": "Cartoon balloon bursting into digital pixel particles, glitchy crystalline shatter with sparkly tail",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/ui-cartoon/balloon-rubber-squeak-poke",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/balloon-rubber-squeak-poke.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "balloon",
+        "rubber",
+        "squeak",
+        "poke",
+        "stretch",
+        "cartoon",
+        "comedic"
+      ],
+      "duration_s": 1.0,
+      "prompt": "Rubber balloon squeak when poked with a finger, single stretchy squeak, comedic",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/ui-cartoon/sad-violin-sting-melodrama",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/sad-violin-sting-melodrama.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "violin",
+        "sad",
+        "sting",
+        "tearful",
+        "melodrama",
+        "comedic",
+        "descending"
+      ],
+      "duration_s": 2.5,
+      "prompt": "Short soft sad solo violin sting, one tearful descending phrase, comedic melodrama",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/costume-fabric-rip",
+      "type": "sfx",
+      "file": "sfx/foley/costume-fabric-rip.mp3",
+      "category": "foley",
+      "tags": [
+        "fabric",
+        "rip",
+        "tear",
+        "cloth",
+        "costume",
+        "quick"
+      ],
+      "duration_s": 0.8,
+      "prompt": "Cheap thin costume fabric ripping and falling away, single quick fabric rip",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/padlock-snap-shut-click",
+      "type": "sfx",
+      "file": "sfx/foley/padlock-snap-shut-click.mp3",
+      "category": "foley",
+      "tags": [
+        "padlock",
+        "lock",
+        "snap",
+        "click",
+        "metal",
+        "shut",
+        "secure"
+      ],
+      "duration_s": 0.7,
+      "prompt": "Metal padlock snapping shut, single crisp mechanical click",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/envelope-slide-under-door",
+      "type": "sfx",
+      "file": "sfx/foley/envelope-slide-under-door.mp3",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "envelope",
+        "slide",
+        "floor",
+        "door",
+        "letter",
+        "invoice"
+      ],
+      "duration_s": 1.4,
+      "prompt": "Paper envelope sliding across a wooden floor under a door, single paper slide",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/alarms/smoke-detector-chirp",
+      "type": "sfx",
+      "file": "sfx/alarms/smoke-detector-chirp.mp3",
+      "category": "alarms",
+      "tags": [
+        "smoke-alarm",
+        "smoke-detector",
+        "chirp",
+        "beep",
+        "warning",
+        "short",
+        "electronic"
+      ],
+      "duration_s": 0.2,
+      "prompt": "Single high-pitched smoke detector chirp, short electronic beep",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/impacts/cardboard-boxes-tumble-crash",
+      "type": "sfx",
+      "file": "sfx/impacts/cardboard-boxes-tumble-crash.mp3",
+      "category": "impacts",
+      "tags": [
+        "cardboard",
+        "boxes",
+        "tumble",
+        "crash",
+        "pile",
+        "fall",
+        "clutter",
+        "door-burst"
+      ],
+      "duration_s": 2.3,
+      "prompt": "Stack of cardboard boxes bursting out of a doorway and tumbling onto the floor, crash",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/water/underwater-plunge-whoosh",
+      "type": "sfx",
+      "file": "sfx/water/underwater-plunge-whoosh.mp3",
+      "category": "water",
+      "tags": [
+        "underwater",
+        "plunge",
+        "dive",
+        "splash",
+        "whoosh",
+        "bubbles",
+        "muffled",
+        "transition"
+      ],
+      "duration_s": 2.0,
+      "prompt": "Camera plunging underwater, splash into muffled underwater whoosh with bubbles",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
     }
   ]
 }

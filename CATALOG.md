@@ -52,6 +52,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | cute-family | `music/cute-family/soft-music-box-lullaby-b.mp3` | 165.3s | cute, family, lullaby, music-box, piano, soft, subtle, baby, warm |
 | music | dark-electronic | `music/dark-electronic/crime-doc-suspense-underscore-a.mp3` | 154.9s | suspense, underscore, drones, ticking, documentary, crime, tension, 90bpm |
 | music | dark-electronic | `music/dark-electronic/crime-doc-suspense-underscore-b.mp3` | 165.1s | suspense, underscore, drones, ticking, documentary, crime, tension, 90bpm |
+| music | dark-electronic | `music/dark-electronic/dark-tech-finance-pulse-bed-a.mp3` | 220.1s | dark, minimal, tech, finance, business, documentary, narration-bed, sub-bass, four-on-the-floor, ticking, uneasy, tension, 124bpm |
+| music | dark-electronic | `music/dark-electronic/dark-tech-finance-pulse-bed-b.mp3` | 209.6s | dark, minimal, tech, finance, business, documentary, narration-bed, sub-bass, four-on-the-floor, ticking, uneasy, tension, 124bpm |
 | music | dark-electronic | `music/dark-electronic/police-trailer-hook-subbass-a.mp3` | 190.0s | trailer, hook, sub-bass, ticking, tense, synth, big-hit, crime |
 | music | dark-electronic | `music/dark-electronic/police-trailer-hook-subbass-b.mp3` | 159.7s | trailer, hook, sub-bass, ticking, tense, synth, big-hit, crime |
 | music | dark-electronic | `music/dark-electronic/surveillance-synth-pulse-a.mp3` | 209.7s | surveillance, thriller, synth-bass, ticking, tension, build, reveal, drone, crime |
@@ -114,6 +116,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | horror | `music/horror/music-box-horror-trailer-b.mp3` | 166.8s | horror, trailer, music-box, stingers, dread, terrifying |
 | music | jungle-prehistoric | `music/jungle-prehistoric/prehistoric-jungle-tribal-a.mp3` | 201.8s | jungle, prehistoric, tribal-drums, ominous, primal |
 | music | jungle-prehistoric | `music/jungle-prehistoric/prehistoric-jungle-tribal-b.mp3` | 196.9s | jungle, prehistoric, tribal-drums, ominous, primal |
+| music | lofi | `music/lofi/corporate-lofi-rhodes-explainer-bed-a.mp3` | 196.9s | lofi, corporate, business, finance, explainer, documentary, narration-bed, rhodes, marimba, sub-bass, calm, curious, 118bpm |
+| music | lofi | `music/lofi/corporate-lofi-rhodes-explainer-bed-b.mp3` | 203.2s | lofi, corporate, business, finance, explainer, documentary, narration-bed, rhodes, marimba, sub-bass, calm, curious, 118bpm |
 | music | lofi | `music/lofi/italian-touch-lofi-rhodes-mandolin-a.mp3` | 194.8s | lofi, chill, hip-hop, rhodes, mandolin, nylon-guitar, vinyl, warm, hopeful, explainer, vlog, background, 85bpm |
 | music | lofi | `music/lofi/italian-touch-lofi-rhodes-mandolin-b.mp3` | 189.6s | lofi, chill, hip-hop, rhodes, mandolin, nylon-guitar, vinyl, warm, hopeful, explainer, vlog, background, 85bpm |
 | music | mech-industrial | `music/mech-industrial/industrial-mech-stomp-a.mp3` | 195.3s | mech, robot, industrial, synth, metallic, heroic |
@@ -204,6 +208,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | wonder-mystery | `music/wonder-mystery/ancient-wonder-reveal-b.mp3` | 234.8s | wonder, ancient, discovery, choir, awe, reveal |
 | sfx | alarms | `sfx/alarms/air-raid-siren-city-night.mp3` | 10.0s | siren, air-raid, civil-defense, alarm, city, night, emergency |
 | sfx | alarms | `sfx/alarms/elevator-alarm-bell-ring.mp3` | 3.0s | alarm, bell, elevator, lift, emergency, ring, electric |
+| sfx | alarms | `sfx/alarms/smoke-detector-chirp.mp3` | 0.2s | smoke-alarm, smoke-detector, chirp, beep, warning, short, electronic |
 | sfx | ambience | `sfx/ambience/beach-ambience-waves-gulls.mp3` | 20.0s | beach, waves, ocean, seagulls, chatter, summer, ambience, loop |
 | sfx | ambience | `sfx/ambience/city-street-ambience-loop.mp3` | 22.0s | city, street, traffic, crowd, murmur, ambience, loop |
 | sfx | ambience | `sfx/ambience/crowd-murmur-outdoor.mp3` | 15.0s | crowd, murmur, outdoor, ambience, loop, anxious |
@@ -259,8 +264,10 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/chalk-mark-scrape.mp3` | 1.0s | chalk, scrape, mark, line |
 | sfx | foley | `sfx/foley/chocolate-bar-snap.mp3` | 1.0s | chocolate, snap, crack, break, candy, crisp, food |
 | sfx | foley | `sfx/foley/church-bell-distant-medieval.mp3` | 5.0s | bell, church, medieval, distant, village |
+| sfx | foley | `sfx/foley/costume-fabric-rip.mp3` | 0.8s | fabric, rip, tear, cloth, costume, quick |
 | sfx | foley | `sfx/foley/crowd-cheer-joyful.mp3` | 6.0s | crowd, cheer, applause, joy, celebration, outdoor |
 | sfx | foley | `sfx/foley/door-pound-fist.mp3` | 3.0s | door, knock, pounding, fist, urgent, banging |
+| sfx | foley | `sfx/foley/envelope-slide-under-door.mp3` | 1.4s | paper, envelope, slide, floor, door, letter, invoice |
 | sfx | foley | `sfx/foley/espresso-steam-wand-hiss.mp3` | 3.0s | espresso, coffee, cafe, steam, milk-frothing, barista |
 | sfx | foley | `sfx/foley/fire-ring-flythrough-whoosh.mp3` | 2.0s | fire, whoosh, flame, ring, crackle |
 | sfx | foley | `sfx/foley/football-punt-kick-thump.mp3` | 1.0s | football, kick, punt, thump, ball, sports, leather |
@@ -282,8 +289,12 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/morning-birds-loop.mp3` | 20.0s | birds, morning, outdoors, nature, breeze, loop, ambience |
 | sfx | foley | `sfx/foley/mud-squelch.mp3` | 1.5s | mud, squelch, boot, wet, step |
 | sfx | foley | `sfx/foley/office-desk-phone-ring.mp3` | 4.0s | phone, telephone, ring, office, corded, landline, 2000s |
+| sfx | foley | `sfx/foley/padlock-snap-shut-click.mp3` | 0.7s | padlock, lock, snap, click, metal, shut, secure |
+| sfx | foley | `sfx/foley/paper-clipping-slap-desk-crisp.mp3` | 0.4s | paper, slap, clipping, newspaper, desk, crisp, dry, collage, cutout |
+| sfx | foley | `sfx/foley/paper-cutout-slap-light.mp3` | 0.3s | paper, slap, cutout, photo, corkboard, light, short, collage |
 | sfx | foley | `sfx/foley/paper-leaflets-flutter.mp3` | 4.0s | paper, leaflets, flutter, falling, flyers |
 | sfx | foley | `sfx/foley/paper-rip-in-half.mp3` | 1.0s | paper, rip, tear, document, certificate, ripping |
+| sfx | foley | `sfx/foley/paper-stack-slap-heavy.mp3` | 0.6s | paper, slap, documents, stack, desk, thick, heavy, collage |
 | sfx | foley | `sfx/foley/parcel-box-doorstep-thud.mp3` | 1.0s | parcel, package, box, cardboard, delivery, doorstep, thud, drop |
 | sfx | foley | `sfx/foley/pencil-scribble.mp3` | 2.0s | pencil, sketch, scribble, paper, writing |
 | sfx | foley | `sfx/foley/plastic-brick-snap-click.mp3` | 1.0s | plastic, toy, brick, snap, click, lego, build |
@@ -305,7 +316,9 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/wooden-chest-lid-creak.mp3` | 2.0s | chest, lid, creak, hinge, open, wood, treasure |
 | sfx | foley | `sfx/foley/wooden-chest-rattle.mp3` | 2.0s | chest, wood, lid, rattle, knock, box, something-inside |
 | sfx | impacts | `sfx/impacts/car-window-glass-smash.mp3` | 2.0s | glass, smash, shatter, window, car, break-in |
+| sfx | impacts | `sfx/impacts/cardboard-boxes-tumble-crash.mp3` | 2.3s | cardboard, boxes, tumble, crash, pile, fall, clutter, door-burst |
 | sfx | impacts | `sfx/impacts/dart-hit-cork-thunk.mp3` | 1.2s | dart, thunk, target, cork, hit |
+| sfx | impacts | `sfx/impacts/digital-pixel-shatter.mp3` | 1.5s | shatter, pixel, digital, glass, crystalline, particles, sparkle, disintegrate, sci-fi, ui |
 | sfx | impacts | `sfx/impacts/distant-single-gunshot.mp3` | 2.5s | gunshot, distant, single, echo, rural |
 | sfx | impacts | `sfx/impacts/epic-choir-orchestra-hit.mp3` | 3.5s | choir, orchestra, epic, hit, impact, sub-boom, trailer, finale, number-one |
 | sfx | impacts | `sfx/impacts/epic-full-choir-orchestra-hit.mp3` | 4.0s | choir, epic, orchestra, timpani, divine, reveal, huge, cinematic, hit |
@@ -366,6 +379,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | transitions | `sfx/transitions/dart-flyby-zip.mp3` | 1.0s | dart, flyby, zip, whiz, projectile |
 | sfx | transitions | `sfx/transitions/deep-swoosh-rumble.mp3` | 1.5s | deep, swoosh, rumble |
 | sfx | transitions | `sfx/transitions/digital-glitch-stutter.mp3` | 0.8s | digital, glitch, stutter |
+| sfx | transitions | `sfx/transitions/long-airy-whoosh-passby.mp3` | 1.4s | whoosh, swoosh, long, airy, pass-by, smooth, transition, clean |
 | sfx | transitions | `sfx/transitions/soft-ui-swipe.mp3` | 1.0s | swipe, whoosh, soft, ui, minimal, transition |
 | sfx | transitions | `sfx/transitions/storybook-page-turn-sparkle.mp3` | 1.5s | page, turn, flip, paper, storybook, sparkle, magic, shimmer, transition, fairy-tale |
 | sfx | transitions | `sfx/transitions/time-warp-whoosh.mp3` | 2.5s | time-travel, warp, whoosh, sci-fi, reverse, impact |
@@ -389,6 +403,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui | `sfx/ui/soft-ding.mp3` | 1.0s | ding, notification, soft, bright, ui |
 | sfx | ui | `sfx/ui/soft-ui-tap.mp3` | 0.5s | tap, click, soft, ui, minimal |
 | sfx | ui | `sfx/ui/tv-static-burst.mp3` | 1.5s | static, tv, crt, noise, hiss, broadcast |
+| sfx | ui-cartoon | `sfx/ui-cartoon/balloon-pixel-burst-shatter.mp3` | 1.3s | balloon, burst, pop, pixel, particles, glitch, shatter, cartoon, bubble |
+| sfx | ui-cartoon | `sfx/ui-cartoon/balloon-rubber-squeak-poke.mp3` | 1.0s | balloon, rubber, squeak, poke, stretch, cartoon, comedic |
 | sfx | ui-cartoon | `sfx/ui-cartoon/brass-win-sting.mp3` | 2.0s | win, victory, sting, brass, fanfare, positive |
 | sfx | ui-cartoon | `sfx/ui-cartoon/calculator-button-beeps.mp3` | 2.0s | calculator, beep, buttons, math, counting, electronic |
 | sfx | ui-cartoon | `sfx/ui-cartoon/cartoon-body-fall-thud.mp3` | 1.2s | thud, fall, faint, body, floor, cartoon, comedic |
@@ -416,6 +432,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui-cartoon | `sfx/ui-cartoon/pop.mp3` | 0.5s | pop, cartoon, ui, light, comedic |
 | sfx | ui-cartoon | `sfx/ui-cartoon/radar-ping.mp3` | 2.0s | radar, sonar, ping, ui, electronic, scan, hud |
 | sfx | ui-cartoon | `sfx/ui-cartoon/sad-trombone-wah-wah.mp3` | 3.0s | sad, trombone, fail, wah-wah, comedic, loser |
+| sfx | ui-cartoon | `sfx/ui-cartoon/sad-violin-sting-melodrama.mp3` | 2.5s | violin, sad, sting, tearful, melodrama, comedic, descending |
 | sfx | ui-cartoon | `sfx/ui-cartoon/score-counter-tick-up-ding.mp3` | 1.2s | counter, score, ticking, count-up, ding, game, ui, points |
 | sfx | ui-cartoon | `sfx/ui-cartoon/scratch.mp3` | 1.0s | record-scratch, vinyl, comedic, stop, twist |
 | sfx | ui-cartoon | `sfx/ui-cartoon/sleigh-bells-accent.mp3` | 1.5s | sleigh-bells, christmas, jingle, festive, accent, holiday |
@@ -462,6 +479,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | water | `sfx/water/scuba-regulator-breathing.mp3` | 6.0s | scuba, diver, regulator, breathing, bubbles, underwater |
 | sfx | water | `sfx/water/tsunami-wave-roar.mp3` | 15.0s | tsunami, wave, roar, water, rumble, disaster, approaching |
 | sfx | water | `sfx/water/underwater-ambience-bubbles.mp3` | 12.0s | underwater, ocean, ambience, bubbles, deep, muffled, loop |
+| sfx | water | `sfx/water/underwater-plunge-whoosh.mp3` | 2.0s | underwater, plunge, dive, splash, whoosh, bubbles, muffled, transition |
 | sfx | water | `sfx/water/wave-crash-impact-whiteout.mp3` | 4.0s | wave, crash, impact, water, explosion, whoosh, ending |
 | sfx | water | `sfx/water/wooden-rowboat-creak.mp3` | 2.5s | boat, rowboat, wood, creak, rocking, water |
 | sfx | weapons | `sfx/weapons/machine-gun-burst-vintage.mp3` | 2.0s | machine-gun, gun, burst, gunfire, war, vintage, ww1, military, rapid-fire |
