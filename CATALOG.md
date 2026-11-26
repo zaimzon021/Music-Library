@@ -104,6 +104,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | funk-lounge | `music/funk-lounge/vegas-lounge-swing-b.mp3` | 187.7s | las-vegas, lounge, swing, big-band, brass, finger-snaps, upright-bass, vibraphone, rat-pack, casino, glamour, comedic, documentary, narration-bed |
 | music | hip-hop | `music/hip-hop/90s-boom-bap-streetwear-swagger-a.mp3` | 196.3s | hip-hop, boom-bap, 90s, new-york, vinyl, scratches, jazzy, swagger, streetwear, instrumental |
 | music | hip-hop | `music/hip-hop/90s-boom-bap-streetwear-swagger-b.mp3` | 190.0s | hip-hop, boom-bap, 90s, new-york, vinyl, scratches, jazzy, swagger, streetwear, instrumental |
+| music | hip-hop | `music/hip-hop/villain-lofi-trap-commentary-a.mp3` | 162.5s | lofi, trap, villain, mischievous, commentary, pizzicato, bells, 808, 110bpm, youtube, background |
+| music | hip-hop | `music/hip-hop/villain-lofi-trap-commentary-b.mp3` | 146.6s | lofi, trap, villain, mischievous, commentary, pizzicato, bells, 808, 110bpm, youtube, background |
 | music | holiday-comedy | `music/holiday-comedy/xmas-elf-caper-a.mp3` | 133.9s | christmas, holiday, sleigh-bells, celesta, pizzicato, bassoon, sneaky, mischievous, comedic, playful |
 | music | holiday-comedy | `music/holiday-comedy/xmas-elf-caper-b.mp3` | 140.0s | christmas, holiday, sleigh-bells, celesta, pizzicato, bassoon, sneaky, mischievous, comedic, playful |
 | music | horror | `music/horror/jungle-creature-chase-a.mp3` | 186.9s | horror, creepy, drones, scare-hits, chase, jungle |

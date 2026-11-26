@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-11-26",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -11224,6 +11224,62 @@
       "added": "2026-11-22",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "music/hip-hop/villain-lofi-trap-commentary-a",
+      "type": "music",
+      "file": "music/hip-hop/villain-lofi-trap-commentary-a.mp3",
+      "category": "hip-hop",
+      "tags": [
+        "lofi",
+        "trap",
+        "villain",
+        "mischievous",
+        "commentary",
+        "pizzicato",
+        "bells",
+        "808",
+        "110bpm",
+        "youtube",
+        "background"
+      ],
+      "duration_s": 162.5,
+      "prompt": "mischievous villain lofi trap beat for YouTube commentary, 110 bpm, plucky pizzicato and muted synth bells, soft 808 and crisp snaps, sly playful minor key, light enough to sit under talking, instrumental, intro build climax",
+      "generator": "Suno via AI33",
+      "added_by": "villain-ranking-channel",
+      "added": "2026-11-26",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/hip-hop/villain-lofi-trap-commentary-b",
+      "type": "music",
+      "file": "music/hip-hop/villain-lofi-trap-commentary-b.mp3",
+      "category": "hip-hop",
+      "tags": [
+        "lofi",
+        "trap",
+        "villain",
+        "mischievous",
+        "commentary",
+        "pizzicato",
+        "bells",
+        "808",
+        "110bpm",
+        "youtube",
+        "background"
+      ],
+      "duration_s": 146.6,
+      "prompt": "mischievous villain lofi trap beat for YouTube commentary, 110 bpm, plucky pizzicato and muted synth bells, soft 808 and crisp snaps, sly playful minor key, light enough to sit under talking, instrumental, intro build climax",
+      "generator": "Suno via AI33",
+      "added_by": "villain-ranking-channel",
+      "added": "2026-11-26",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
     }
   ]
 }
