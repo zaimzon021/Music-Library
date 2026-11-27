@@ -406,6 +406,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/iron-portcullis-grinding-down.mp3` | 4.0s | portcullis, gate, iron, grinding, chains, castle, medieval |
 | sfx | machines | `sfx/machines/light-bulb-flicker-off.mp3` | 2.5s | light, bulb, flicker, buzz, electrical, power-out |
 | sfx | machines | `sfx/machines/milkshake-spindle-mixer-whir.mp3` | 5.0s | milkshake, mixer, blender, motor, whir, diner, 1950s, kitchen |
+| sfx | machines | `sfx/machines/mri-scanner-hum-knocking.mp3` | 6.0s | mri, scanner, hum, knocking, medical, hospital, machine, imaging |
+| sfx | machines | `sfx/machines/polygraph-chart-recorder-scratch.mp3` | 4.0s | polygraph, chart-recorder, needle, pen, scratch, paper, lie-detector, seismograph |
 | sfx | machines | `sfx/machines/power-grid-shutdown.mp3` | 4.0s | power, shutdown, blackout, hum, wind-down, electric, grid, lights-out |
 | sfx | machines | `sfx/machines/security-gate-buzzer.mp3` | 1.5s | buzzer, gate, access, security, unlock, electronic, border |
 | sfx | machines | `sfx/machines/servo-motor-whir-short.mp3` | 1.5s | servo, motor, whir, camera, pan, mechanical, cctv |

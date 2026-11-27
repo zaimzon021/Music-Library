@@ -13482,6 +13482,52 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/machines/mri-scanner-hum-knocking",
+      "type": "sfx",
+      "file": "sfx/machines/mri-scanner-hum-knocking.mp3",
+      "category": "machines",
+      "tags": [
+        "mri",
+        "scanner",
+        "hum",
+        "knocking",
+        "medical",
+        "hospital",
+        "machine",
+        "imaging"
+      ],
+      "duration_s": 6.0,
+      "prompt": "MRI scanner machine hum with rhythmic mechanical knocking pulses, medical imaging room",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/polygraph-chart-recorder-scratch",
+      "type": "sfx",
+      "file": "sfx/machines/polygraph-chart-recorder-scratch.mp3",
+      "category": "machines",
+      "tags": [
+        "polygraph",
+        "chart-recorder",
+        "needle",
+        "pen",
+        "scratch",
+        "paper",
+        "lie-detector",
+        "seismograph"
+      ],
+      "duration_s": 4.0,
+      "prompt": "analog chart recorder, polygraph pen needles scratching across moving paper roll, mechanical motor",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
