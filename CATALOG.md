@@ -299,6 +299,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/football-punt-kick-thump.mp3` | 1.0s | football, kick, punt, thump, ball, sports, leather |
 | sfx | foley | `sfx/foley/footsteps-running-concrete-stairs.mp3` | 4.0s | footsteps, running, stairs, concrete, sneakers, echo |
 | sfx | foley | `sfx/foley/gallows-rope-creak.mp3` | 3.0s | rope, creak, gallows, noose, beam, sway, eerie |
+| sfx | foley | `sfx/foley/gift-wrap-tear.mp3` | 2.0s | paper, wrapping, gift, tear, rip, christmas, unwrap |
 | sfx | foley | `sfx/foley/griddle-burger-sizzle.mp3` | 6.0s | sizzle, grill, griddle, burger, cooking, kitchen, diner, frying |
 | sfx | foley | `sfx/foley/hammer-nail-wooden-door-three-blows.mp3` | 2.5s | hammer, nail, wood, door, church, blows, knock, history |
 | sfx | foley | `sfx/foley/hammer-on-anvil.mp3` | 2.0s | hammer, anvil, blacksmith, metal, strike, forge, building |
@@ -334,6 +335,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/phone-handset-hangup.mp3` | 1.0s | phone, telephone, handset, hang-up, cradle, clunk, vintage, foley |
 | sfx | foley | `sfx/foley/phone-handset-pickup.mp3` | 1.0s | phone, telephone, handset, pickup, vintage, click, clack, foley |
 | sfx | foley | `sfx/foley/plastic-brick-snap-click.mp3` | 1.0s | plastic, toy, brick, snap, click, lego, build |
+| sfx | foley | `sfx/foley/plug-pulled-from-socket.mp3` | 1.0s | plug, socket, unplug, click, pop, electrical, power-off |
 | sfx | foley | `sfx/foley/poker-chips-clatter.mp3` | 1.5s | casino, poker, chips, clatter, gambling, table |
 | sfx | foley | `sfx/foley/quill-pen-scratch-paper.mp3` | 2.0s | quill, pen, nib, scratch, writing, paper, ledger, foley |
 | sfx | foley | `sfx/foley/rope-bridge-creak.mp3` | 3.0s | rope, bridge, creak, strain, planks, sway, tense |
@@ -411,6 +413,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/light-bulb-flicker-off.mp3` | 2.5s | light, bulb, flicker, buzz, electrical, power-out |
 | sfx | machines | `sfx/machines/milkshake-spindle-mixer-whir.mp3` | 5.0s | milkshake, mixer, blender, motor, whir, diner, 1950s, kitchen |
 | sfx | machines | `sfx/machines/mri-scanner-hum-knocking.mp3` | 6.0s | mri, scanner, hum, knocking, medical, hospital, machine, imaging |
+| sfx | machines | `sfx/machines/music-box-wind-down.mp3` | 4.0s | music-box, wind-down, slowing, stopping, melody, mechanism, toy |
 | sfx | machines | `sfx/machines/polygraph-chart-recorder-scratch.mp3` | 4.0s | polygraph, chart-recorder, needle, pen, scratch, paper, lie-detector, seismograph |
 | sfx | machines | `sfx/machines/power-grid-shutdown.mp3` | 4.0s | power, shutdown, blackout, hum, wind-down, electric, grid, lights-out |
 | sfx | machines | `sfx/machines/security-gate-buzzer.mp3` | 1.5s | buzzer, gate, access, security, unlock, electronic, border |
@@ -476,6 +479,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui | `sfx/ui/phone-vibrate-nightstand.mp3` | 2.0s | phone, vibrate, buzz, notification, text, alert |
 | sfx | ui | `sfx/ui/phone-vibrate-table-double-buzz.mp3` | 1.5s | phone, vibrate, buzz, vibration, notification, table |
 | sfx | ui | `sfx/ui/retro-monophonic-ringtone.mp3` | 3.0s | ringtone, phone, retro, monophonic, 2000s, mobile, beeps |
+| sfx | ui | `sfx/ui/smart-speaker-wake-chime.mp3` | 1.5s | chime, smart-speaker, assistant, wake, bell, soft, device |
 | sfx | ui | `sfx/ui/soft-ding.mp3` | 1.0s | ding, notification, soft, bright, ui |
 | sfx | ui | `sfx/ui/soft-ui-tap.mp3` | 0.5s | tap, click, soft, ui, minimal |
 | sfx | ui | `sfx/ui/tv-static-burst.mp3` | 1.5s | static, tv, crt, noise, hiss, broadcast |

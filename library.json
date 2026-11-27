@@ -13666,6 +13666,94 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/foley/gift-wrap-tear",
+      "type": "sfx",
+      "file": "sfx/foley/gift-wrap-tear.mp3",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "wrapping",
+        "gift",
+        "tear",
+        "rip",
+        "christmas",
+        "unwrap"
+      ],
+      "duration_s": 2.0,
+      "prompt": "wrapping paper being torn open, crisp gift paper rip, single clean tear",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui/smart-speaker-wake-chime",
+      "type": "sfx",
+      "file": "sfx/ui/smart-speaker-wake-chime.mp3",
+      "category": "ui",
+      "tags": [
+        "chime",
+        "smart-speaker",
+        "assistant",
+        "wake",
+        "bell",
+        "soft",
+        "device"
+      ],
+      "duration_s": 1.5,
+      "prompt": "soft smart speaker wake chime, gentle two-note electronic bell, warm and friendly",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/plug-pulled-from-socket",
+      "type": "sfx",
+      "file": "sfx/foley/plug-pulled-from-socket.mp3",
+      "category": "foley",
+      "tags": [
+        "plug",
+        "socket",
+        "unplug",
+        "click",
+        "pop",
+        "electrical",
+        "power-off"
+      ],
+      "duration_s": 1.0,
+      "prompt": "electrical plug pulled out of a wall socket, small plastic click and pop",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/music-box-wind-down",
+      "type": "sfx",
+      "file": "sfx/machines/music-box-wind-down.mp3",
+      "category": "machines",
+      "tags": [
+        "music-box",
+        "wind-down",
+        "slowing",
+        "stopping",
+        "melody",
+        "mechanism",
+        "toy"
+      ],
+      "duration_s": 4.0,
+      "prompt": "wind-up music box melody slowing down and stopping, mechanism winding down",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
