@@ -301,7 +301,9 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/costume-fabric-rip.mp3` | 0.8s | fabric, rip, tear, cloth, costume, quick |
 | sfx | foley | `sfx/foley/crowd-cheer-joyful.mp3` | 6.0s | crowd, cheer, applause, joy, celebration, outdoor |
 | sfx | foley | `sfx/foley/desk-drawer-close-key-lock.mp3` | 2.5s | drawer, desk, wood, close, key, lock, click |
+| sfx | foley | `sfx/foley/dominoes-toppling-chain.mp3` | 4.0s | dominoes, toppling, chain-reaction, clicks, cascade, wood |
 | sfx | foley | `sfx/foley/door-pound-fist.mp3` | 3.0s | door, knock, pounding, fist, urgent, banging |
+| sfx | foley | `sfx/foley/duct-tape-rip.mp3` | 1.5s | duct-tape, tape, rip, tear, strip, quick |
 | sfx | foley | `sfx/foley/envelope-slide-under-door.mp3` | 1.4s | paper, envelope, slide, floor, door, letter, invoice |
 | sfx | foley | `sfx/foley/espresso-steam-wand-hiss.mp3` | 3.0s | espresso, coffee, cafe, steam, milk-frothing, barista |
 | sfx | foley | `sfx/foley/fire-ring-flythrough-whoosh.mp3` | 2.0s | fire, whoosh, flame, ring, crackle |
@@ -422,6 +424,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/drone-hover-buzz.mp3` | 6.0s | drone, quadcopter, propeller, buzz, hover, loop, surveillance |
 | sfx | machines | `sfx/machines/factory-steam-whistle-blast.mp3` | 4.0s | factory, whistle, steam, shift, industrial, 1900s |
 | sfx | machines | `sfx/machines/fax-machine-printing.mp3` | 5.0s | fax, office, printer, paper, machine, beeps, retro |
+| sfx | machines | `sfx/machines/film-projector-clatter.mp3` | 4.0s | film, projector, 16mm, clatter, whir, vintage, silent-film |
 | sfx | machines | `sfx/machines/gas-generator-running-loop.mp3` | 8.0s | generator, engine, petrol, running, loop, power, backup |
 | sfx | machines | `sfx/machines/gas-valve-hiss.mp3` | 3.0s | gas, valve, hiss, leak, pipe, steady |
 | sfx | machines | `sfx/machines/heavy-emergency-button-press.mp3` | 1.5s | button, press, emergency, clunk, mechanical, industrial, control-room, click |

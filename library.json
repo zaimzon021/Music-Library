@@ -14286,6 +14286,70 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/foley/dominoes-toppling-chain",
+      "type": "sfx",
+      "file": "sfx/foley/dominoes-toppling-chain.mp3",
+      "category": "foley",
+      "tags": [
+        "dominoes",
+        "toppling",
+        "chain-reaction",
+        "clicks",
+        "cascade",
+        "wood"
+      ],
+      "duration_s": 4.0,
+      "prompt": "row of wooden dominoes toppling in a chain, rapid clicking cascade",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "finance-explainer-margin",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/film-projector-clatter",
+      "type": "sfx",
+      "file": "sfx/machines/film-projector-clatter.mp3",
+      "category": "machines",
+      "tags": [
+        "film",
+        "projector",
+        "16mm",
+        "clatter",
+        "whir",
+        "vintage",
+        "silent-film"
+      ],
+      "duration_s": 4.0,
+      "prompt": "vintage 16mm film projector running, mechanical clatter and whir",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "finance-explainer-margin",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/duct-tape-rip",
+      "type": "sfx",
+      "file": "sfx/foley/duct-tape-rip.mp3",
+      "category": "foley",
+      "tags": [
+        "duct-tape",
+        "tape",
+        "rip",
+        "tear",
+        "strip",
+        "quick"
+      ],
+      "duration_s": 1.5,
+      "prompt": "duct tape strip ripped off the roll quickly",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "finance-explainer-margin",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
