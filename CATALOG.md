@@ -466,7 +466,6 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui-cartoon | `sfx/ui-cartoon/fail-piano-lose-sting.mp3` | 2.5s | fail, piano, lose, sting, comedic, descending, sad, game-over |
 | sfx | ui-cartoon | `sfx/ui-cartoon/fail-piano-lose-sting-alt.mp3` | 2.5s | fail, piano, lose, sting, comedic, game-over, descending |
 | sfx | ui-cartoon | `sfx/ui-cartoon/game-show-wrong-buzzer.mp3` | 1.0s | buzzer, wrong, error, fail, game-show, incorrect |
-| sfx | ui-cartoon | `sfx/ui-cartoon/game-show-wrong-buzzer.mp3` | 1.2s | buzzer, wrong, answer, game-show, fail, error, quiz |
 | sfx | ui-cartoon | `sfx/ui-cartoon/magic-shimmer-sparkle.mp3` | 1.5s | magic, shimmer, sparkle, whimsical, wizard |
 | sfx | ui-cartoon | `sfx/ui-cartoon/number-counter-rolling.mp3` | 2.0s | counter, ticking, rolling, numbers, scoreboard, tally, ui |
 | sfx | ui-cartoon | `sfx/ui-cartoon/pop.mp3` | 0.5s | pop, cartoon, ui, light, comedic |

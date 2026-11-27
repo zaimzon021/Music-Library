@@ -12335,28 +12335,6 @@
       "notes": ""
     },
     {
-      "id": "sfx/ui-cartoon/game-show-wrong-buzzer",
-      "type": "sfx",
-      "file": "sfx/ui-cartoon/game-show-wrong-buzzer.mp3",
-      "category": "ui-cartoon",
-      "tags": [
-        "buzzer",
-        "wrong",
-        "answer",
-        "game-show",
-        "fail",
-        "error",
-        "quiz"
-      ],
-      "duration_s": 1.2,
-      "prompt": "game show wrong answer buzzer, short harsh double buzz",
-      "generator": "ElevenLabs SFX v3 via AI33",
-      "added_by": "Grading Shorts (savage student)",
-      "added": "2026-11-17",
-      "used_in": [],
-      "notes": ""
-    },
-    {
       "id": "sfx/crowds/sitcom-audience-laugh",
       "type": "sfx",
       "file": "sfx/crowds/sitcom-audience-laugh.mp3",
