@@ -374,6 +374,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/hammer-plastic-clonk.mp3` | 1.0s | hammer, smash, plastic, clonk, hit, heavy |
 | sfx | impacts | `sfx/impacts/hull-ice-scrape.mp3` | 5.0s | ship, hull, ice, scrape, grind, metal, groan, crack |
 | sfx | impacts | `sfx/impacts/impact.mp3` | 1.2s | impact, hit, metal, heavy, stinger |
+| sfx | impacts | `sfx/impacts/iron-chain-snap-under-tension.mp3` | 3.0s | chain, iron, snap, break, metal, crack, rattle, impact, medieval |
 | sfx | impacts | `sfx/impacts/iron-weight-drop-thud.mp3` | 2.0s | iron, weight, drop, thud, chain, heavy, machine, penalty |
 | sfx | impacts | `sfx/impacts/latex-balloon-pop.mp3` | 1.0s | balloon, pop, burst, latex |
 | sfx | impacts | `sfx/impacts/marble-column-crack.mp3` | 2.5s | marble, stone, column, crack, split, debris |
@@ -410,6 +411,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/heavy-emergency-button-press.mp3` | 1.5s | button, press, emergency, clunk, mechanical, industrial, control-room, click |
 | sfx | machines | `sfx/machines/heavy-lever-clunk.mp3` | 2.0s | lever, clunk, lock, iron, mechanical, switch, heavy |
 | sfx | machines | `sfx/machines/iron-portcullis-grinding-down.mp3` | 4.0s | portcullis, gate, iron, grinding, chains, castle, medieval |
+| sfx | machines | `sfx/machines/iron-ratchet-gear-single-click.mp3` | 1.0s | ratchet, gear, click, pawl, mechanical, iron, tick, escalation |
 | sfx | machines | `sfx/machines/light-bulb-flicker-off.mp3` | 2.5s | light, bulb, flicker, buzz, electrical, power-out |
 | sfx | machines | `sfx/machines/milkshake-spindle-mixer-whir.mp3` | 5.0s | milkshake, mixer, blender, motor, whir, diner, 1950s, kitchen |
 | sfx | machines | `sfx/machines/mri-scanner-hum-knocking.mp3` | 6.0s | mri, scanner, hum, knocking, medical, hospital, machine, imaging |

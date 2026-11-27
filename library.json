@@ -13754,6 +13754,57 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/impacts/iron-chain-snap-under-tension",
+      "type": "sfx",
+      "file": "sfx/impacts/iron-chain-snap-under-tension.mp3",
+      "category": "impacts",
+      "tags": [
+        "chain",
+        "iron",
+        "snap",
+        "break",
+        "metal",
+        "crack",
+        "rattle",
+        "impact",
+        "medieval"
+      ],
+      "duration_s": 3.0,
+      "prompt": "heavy iron chain snapping under tension, thick metal links breaking with a sharp crack and rattling fall",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO's Long View Day 21"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/iron-ratchet-gear-single-click",
+      "type": "sfx",
+      "file": "sfx/machines/iron-ratchet-gear-single-click.mp3",
+      "category": "machines",
+      "tags": [
+        "ratchet",
+        "gear",
+        "click",
+        "pawl",
+        "mechanical",
+        "iron",
+        "tick",
+        "escalation"
+      ],
+      "duration_s": 1.0,
+      "prompt": "single heavy mechanical ratchet gear click, one tooth, iron pawl",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO's Long View Day 21"
+      ],
+      "notes": ""
     }
   ]
 }
