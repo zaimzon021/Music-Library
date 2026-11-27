@@ -12925,6 +12925,120 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/foley/phone-handset-pickup",
+      "type": "sfx",
+      "file": "sfx/foley/phone-handset-pickup.mp3",
+      "category": "foley",
+      "tags": [
+        "phone",
+        "telephone",
+        "handset",
+        "pickup",
+        "vintage",
+        "click",
+        "clack",
+        "foley"
+      ],
+      "duration_s": 1.0,
+      "prompt": "vintage telephone handset lifted off cradle, plastic clack and click, close, dry",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/phone-handset-hangup",
+      "type": "sfx",
+      "file": "sfx/foley/phone-handset-hangup.mp3",
+      "category": "foley",
+      "tags": [
+        "phone",
+        "telephone",
+        "handset",
+        "hang-up",
+        "cradle",
+        "clunk",
+        "vintage",
+        "foley"
+      ],
+      "duration_s": 1.0,
+      "prompt": "vintage telephone handset placed down on cradle, plastic clunk, close, dry",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui/typewriter-single-key-tick",
+      "type": "sfx",
+      "file": "sfx/ui/typewriter-single-key-tick.mp3",
+      "category": "ui",
+      "tags": [
+        "typewriter",
+        "key",
+        "tick",
+        "typing",
+        "single",
+        "text",
+        "ui"
+      ],
+      "duration_s": 0.5,
+      "prompt": "single soft typewriter key strike, one dry mechanical tick, close, no bell",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/alarms/bunker-alarm-klaxon-wail",
+      "type": "sfx",
+      "file": "sfx/alarms/bunker-alarm-klaxon-wail.mp3",
+      "category": "alarms",
+      "tags": [
+        "alarm",
+        "klaxon",
+        "siren",
+        "bunker",
+        "military",
+        "cold-war",
+        "wail",
+        "loop",
+        "interior"
+      ],
+      "duration_s": 8.0,
+      "prompt": "cold war bunker alarm klaxon, wailing electronic siren rising and falling, interior, reverberant concrete room, loopable",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/servo-motor-whir-short",
+      "type": "sfx",
+      "file": "sfx/machines/servo-motor-whir-short.mp3",
+      "category": "machines",
+      "tags": [
+        "servo",
+        "motor",
+        "whir",
+        "camera",
+        "pan",
+        "mechanical",
+        "cctv"
+      ],
+      "duration_s": 1.5,
+      "prompt": "small servo motor whir, short mechanical camera pan, precise, dry",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

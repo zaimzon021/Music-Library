@@ -217,6 +217,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | wonder-mystery | `music/wonder-mystery/ancient-wonder-reveal-a.mp3` | 240.0s | wonder, ancient, discovery, choir, awe, reveal |
 | music | wonder-mystery | `music/wonder-mystery/ancient-wonder-reveal-b.mp3` | 234.8s | wonder, ancient, discovery, choir, awe, reveal |
 | sfx | alarms | `sfx/alarms/air-raid-siren-city-night.mp3` | 10.0s | siren, air-raid, civil-defense, alarm, city, night, emergency |
+| sfx | alarms | `sfx/alarms/bunker-alarm-klaxon-wail.mp3` | 8.0s | alarm, klaxon, siren, bunker, military, cold-war, wail, loop, interior |
 | sfx | alarms | `sfx/alarms/elevator-alarm-bell-ring.mp3` | 3.0s | alarm, bell, elevator, lift, emergency, ring, electric |
 | sfx | alarms | `sfx/alarms/smoke-detector-chirp.mp3` | 0.2s | smoke-alarm, smoke-detector, chirp, beep, warning, short, electronic |
 | sfx | ambience | `sfx/ambience/beach-ambience-waves-gulls.mp3` | 20.0s | beach, waves, ocean, seagulls, chatter, summer, ambience, loop |
@@ -320,6 +321,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/paper-stack-slap-heavy.mp3` | 0.6s | paper, slap, documents, stack, desk, thick, heavy, collage |
 | sfx | foley | `sfx/foley/parcel-box-doorstep-thud.mp3` | 1.0s | parcel, package, box, cardboard, delivery, doorstep, thud, drop |
 | sfx | foley | `sfx/foley/pencil-scribble.mp3` | 2.0s | pencil, sketch, scribble, paper, writing |
+| sfx | foley | `sfx/foley/phone-handset-hangup.mp3` | 1.0s | phone, telephone, handset, hang-up, cradle, clunk, vintage, foley |
+| sfx | foley | `sfx/foley/phone-handset-pickup.mp3` | 1.0s | phone, telephone, handset, pickup, vintage, click, clack, foley |
 | sfx | foley | `sfx/foley/plastic-brick-snap-click.mp3` | 1.0s | plastic, toy, brick, snap, click, lego, build |
 | sfx | foley | `sfx/foley/poker-chips-clatter.mp3` | 1.5s | casino, poker, chips, clatter, gambling, table |
 | sfx | foley | `sfx/foley/quill-pen-scratch-paper.mp3` | 2.0s | quill, pen, nib, scratch, writing, paper, ledger, foley |
@@ -387,6 +390,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/light-bulb-flicker-off.mp3` | 2.5s | light, bulb, flicker, buzz, electrical, power-out |
 | sfx | machines | `sfx/machines/milkshake-spindle-mixer-whir.mp3` | 5.0s | milkshake, mixer, blender, motor, whir, diner, 1950s, kitchen |
 | sfx | machines | `sfx/machines/power-grid-shutdown.mp3` | 4.0s | power, shutdown, blackout, hum, wind-down, electric, grid, lights-out |
+| sfx | machines | `sfx/machines/servo-motor-whir-short.mp3` | 1.5s | servo, motor, whir, camera, pan, mechanical, cctv |
 | sfx | machines | `sfx/machines/sewing-machine-burst.mp3` | 2.0s | sewing-machine, stitching, factory, garment, fashion, textile, fast |
 | sfx | machines | `sfx/machines/slot-reels-spin-stop.mp3` | 3.0s | slot-machine, reels, spin, clunk, casino, gambling |
 | sfx | machines | `sfx/machines/steam-hiss-pipe-short.mp3` | 2.0s | steam, hiss, pipe, release, industrial |
@@ -449,6 +453,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui | `sfx/ui/soft-ding.mp3` | 1.0s | ding, notification, soft, bright, ui |
 | sfx | ui | `sfx/ui/soft-ui-tap.mp3` | 0.5s | tap, click, soft, ui, minimal |
 | sfx | ui | `sfx/ui/tv-static-burst.mp3` | 1.5s | static, tv, crt, noise, hiss, broadcast |
+| sfx | ui | `sfx/ui/typewriter-single-key-tick.mp3` | 0.5s | typewriter, key, tick, typing, single, text, ui |
 | sfx | ui-cartoon | `sfx/ui-cartoon/balloon-pixel-burst-shatter.mp3` | 1.3s | balloon, burst, pop, pixel, particles, glitch, shatter, cartoon, bubble |
 | sfx | ui-cartoon | `sfx/ui-cartoon/balloon-rubber-squeak-poke.mp3` | 1.0s | balloon, rubber, squeak, poke, stretch, cartoon, comedic |
 | sfx | ui-cartoon | `sfx/ui-cartoon/brass-win-sting.mp3` | 2.0s | win, victory, sting, brass, fanfare, positive |
