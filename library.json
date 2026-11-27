@@ -13574,6 +13574,98 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/machines/wooden-printing-press-platen-clank",
+      "type": "sfx",
+      "file": "sfx/machines/wooden-printing-press-platen-clank.mp3",
+      "category": "machines",
+      "tags": [
+        "printing-press",
+        "wooden",
+        "clank",
+        "thud",
+        "platen",
+        "medieval",
+        "history",
+        "impact"
+      ],
+      "duration_s": 2.0,
+      "prompt": "heavy wooden screw printing press platen slamming down, deep wooden clank with metal thud",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/hammer-nail-wooden-door-three-blows",
+      "type": "sfx",
+      "file": "sfx/foley/hammer-nail-wooden-door-three-blows.mp3",
+      "category": "foley",
+      "tags": [
+        "hammer",
+        "nail",
+        "wood",
+        "door",
+        "church",
+        "blows",
+        "knock",
+        "history"
+      ],
+      "duration_s": 2.5,
+      "prompt": "hammer striking an iron nail into a thick wooden church door, three firm blows",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/metal-type-letters-clink-tray",
+      "type": "sfx",
+      "file": "sfx/foley/metal-type-letters-clink-tray.mp3",
+      "category": "foley",
+      "tags": [
+        "metal",
+        "type",
+        "letters",
+        "clink",
+        "tray",
+        "printing",
+        "typesetting",
+        "small"
+      ],
+      "duration_s": 2.0,
+      "prompt": "small lead metal type letters dropping and clinking into a metal tray, delicate",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/server-fans-spin-down-power-off",
+      "type": "sfx",
+      "file": "sfx/machines/server-fans-spin-down-power-off.mp3",
+      "category": "machines",
+      "tags": [
+        "server",
+        "data-center",
+        "fans",
+        "spin-down",
+        "power-off",
+        "shutdown",
+        "whine",
+        "computer"
+      ],
+      "duration_s": 4.0,
+      "prompt": "rack of computer server fans spinning down to silence, electrical whine fading, power off",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

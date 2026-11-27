@@ -300,6 +300,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/footsteps-running-concrete-stairs.mp3` | 4.0s | footsteps, running, stairs, concrete, sneakers, echo |
 | sfx | foley | `sfx/foley/gallows-rope-creak.mp3` | 3.0s | rope, creak, gallows, noose, beam, sway, eerie |
 | sfx | foley | `sfx/foley/griddle-burger-sizzle.mp3` | 6.0s | sizzle, grill, griddle, burger, cooking, kitchen, diner, frying |
+| sfx | foley | `sfx/foley/hammer-nail-wooden-door-three-blows.mp3` | 2.5s | hammer, nail, wood, door, church, blows, knock, history |
 | sfx | foley | `sfx/foley/hammer-on-anvil.mp3` | 2.0s | hammer, anvil, blacksmith, metal, strike, forge, building |
 | sfx | foley | `sfx/foley/hand-saw-wood.mp3` | 3.0s | saw, sawing, wood, plank, carpentry, building |
 | sfx | foley | `sfx/foley/heavy-door-icy-wind.mp3` | 3.0s | door, heavy, metal, open, wind, cold, gust |
@@ -317,6 +318,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/marker-scribble.mp3` | 1.5s | marker, pen, scribble, drawing, paper, sketch, writing |
 | sfx | foley | `sfx/foley/match-strike-ignite.mp3` | 2.0s | match, strike, ignite, flame, fire, scratch, foley |
 | sfx | foley | `sfx/foley/medieval-war-horn-distant.mp3` | 5.0s | horn, war-horn, medieval, distant, hills, blast, ominous, army |
+| sfx | foley | `sfx/foley/metal-type-letters-clink-tray.mp3` | 2.0s | metal, type, letters, clink, tray, printing, typesetting, small |
 | sfx | foley | `sfx/foley/money-counter-riffle.mp3` | 2.5s | money, cash, banknotes, counter, riffle, bills |
 | sfx | foley | `sfx/foley/morning-birds-loop.mp3` | 20.0s | birds, morning, outdoors, nature, breeze, loop, ambience |
 | sfx | foley | `sfx/foley/mud-squelch.mp3` | 1.5s | mud, squelch, boot, wet, step |
@@ -412,6 +414,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/polygraph-chart-recorder-scratch.mp3` | 4.0s | polygraph, chart-recorder, needle, pen, scratch, paper, lie-detector, seismograph |
 | sfx | machines | `sfx/machines/power-grid-shutdown.mp3` | 4.0s | power, shutdown, blackout, hum, wind-down, electric, grid, lights-out |
 | sfx | machines | `sfx/machines/security-gate-buzzer.mp3` | 1.5s | buzzer, gate, access, security, unlock, electronic, border |
+| sfx | machines | `sfx/machines/server-fans-spin-down-power-off.mp3` | 4.0s | server, data-center, fans, spin-down, power-off, shutdown, whine, computer |
 | sfx | machines | `sfx/machines/servo-motor-whir-short.mp3` | 1.5s | servo, motor, whir, camera, pan, mechanical, cctv |
 | sfx | machines | `sfx/machines/sewing-machine-burst.mp3` | 2.0s | sewing-machine, stitching, factory, garment, fashion, textile, fast |
 | sfx | machines | `sfx/machines/slot-reels-spin-stop.mp3` | 3.0s | slot-machine, reels, spin, clunk, casino, gambling |
@@ -419,6 +422,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/steel-cable-tension-creak.mp3` | 3.0s | cable, steel, creak, groan, metal, elevator, shaft, tension |
 | sfx | machines | `sfx/machines/textile-loom-machinery-clatter-loop.mp3` | 20.0s | loom, textile, factory, machinery, clatter, industrial, loop |
 | sfx | machines | `sfx/machines/typewriter-line-bell.mp3` | 3.0s | typewriter, typing, keys, carriage-return, bell, vintage |
+| sfx | machines | `sfx/machines/wooden-printing-press-platen-clank.mp3` | 2.0s | printing-press, wooden, clank, thud, platen, medieval, history, impact |
 | sfx | magic | `sfx/magic/angelic-choir-ahh-hit.mp3` | 2.5s | choir, ahh, angelic, heavenly, vocal, positive, reveal |
 | sfx | magic | `sfx/magic/angelic-choir-ahh-stinger.mp3` | 2.5s | choir, ahh, angelic, heavenly, stinger, positive, verdict |
 | sfx | magic | `sfx/magic/angelic-choir-ahh-win-sting.mp3` | 3.0s | choir, ahh, angelic, heavenly, win, sting, reveal, positive |
