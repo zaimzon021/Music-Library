@@ -443,6 +443,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/gas-valve-hiss.mp3` | 3.0s | gas, valve, hiss, leak, pipe, steady |
 | sfx | machines | `sfx/machines/heavy-emergency-button-press.mp3` | 1.5s | button, press, emergency, clunk, mechanical, industrial, control-room, click |
 | sfx | machines | `sfx/machines/heavy-lever-clunk.mp3` | 2.0s | lever, clunk, lock, iron, mechanical, switch, heavy |
+| sfx | machines | `sfx/machines/high-voltage-transformer-hum.mp3` | 4.0s | electrical, hum, buzz, transformer, power-lines, grid, substation, drone |
 | sfx | machines | `sfx/machines/iron-portcullis-grinding-down.mp3` | 4.0s | portcullis, gate, iron, grinding, chains, castle, medieval |
 | sfx | machines | `sfx/machines/iron-ratchet-gear-single-click.mp3` | 1.0s | ratchet, gear, click, pawl, mechanical, iron, tick, escalation |
 | sfx | machines | `sfx/machines/light-bulb-flicker-off.mp3` | 2.5s | light, bulb, flicker, buzz, electrical, power-out |

@@ -14959,6 +14959,29 @@
       "added": "2026-11-28",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/machines/high-voltage-transformer-hum",
+      "type": "sfx",
+      "file": "sfx/machines/high-voltage-transformer-hum.mp3",
+      "category": "machines",
+      "tags": [
+        "electrical",
+        "hum",
+        "buzz",
+        "transformer",
+        "power-lines",
+        "grid",
+        "substation",
+        "drone"
+      ],
+      "duration_s": 4.0,
+      "prompt": "high voltage electrical transformer hum and buzz near power lines, steady 60 hz drone with light crackle, clean, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "[CHANNEL] money explainers",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
