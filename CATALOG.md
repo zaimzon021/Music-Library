@@ -382,6 +382,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/plastic-plaque-crack-shatter.mp3` | 1.5s | crack, shatter, plastic, award, plaque, break, comedic |
 | sfx | impacts | `sfx/impacts/rubber-stamp-slam.mp3` | 1.0s | rubber, stamp, slam |
 | sfx | impacts | `sfx/impacts/shell-casing-alarm-gong.mp3` | 3.0s | gong, metal, alarm, brass, shell, ringing, ww1 |
+| sfx | impacts | `sfx/impacts/steel-caps-rattling-clatter.mp3` | 4.0s | metal, rattle, clatter, industrial, shaking, lids, reactor, disaster |
 | sfx | impacts | `sfx/impacts/stone-floor-crumble-collapse.mp3` | 2.5s | stone, rock, crumble, collapse, floor, debris, rubble, cave-in |
 | sfx | impacts | `sfx/impacts/sub-bass-drop.mp3` | 2.0s | sub, bass, drop |
 | sfx | impacts | `sfx/impacts/trailer-impact-sub-boom.mp3` | 3.0s | trailer, impact, sub, boom |
@@ -402,6 +403,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/fax-machine-printing.mp3` | 5.0s | fax, office, printer, paper, machine, beeps, retro |
 | sfx | machines | `sfx/machines/gas-generator-running-loop.mp3` | 8.0s | generator, engine, petrol, running, loop, power, backup |
 | sfx | machines | `sfx/machines/gas-valve-hiss.mp3` | 3.0s | gas, valve, hiss, leak, pipe, steady |
+| sfx | machines | `sfx/machines/heavy-emergency-button-press.mp3` | 1.5s | button, press, emergency, clunk, mechanical, industrial, control-room, click |
 | sfx | machines | `sfx/machines/heavy-lever-clunk.mp3` | 2.0s | lever, clunk, lock, iron, mechanical, switch, heavy |
 | sfx | machines | `sfx/machines/iron-portcullis-grinding-down.mp3` | 4.0s | portcullis, gate, iron, grinding, chains, castle, medieval |
 | sfx | machines | `sfx/machines/light-bulb-flicker-off.mp3` | 2.5s | light, bulb, flicker, buzz, electrical, power-out |

@@ -13528,6 +13528,52 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/impacts/steel-caps-rattling-clatter",
+      "type": "sfx",
+      "file": "sfx/impacts/steel-caps-rattling-clatter.mp3",
+      "category": "impacts",
+      "tags": [
+        "metal",
+        "rattle",
+        "clatter",
+        "industrial",
+        "shaking",
+        "lids",
+        "reactor",
+        "disaster"
+      ],
+      "duration_s": 4.0,
+      "prompt": "heavy steel caps rattling and jumping on a metal floor, rapid violent metallic clatter, industrial",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/heavy-emergency-button-press",
+      "type": "sfx",
+      "file": "sfx/machines/heavy-emergency-button-press.mp3",
+      "category": "machines",
+      "tags": [
+        "button",
+        "press",
+        "emergency",
+        "clunk",
+        "mechanical",
+        "industrial",
+        "control-room",
+        "click"
+      ],
+      "duration_s": 1.5,
+      "prompt": "heavy industrial emergency button press, deep mechanical clunk with spring click",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
