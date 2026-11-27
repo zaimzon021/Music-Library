@@ -282,6 +282,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | explosions | `sfx/explosions/distant-cannon-boom.mp3` | 3.0s | cannon, boom, distant, echo, ceremonial, deep, outdoor |
 | sfx | foley | `sfx/foley/axe-chopping-wood.mp3` | 2.0s | axe, chop, wood, log, split, lumber |
 | sfx | foley | `sfx/foley/axe-drag-on-stone.mp3` | 2.5s | axe, metal, scrape, drag, stone, executioner, menacing, dungeon |
+| sfx | foley | `sfx/foley/book-close-soft.mp3` | 1.5s | book, close, hardcover, thump, soft, library |
 | sfx | foley | `sfx/foley/boots-on-stone-footsteps.mp3` | 2.0s | footsteps, boots, stone, walking, castle, guard |
 | sfx | foley | `sfx/foley/bow-arrow-release-thwip.mp3` | 1.5s | bow, arrow, release, twang, whoosh, thwip, archery |
 | sfx | foley | `sfx/foley/brass-shutter-lever-clank.mp3` | 1.5s | shutter, lever, brass, metal, clank, latch, switch-off, foley |
@@ -293,6 +294,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/cardboard-box-open.mp3` | 1.2s | cardboard, box, parcel, open, rustle, delivery, package |
 | sfx | foley | `sfx/foley/cart-wheels-cobblestones.mp3` | 5.0s | cart, wheels, cobblestones, wood, creak, medieval, street |
 | sfx | foley | `sfx/foley/cartoon-body-thud.mp3` | 1.0s | thud, body, fall, collapse, faint, floor, impact, cartoon |
+| sfx | foley | `sfx/foley/ceramic-cup-clink.mp3` | 1.2s | cup, teacup, saucer, clink, ceramic, tea |
 | sfx | foley | `sfx/foley/chalk-mark-scrape.mp3` | 1.0s | chalk, scrape, mark, line |
 | sfx | foley | `sfx/foley/chocolate-bar-snap.mp3` | 1.0s | chocolate, snap, crack, break, candy, crisp, food |
 | sfx | foley | `sfx/foley/church-bell-distant-medieval.mp3` | 5.0s | bell, church, medieval, distant, village |
@@ -331,6 +333,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/money-counter-riffle.mp3` | 2.5s | money, cash, banknotes, counter, riffle, bills |
 | sfx | foley | `sfx/foley/morning-birds-loop.mp3` | 20.0s | birds, morning, outdoors, nature, breeze, loop, ambience |
 | sfx | foley | `sfx/foley/mud-squelch.mp3` | 1.5s | mud, squelch, boot, wet, step |
+| sfx | foley | `sfx/foley/newspaper-rustle.mp3` | 2.5s | newspaper, paper, rustle, unfold, pages |
 | sfx | foley | `sfx/foley/office-desk-phone-ring.mp3` | 4.0s | phone, telephone, ring, office, corded, landline, 2000s |
 | sfx | foley | `sfx/foley/padlock-snap-shut-click.mp3` | 0.7s | padlock, lock, snap, click, metal, shut, secure |
 | sfx | foley | `sfx/foley/paper-clipping-slap-desk-crisp.mp3` | 0.4s | paper, slap, clipping, newspaper, desk, crisp, dry, collage, cutout |

@@ -14224,6 +14224,68 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/foley/newspaper-rustle",
+      "type": "sfx",
+      "file": "sfx/foley/newspaper-rustle.mp3",
+      "category": "foley",
+      "tags": [
+        "newspaper",
+        "paper",
+        "rustle",
+        "unfold",
+        "pages"
+      ],
+      "duration_s": 2.5,
+      "prompt": "newspaper pages being unfolded and rustled, dry paper, close and clean",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/book-close-soft",
+      "type": "sfx",
+      "file": "sfx/foley/book-close-soft.mp3",
+      "category": "foley",
+      "tags": [
+        "book",
+        "close",
+        "hardcover",
+        "thump",
+        "soft",
+        "library"
+      ],
+      "duration_s": 1.5,
+      "prompt": "hardcover book closing softly with a gentle thump, quiet room",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/ceramic-cup-clink",
+      "type": "sfx",
+      "file": "sfx/foley/ceramic-cup-clink.mp3",
+      "category": "foley",
+      "tags": [
+        "cup",
+        "teacup",
+        "saucer",
+        "clink",
+        "ceramic",
+        "tea"
+      ],
+      "duration_s": 1.2,
+      "prompt": "ceramic teacup set down on a saucer, single gentle clink",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
