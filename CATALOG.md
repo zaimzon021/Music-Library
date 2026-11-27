@@ -291,6 +291,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/can-opener-crank.mp3` | 2.5s | can, tin, can-opener, crank, food, kitchen |
 | sfx | foley | `sfx/foley/cardboard-box-drop-thud.mp3` | 1.5s | cardboard, box, drop, thud, floor, package, delivery, flat-pack |
 | sfx | foley | `sfx/foley/cardboard-box-open.mp3` | 1.2s | cardboard, box, parcel, open, rustle, delivery, package |
+| sfx | foley | `sfx/foley/cart-wheels-cobblestones.mp3` | 5.0s | cart, wheels, cobblestones, wood, creak, medieval, street |
 | sfx | foley | `sfx/foley/cartoon-body-thud.mp3` | 1.0s | thud, body, fall, collapse, faint, floor, impact, cartoon |
 | sfx | foley | `sfx/foley/chalk-mark-scrape.mp3` | 1.0s | chalk, scrape, mark, line |
 | sfx | foley | `sfx/foley/chocolate-bar-snap.mp3` | 1.0s | chocolate, snap, crack, break, candy, crisp, food |
@@ -302,6 +303,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/envelope-slide-under-door.mp3` | 1.4s | paper, envelope, slide, floor, door, letter, invoice |
 | sfx | foley | `sfx/foley/espresso-steam-wand-hiss.mp3` | 3.0s | espresso, coffee, cafe, steam, milk-frothing, barista |
 | sfx | foley | `sfx/foley/fire-ring-flythrough-whoosh.mp3` | 2.0s | fire, whoosh, flame, ring, crackle |
+| sfx | foley | `sfx/foley/folder-open-paper-rustle.mp3` | 2.5s | folder, file, paper, rustle, open, office, archive, documents |
 | sfx | foley | `sfx/foley/football-punt-kick-thump.mp3` | 1.0s | football, kick, punt, thump, ball, sports, leather |
 | sfx | foley | `sfx/foley/footsteps-running-concrete-stairs.mp3` | 4.0s | footsteps, running, stairs, concrete, sneakers, echo |
 | sfx | foley | `sfx/foley/gallows-rope-creak.mp3` | 3.0s | rope, creak, gallows, noose, beam, sway, eerie |
@@ -368,6 +370,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/vinyl-needle-drop-crackle.mp3` | 3.0s | vinyl, record, needle, drop, crackle, turntable, music |
 | sfx | foley | `sfx/foley/wooden-chest-lid-creak.mp3` | 2.0s | chest, lid, creak, hinge, open, wood, treasure |
 | sfx | foley | `sfx/foley/wooden-chest-rattle.mp3` | 2.0s | chest, wood, lid, rattle, knock, box, something-inside |
+| sfx | foley | `sfx/foley/wooden-door-thud-close.mp3` | 2.0s | door, wood, close, thud, heavy, shut |
 | sfx | impacts | `sfx/impacts/car-window-glass-smash.mp3` | 2.0s | glass, smash, shatter, window, car, break-in |
 | sfx | impacts | `sfx/impacts/cardboard-boxes-tumble-crash.mp3` | 2.3s | cardboard, boxes, tumble, crash, pile, fall, clutter, door-burst |
 | sfx | impacts | `sfx/impacts/castle-door-battering-boom.mp3` | 3.0s | door, castle, battering-ram, boom, wood, creak, siege, medieval |
@@ -384,6 +387,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/hull-ice-scrape.mp3` | 5.0s | ship, hull, ice, scrape, grind, metal, groan, crack |
 | sfx | impacts | `sfx/impacts/impact.mp3` | 1.2s | impact, hit, metal, heavy, stinger |
 | sfx | impacts | `sfx/impacts/iron-chain-snap-under-tension.mp3` | 3.0s | chain, iron, snap, break, metal, crack, rattle, impact, medieval |
+| sfx | impacts | `sfx/impacts/iron-gate-clang-shut.mp3` | 3.0s | gate, iron, metal, clang, shut, latch, prison, heavy |
 | sfx | impacts | `sfx/impacts/iron-weight-drop-thud.mp3` | 2.0s | iron, weight, drop, thud, chain, heavy, machine, penalty |
 | sfx | impacts | `sfx/impacts/latex-balloon-pop.mp3` | 1.0s | balloon, pop, burst, latex |
 | sfx | impacts | `sfx/impacts/marble-column-crack.mp3` | 2.5s | marble, stone, column, crack, split, debris |
@@ -425,6 +429,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/milkshake-spindle-mixer-whir.mp3` | 5.0s | milkshake, mixer, blender, motor, whir, diner, 1950s, kitchen |
 | sfx | machines | `sfx/machines/mri-scanner-hum-knocking.mp3` | 6.0s | mri, scanner, hum, knocking, medical, hospital, machine, imaging |
 | sfx | machines | `sfx/machines/music-box-wind-down.mp3` | 4.0s | music-box, wind-down, slowing, stopping, melody, mechanism, toy |
+| sfx | machines | `sfx/machines/paper-shredder-run.mp3` | 4.0s | shredder, paper, office, motor, shredding, destroy, documents |
 | sfx | machines | `sfx/machines/polygraph-chart-recorder-scratch.mp3` | 4.0s | polygraph, chart-recorder, needle, pen, scratch, paper, lie-detector, seismograph |
 | sfx | machines | `sfx/machines/power-grid-shutdown.mp3` | 4.0s | power, shutdown, blackout, hum, wind-down, electric, grid, lights-out |
 | sfx | machines | `sfx/machines/security-gate-buzzer.mp3` | 1.5s | buzzer, gate, access, security, unlock, electronic, border |
@@ -582,6 +587,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | water | `sfx/water/wave-crash-impact-whiteout.mp3` | 4.0s | wave, crash, impact, water, explosion, whoosh, ending |
 | sfx | water | `sfx/water/wooden-rowboat-creak.mp3` | 2.5s | boat, rowboat, wood, creak, rocking, water |
 | sfx | weapons | `sfx/weapons/machine-gun-burst-vintage.mp3` | 2.0s | machine-gun, gun, burst, gunfire, war, vintage, ww1, military, rapid-fire |
+| sfx | weather | `sfx/weather/ice-crackle-freeze.mp3` | 3.0s | ice, crackle, freeze, frost, cold, crystal |
 | sfx | weather | `sfx/weather/polar-blizzard-wind-loop.mp3` | 22.0s | wind, blizzard, polar, antarctic, ambience, loop, snow |
 | sfx | weather | `sfx/weather/rain-on-mud-loop.mp3` | 12.0s | rain, mud, puddles, dripping, loop, ambience |
 | sfx | weather | `sfx/weather/storm-at-sea-ambience-loop.mp3` | 20.0s | storm, sea, wind, rain, thunder, waves, loop |

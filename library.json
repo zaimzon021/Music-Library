@@ -14092,6 +14092,138 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/weather/ice-crackle-freeze",
+      "type": "sfx",
+      "file": "sfx/weather/ice-crackle-freeze.mp3",
+      "category": "weather",
+      "tags": [
+        "ice",
+        "crackle",
+        "freeze",
+        "frost",
+        "cold",
+        "crystal"
+      ],
+      "duration_s": 3.0,
+      "prompt": "ice crackling and freezing over, crisp frost crystals forming, single clean sound",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/cart-wheels-cobblestones",
+      "type": "sfx",
+      "file": "sfx/foley/cart-wheels-cobblestones.mp3",
+      "category": "foley",
+      "tags": [
+        "cart",
+        "wheels",
+        "cobblestones",
+        "wood",
+        "creak",
+        "medieval",
+        "street"
+      ],
+      "duration_s": 5.0,
+      "prompt": "wooden cart wheels rolling slowly over cobblestones, creaking axle, single pass",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/folder-open-paper-rustle",
+      "type": "sfx",
+      "file": "sfx/foley/folder-open-paper-rustle.mp3",
+      "category": "foley",
+      "tags": [
+        "folder",
+        "file",
+        "paper",
+        "rustle",
+        "open",
+        "office",
+        "archive",
+        "documents"
+      ],
+      "duration_s": 2.5,
+      "prompt": "cardboard file folder opened on a table, papers rustling and fanning out",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/paper-shredder-run",
+      "type": "sfx",
+      "file": "sfx/machines/paper-shredder-run.mp3",
+      "category": "machines",
+      "tags": [
+        "shredder",
+        "paper",
+        "office",
+        "motor",
+        "shredding",
+        "destroy",
+        "documents"
+      ],
+      "duration_s": 4.0,
+      "prompt": "electric paper shredder motor running and shredding sheets, then stopping",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/iron-gate-clang-shut",
+      "type": "sfx",
+      "file": "sfx/impacts/iron-gate-clang-shut.mp3",
+      "category": "impacts",
+      "tags": [
+        "gate",
+        "iron",
+        "metal",
+        "clang",
+        "shut",
+        "latch",
+        "prison",
+        "heavy"
+      ],
+      "duration_s": 3.0,
+      "prompt": "heavy iron gate swinging shut with a deep metallic clang and latch",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/wooden-door-thud-close",
+      "type": "sfx",
+      "file": "sfx/foley/wooden-door-thud-close.mp3",
+      "category": "foley",
+      "tags": [
+        "door",
+        "wood",
+        "close",
+        "thud",
+        "heavy",
+        "shut"
+      ],
+      "duration_s": 2.0,
+      "prompt": "heavy wooden door closing with a solid thud",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
