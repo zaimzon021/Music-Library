@@ -13805,6 +13805,59 @@
         "OTTO's Long View Day 21"
       ],
       "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/vintage-biplane-engine-sputter-start",
+      "type": "sfx",
+      "file": "sfx/vehicles/vintage-biplane-engine-sputter-start.mp3",
+      "category": "vehicles",
+      "tags": [
+        "engine",
+        "vintage",
+        "1900s",
+        "biplane",
+        "propeller",
+        "sputter",
+        "chug",
+        "start",
+        "early-aviation",
+        "wright-flyer"
+      ],
+      "duration_s": 5.0,
+      "prompt": "vintage early 1900s small four-cylinder aircraft engine coughing to life, chugging and sputtering, wooden propellers whirring, realistic, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [
+        "otto-long-view day20"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/distant-rocket-launch-low-rumble",
+      "type": "sfx",
+      "file": "sfx/vehicles/distant-rocket-launch-low-rumble.mp3",
+      "category": "vehicles",
+      "tags": [
+        "rocket",
+        "launch",
+        "rumble",
+        "sub-bass",
+        "distant",
+        "realistic",
+        "space",
+        "swell",
+        "saturn"
+      ],
+      "duration_s": 7.0,
+      "prompt": "distant heavy rocket launch rumble, deep sub-bass roar swelling slowly, realistic, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [
+        "otto-long-view day20"
+      ],
+      "notes": ""
     }
   ]
 }

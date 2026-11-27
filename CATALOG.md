@@ -535,6 +535,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | vehicles | `sfx/vehicles/car-horn-double-honk.mp3` | 1.2s | car, horn, honk, beep, comedic |
 | sfx | vehicles | `sfx/vehicles/car-power-window-down.mp3` | 2.5s | car, power, window, motor, rolling |
 | sfx | vehicles | `sfx/vehicles/cargo-plane-cabin-rumble.mp3` | 15.0s | plane, cabin, interior, drone, rumble, loop, military |
+| sfx | vehicles | `sfx/vehicles/distant-rocket-launch-low-rumble.mp3` | 7.0s | rocket, launch, rumble, sub-bass, distant, realistic, space, swell, saturn |
 | sfx | vehicles | `sfx/vehicles/distant-truck-convoy.mp3` | 8.0s | truck, convoy, military, engine, diesel, distant, rescue |
 | sfx | vehicles | `sfx/vehicles/electric-car-pass-by-whine.mp3` | 3.0s | electric-car, ev, pass-by, whine, motor, futuristic, whoosh |
 | sfx | vehicles | `sfx/vehicles/engine-rev-high-speed.mp3` | 4.0s | engine, rev, car, speed, interior |
@@ -556,6 +557,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | vehicles | `sfx/vehicles/turn-signal-blinker-ticking.mp3` | 3.0s | turn-signal, blinker, indicator, ticking, click, dashboard, car |
 | sfx | vehicles | `sfx/vehicles/undercarriage-scrape-sparks.mp3` | 4.0s | metal, scrape, grind, sparks, asphalt, car, drag, crash |
 | sfx | vehicles | `sfx/vehicles/vehicle-collision-metal-crunch.mp3` | 2.5s | crash, collision, car, metal, crunch, impact, debris, pursuit |
+| sfx | vehicles | `sfx/vehicles/vintage-biplane-engine-sputter-start.mp3` | 5.0s | engine, vintage, 1900s, biplane, propeller, sputter, chug, start, early-aviation, wright-flyer |
 | sfx | water | `sfx/water/cave-water-drips.mp3` | 20.0s | cave, drips, water, echo, cavern, ambience, loop, dark |
 | sfx | water | `sfx/water/flood-water-rush-loop.mp3` | 20.0s | flood, water, rushing, tunnel, cave, river, loop |
 | sfx | water | `sfx/water/gentle-water-lapping.mp3` | 5.0s | water, lapping, waves, moat, calm, night, ambience |
