@@ -12879,6 +12879,52 @@
         "whatif-17-columbus,whatif-18-factory"
       ],
       "notes": ""
+    },
+    {
+      "id": "sfx/foley/quill-pen-scratch-paper",
+      "type": "sfx",
+      "file": "sfx/foley/quill-pen-scratch-paper.mp3",
+      "category": "foley",
+      "tags": [
+        "quill",
+        "pen",
+        "nib",
+        "scratch",
+        "writing",
+        "paper",
+        "ledger",
+        "foley"
+      ],
+      "duration_s": 2.0,
+      "prompt": "quill pen nib scratching on thick paper, short handwriting stroke, dry close foley",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/brass-shutter-lever-clank",
+      "type": "sfx",
+      "file": "sfx/foley/brass-shutter-lever-clank.mp3",
+      "category": "foley",
+      "tags": [
+        "shutter",
+        "lever",
+        "brass",
+        "metal",
+        "clank",
+        "latch",
+        "switch-off",
+        "foley"
+      ],
+      "duration_s": 1.5,
+      "prompt": "heavy brass shutter lever pulled down, single metallic clank and latch, close foley",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

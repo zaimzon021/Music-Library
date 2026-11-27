@@ -273,6 +273,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/axe-drag-on-stone.mp3` | 2.5s | axe, metal, scrape, drag, stone, executioner, menacing, dungeon |
 | sfx | foley | `sfx/foley/boots-on-stone-footsteps.mp3` | 2.0s | footsteps, boots, stone, walking, castle, guard |
 | sfx | foley | `sfx/foley/bow-arrow-release-thwip.mp3` | 1.5s | bow, arrow, release, twang, whoosh, thwip, archery |
+| sfx | foley | `sfx/foley/brass-shutter-lever-clank.mp3` | 1.5s | shutter, lever, brass, metal, clank, latch, switch-off, foley |
 | sfx | foley | `sfx/foley/bubblegum-bubble-pop.mp3` | 1.0s | bubblegum, pop, wet, snap |
 | sfx | foley | `sfx/foley/calendar-page-flip.mp3` | 1.5s | paper, page, flip, calendar, tear, time-jump |
 | sfx | foley | `sfx/foley/can-opener-crank.mp3` | 2.5s | can, tin, can-opener, crank, food, kitchen |
@@ -321,6 +322,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/pencil-scribble.mp3` | 2.0s | pencil, sketch, scribble, paper, writing |
 | sfx | foley | `sfx/foley/plastic-brick-snap-click.mp3` | 1.0s | plastic, toy, brick, snap, click, lego, build |
 | sfx | foley | `sfx/foley/poker-chips-clatter.mp3` | 1.5s | casino, poker, chips, clatter, gambling, table |
+| sfx | foley | `sfx/foley/quill-pen-scratch-paper.mp3` | 2.0s | quill, pen, nib, scratch, writing, paper, ledger, foley |
 | sfx | foley | `sfx/foley/rope-bridge-creak.mp3` | 3.0s | rope, bridge, creak, strain, planks, sway, tense |
 | sfx | foley | `sfx/foley/rotary-phone-ring.mp3` | 4.0s | phone, telephone, rotary, landline, ring, vintage |
 | sfx | foley | `sfx/foley/roulette-ball-spin-drop.mp3` | 4.0s | casino, roulette, wheel, ball, rattle, gambling |
