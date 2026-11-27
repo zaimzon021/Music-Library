@@ -15051,6 +15051,47 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/foley/door-knock-wooden-three",
+      "type": "sfx",
+      "file": "sfx/foley/door-knock-wooden-three.mp3",
+      "category": "foley",
+      "tags": [
+        "door",
+        "knock",
+        "wooden",
+        "apartment",
+        "three-knocks"
+      ],
+      "duration_s": 2.0,
+      "prompt": "knuckles knocking three times on a wooden apartment front door",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone channel",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/battery-cover-snap-click",
+      "type": "sfx",
+      "file": "sfx/foley/battery-cover-snap-click.mp3",
+      "category": "foley",
+      "tags": [
+        "battery",
+        "click",
+        "snap",
+        "plastic",
+        "cover",
+        "smoke-alarm"
+      ],
+      "duration_s": 1.0,
+      "prompt": "small plastic battery cover snapping open, single click",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone channel",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

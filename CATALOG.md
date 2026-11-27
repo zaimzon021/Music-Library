@@ -289,6 +289,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | explosions | `sfx/explosions/distant-cannon-boom.mp3` | 3.0s | cannon, boom, distant, echo, ceremonial, deep, outdoor |
 | sfx | foley | `sfx/foley/axe-chopping-wood.mp3` | 2.0s | axe, chop, wood, log, split, lumber |
 | sfx | foley | `sfx/foley/axe-drag-on-stone.mp3` | 2.5s | axe, metal, scrape, drag, stone, executioner, menacing, dungeon |
+| sfx | foley | `sfx/foley/battery-cover-snap-click.mp3` | 1.0s | battery, click, snap, plastic, cover, smoke-alarm |
 | sfx | foley | `sfx/foley/bicycle-floor-pump-wheeze.mp3` | 2.5s | pump, bicycle, air, wheeze, inflate, squeak, balloon |
 | sfx | foley | `sfx/foley/book-close-soft.mp3` | 1.5s | book, close, hardcover, thump, soft, library |
 | sfx | foley | `sfx/foley/boots-on-stone-footsteps.mp3` | 2.0s | footsteps, boots, stone, walking, castle, guard |
@@ -310,6 +311,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/crowd-cheer-joyful.mp3` | 6.0s | crowd, cheer, applause, joy, celebration, outdoor |
 | sfx | foley | `sfx/foley/desk-drawer-close-key-lock.mp3` | 2.5s | drawer, desk, wood, close, key, lock, click |
 | sfx | foley | `sfx/foley/dominoes-toppling-chain.mp3` | 4.0s | dominoes, toppling, chain-reaction, clicks, cascade, wood |
+| sfx | foley | `sfx/foley/door-knock-wooden-three.mp3` | 2.0s | door, knock, wooden, apartment, three-knocks |
 | sfx | foley | `sfx/foley/door-pound-fist.mp3` | 3.0s | door, knock, pounding, fist, urgent, banging |
 | sfx | foley | `sfx/foley/duct-tape-rip.mp3` | 1.5s | duct-tape, tape, rip, tear, strip, quick |
 | sfx | foley | `sfx/foley/electric-kettle-boil-click.mp3` | 4.0s | kettle, electric, boil, click, kitchen, domestic, tea |
