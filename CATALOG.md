@@ -329,6 +329,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/impact.mp3` | 1.2s | impact, hit, metal, heavy, stinger |
 | sfx | impacts | `sfx/impacts/latex-balloon-pop.mp3` | 1.0s | balloon, pop, burst, latex |
 | sfx | impacts | `sfx/impacts/mechanical-net-launch-thunk.mp3` | 1.5s | mechanical, launch, thunk, net, whip, spring |
+| sfx | impacts | `sfx/impacts/meme-vine-boom.mp3` | 1.5s | vine-boom, meme, boom, bass, stinger, comedic, emphasis |
 | sfx | impacts | `sfx/impacts/metallic-title-boom.mp3` | 3.0s | metallic, title, boom |
 | sfx | impacts | `sfx/impacts/phone-screen-glass-crack.mp3` | 1.0s | glass, crack, phone, screen, break, sharp |
 | sfx | impacts | `sfx/impacts/plastic-bricks-tumble-clatter.mp3` | 2.5s | plastic, toy, bricks, collapse, tumble, clatter, crash, tower |

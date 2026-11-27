@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-11-27",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -11755,6 +11755,28 @@
         "How Money Works clone (AI bubble video)"
       ],
       "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/impacts/meme-vine-boom",
+      "type": "sfx",
+      "file": "sfx/impacts/meme-vine-boom.mp3",
+      "category": "impacts",
+      "tags": [
+        "vine-boom",
+        "meme",
+        "boom",
+        "bass",
+        "stinger",
+        "comedic",
+        "emphasis"
+      ],
+      "duration_s": 1.5,
+      "prompt": "meme vine boom: single deep punchy bass boom stinger with short reverb tail, comedic dramatic emphasis",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "villain-ranking-channel",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
