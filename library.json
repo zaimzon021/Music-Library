@@ -13183,6 +13183,216 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "music/wonder-mystery/storybook-clockwork-felt-piano-a",
+      "type": "music",
+      "file": "music/wonder-mystery/storybook-clockwork-felt-piano-a.mp3",
+      "category": "wonder-mystery",
+      "tags": [
+        "storybook",
+        "fable",
+        "felt-piano",
+        "celesta",
+        "music-box",
+        "pizzicato",
+        "clockwork",
+        "ticking",
+        "warm",
+        "melancholy",
+        "72bpm",
+        "narration-bed"
+      ],
+      "duration_s": 183.5,
+      "prompt": "gentle storybook fable underscore, solo felt piano with celesta music box and soft pizzicato strings, slow 72 bpm, curious and warm with a hint of melancholy, subtle clockwork ticking texture, instrumental, quiet intro, gentle build, tender climax, soft ending",
+      "generator": "Suno via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/wonder-mystery/storybook-clockwork-felt-piano-b",
+      "type": "music",
+      "file": "music/wonder-mystery/storybook-clockwork-felt-piano-b.mp3",
+      "category": "wonder-mystery",
+      "tags": [
+        "storybook",
+        "fable",
+        "felt-piano",
+        "celesta",
+        "music-box",
+        "pizzicato",
+        "clockwork",
+        "ticking",
+        "warm",
+        "melancholy",
+        "72bpm",
+        "narration-bed"
+      ],
+      "duration_s": 190.0,
+      "prompt": "gentle storybook fable underscore, solo felt piano with celesta music box and soft pizzicato strings, slow 72 bpm, curious and warm with a hint of melancholy, subtle clockwork ticking texture, instrumental, quiet intro, gentle build, tender climax, soft ending",
+      "generator": "Suno via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/foley/small-silver-bell-single-ring",
+      "type": "sfx",
+      "file": "sfx/foley/small-silver-bell-single-ring.mp3",
+      "category": "foley",
+      "tags": [
+        "bell",
+        "small",
+        "silver",
+        "hand-bell",
+        "ring",
+        "single",
+        "clear",
+        "reward"
+      ],
+      "duration_s": 3.0,
+      "prompt": "a single small silver hand bell rung once, clear bright ring with a natural decay, close and clean, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/iron-weight-drop-thud",
+      "type": "sfx",
+      "file": "sfx/impacts/iron-weight-drop-thud.mp3",
+      "category": "impacts",
+      "tags": [
+        "iron",
+        "weight",
+        "drop",
+        "thud",
+        "chain",
+        "heavy",
+        "machine",
+        "penalty"
+      ],
+      "duration_s": 2.0,
+      "prompt": "a heavy iron weight dropping onto a wooden shelf inside a machine, one dull heavy thud with a short chain rattle, close, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/clockwork-gears-whir",
+      "type": "sfx",
+      "file": "sfx/machines/clockwork-gears-whir.mp3",
+      "category": "machines",
+      "tags": [
+        "clockwork",
+        "gears",
+        "whir",
+        "click",
+        "mechanism",
+        "brass",
+        "automaton"
+      ],
+      "duration_s": 3.0,
+      "prompt": "small brass clockwork gears whirring and clicking as a mechanism turns, short mechanical movement, close, clean, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/medieval-war-horn-distant",
+      "type": "sfx",
+      "file": "sfx/foley/medieval-war-horn-distant.mp3",
+      "category": "foley",
+      "tags": [
+        "horn",
+        "war-horn",
+        "medieval",
+        "distant",
+        "hills",
+        "blast",
+        "ominous",
+        "army"
+      ],
+      "duration_s": 5.0,
+      "prompt": "a single long medieval war horn blast echoing from distant hills, low and ominous, outdoor reverb, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/heavy-lever-clunk",
+      "type": "sfx",
+      "file": "sfx/machines/heavy-lever-clunk.mp3",
+      "category": "machines",
+      "tags": [
+        "lever",
+        "clunk",
+        "lock",
+        "iron",
+        "mechanical",
+        "switch",
+        "heavy"
+      ],
+      "duration_s": 2.0,
+      "prompt": "a heavy iron lever pulled along a slot and locking into place with a solid mechanical clunk, close, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/castle-door-battering-boom",
+      "type": "sfx",
+      "file": "sfx/impacts/castle-door-battering-boom.mp3",
+      "category": "impacts",
+      "tags": [
+        "door",
+        "castle",
+        "battering-ram",
+        "boom",
+        "wood",
+        "creak",
+        "siege",
+        "medieval"
+      ],
+      "duration_s": 3.0,
+      "prompt": "a heavy wooden castle door struck from outside by a battering ram, one deep boom with wood creak and iron rattle, interior reverb, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
     }
   ]
 }

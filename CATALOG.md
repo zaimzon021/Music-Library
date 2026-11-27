@@ -218,6 +218,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | uplifting-corporate | `music/uplifting-corporate/edu-travel-uplift-pop-b.mp3` | 180.0s | uplifting, corporate, pop, motivational, education, travel, vlog, positive, guitar, piano, claps |
 | music | wonder-mystery | `music/wonder-mystery/ancient-wonder-reveal-a.mp3` | 240.0s | wonder, ancient, discovery, choir, awe, reveal |
 | music | wonder-mystery | `music/wonder-mystery/ancient-wonder-reveal-b.mp3` | 234.8s | wonder, ancient, discovery, choir, awe, reveal |
+| music | wonder-mystery | `music/wonder-mystery/storybook-clockwork-felt-piano-a.mp3` | 183.5s | storybook, fable, felt-piano, celesta, music-box, pizzicato, clockwork, ticking, warm, melancholy, 72bpm, narration-bed |
+| music | wonder-mystery | `music/wonder-mystery/storybook-clockwork-felt-piano-b.mp3` | 190.0s | storybook, fable, felt-piano, celesta, music-box, pizzicato, clockwork, ticking, warm, melancholy, 72bpm, narration-bed |
 | sfx | alarms | `sfx/alarms/air-raid-siren-city-night.mp3` | 10.0s | siren, air-raid, civil-defense, alarm, city, night, emergency |
 | sfx | alarms | `sfx/alarms/bunker-alarm-klaxon-wail.mp3` | 8.0s | alarm, klaxon, siren, bunker, military, cold-war, wail, loop, interior |
 | sfx | alarms | `sfx/alarms/elevator-alarm-bell-ring.mp3` | 3.0s | alarm, bell, elevator, lift, emergency, ring, electric |
@@ -313,6 +315,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/marker-draw-circle-squeak.mp3` | 2.0s | marker, pen, drawing, circle, squeak, paper |
 | sfx | foley | `sfx/foley/marker-scribble.mp3` | 1.5s | marker, pen, scribble, drawing, paper, sketch, writing |
 | sfx | foley | `sfx/foley/match-strike-ignite.mp3` | 2.0s | match, strike, ignite, flame, fire, scratch, foley |
+| sfx | foley | `sfx/foley/medieval-war-horn-distant.mp3` | 5.0s | horn, war-horn, medieval, distant, hills, blast, ominous, army |
 | sfx | foley | `sfx/foley/money-counter-riffle.mp3` | 2.5s | money, cash, banknotes, counter, riffle, bills |
 | sfx | foley | `sfx/foley/morning-birds-loop.mp3` | 20.0s | birds, morning, outdoors, nature, breeze, loop, ambience |
 | sfx | foley | `sfx/foley/mud-squelch.mp3` | 1.5s | mud, squelch, boot, wet, step |
@@ -337,6 +340,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/running-through-corn.mp3` | 3.0s | corn, cornfield, running, rustle, foliage, foley |
 | sfx | foley | `sfx/foley/ship-bell-three.mp3` | 3.0s | bell, ship, brass, ring, three, alarm, lookout |
 | sfx | foley | `sfx/foley/shopping-cart-rattle.mp3` | 3.0s | shopping-cart, trolley, supermarket, rattle, rolling, store |
+| sfx | foley | `sfx/foley/small-silver-bell-single-ring.mp3` | 3.0s | bell, small, silver, hand-bell, ring, single, clear, reward |
 | sfx | foley | `sfx/foley/soda-bottle-pop-fizz.mp3` | 2.0s | soda, bottle, cap, pop, open, fizz, carbonated, drink, cola |
 | sfx | foley | `sfx/foley/soda-pour-fizz-ice.mp3` | 3.0s | soda, pour, fizz, bubbles, ice, glass, drink, cola, carbonated |
 | sfx | foley | `sfx/foley/steel-door-creak-open.mp3` | 4.0s | metal, door, creak, open, groan, bunker, steel |
@@ -351,6 +355,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/wooden-chest-rattle.mp3` | 2.0s | chest, wood, lid, rattle, knock, box, something-inside |
 | sfx | impacts | `sfx/impacts/car-window-glass-smash.mp3` | 2.0s | glass, smash, shatter, window, car, break-in |
 | sfx | impacts | `sfx/impacts/cardboard-boxes-tumble-crash.mp3` | 2.3s | cardboard, boxes, tumble, crash, pile, fall, clutter, door-burst |
+| sfx | impacts | `sfx/impacts/castle-door-battering-boom.mp3` | 3.0s | door, castle, battering-ram, boom, wood, creak, siege, medieval |
 | sfx | impacts | `sfx/impacts/dart-hit-cork-thunk.mp3` | 1.2s | dart, thunk, target, cork, hit |
 | sfx | impacts | `sfx/impacts/digital-pixel-shatter.mp3` | 1.5s | shatter, pixel, digital, glass, crystalline, particles, sparkle, disintegrate, sci-fi, ui |
 | sfx | impacts | `sfx/impacts/distant-single-gunshot.mp3` | 2.5s | gunshot, distant, single, echo, rural |
@@ -362,6 +367,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/hammer-plastic-clonk.mp3` | 1.0s | hammer, smash, plastic, clonk, hit, heavy |
 | sfx | impacts | `sfx/impacts/hull-ice-scrape.mp3` | 5.0s | ship, hull, ice, scrape, grind, metal, groan, crack |
 | sfx | impacts | `sfx/impacts/impact.mp3` | 1.2s | impact, hit, metal, heavy, stinger |
+| sfx | impacts | `sfx/impacts/iron-weight-drop-thud.mp3` | 2.0s | iron, weight, drop, thud, chain, heavy, machine, penalty |
 | sfx | impacts | `sfx/impacts/latex-balloon-pop.mp3` | 1.0s | balloon, pop, burst, latex |
 | sfx | impacts | `sfx/impacts/marble-column-crack.mp3` | 2.5s | marble, stone, column, crack, split, debris |
 | sfx | impacts | `sfx/impacts/mechanical-net-launch-thunk.mp3` | 1.5s | mechanical, launch, thunk, net, whip, spring |
@@ -384,6 +390,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/bunker-ventilation-hum.mp3` | 20.0s | ventilation, fan, hum, bunker, air, underground, loop, ambience |
 | sfx | machines | `sfx/machines/casino-slot-lever-reels-spin.mp3` | 3.0s | slot-machine, casino, lever, reels, spin, gambling, jackpot |
 | sfx | machines | `sfx/machines/clock-tick-loop.mp3` | 6.0s | clock, tick, timer, countdown, loop, tension |
+| sfx | machines | `sfx/machines/clockwork-gears-whir.mp3` | 3.0s | clockwork, gears, whir, click, mechanism, brass, automaton |
 | sfx | machines | `sfx/machines/control-room-alarm-beeping.mp3` | 3.0s | alarm, beeping, warning, control-room, industrial, power-plant |
 | sfx | machines | `sfx/machines/crt-tv-power-on-static.mp3` | 2.0s | tv, crt, static, power-on, whine, television |
 | sfx | machines | `sfx/machines/dialup-modem-handshake.mp3` | 6.0s | dial-up, modem, internet, 1990s, 2000s, retro, screech, computer |
@@ -392,6 +399,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/fax-machine-printing.mp3` | 5.0s | fax, office, printer, paper, machine, beeps, retro |
 | sfx | machines | `sfx/machines/gas-generator-running-loop.mp3` | 8.0s | generator, engine, petrol, running, loop, power, backup |
 | sfx | machines | `sfx/machines/gas-valve-hiss.mp3` | 3.0s | gas, valve, hiss, leak, pipe, steady |
+| sfx | machines | `sfx/machines/heavy-lever-clunk.mp3` | 2.0s | lever, clunk, lock, iron, mechanical, switch, heavy |
 | sfx | machines | `sfx/machines/iron-portcullis-grinding-down.mp3` | 4.0s | portcullis, gate, iron, grinding, chains, castle, medieval |
 | sfx | machines | `sfx/machines/light-bulb-flicker-off.mp3` | 2.5s | light, bulb, flicker, buzz, electrical, power-out |
 | sfx | machines | `sfx/machines/milkshake-spindle-mixer-whir.mp3` | 5.0s | milkshake, mixer, blender, motor, whir, diner, 1950s, kitchen |
