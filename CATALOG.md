@@ -289,6 +289,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | explosions | `sfx/explosions/distant-cannon-boom.mp3` | 3.0s | cannon, boom, distant, echo, ceremonial, deep, outdoor |
 | sfx | foley | `sfx/foley/axe-chopping-wood.mp3` | 2.0s | axe, chop, wood, log, split, lumber |
 | sfx | foley | `sfx/foley/axe-drag-on-stone.mp3` | 2.5s | axe, metal, scrape, drag, stone, executioner, menacing, dungeon |
+| sfx | foley | `sfx/foley/bicycle-floor-pump-wheeze.mp3` | 2.5s | pump, bicycle, air, wheeze, inflate, squeak, balloon |
 | sfx | foley | `sfx/foley/book-close-soft.mp3` | 1.5s | book, close, hardcover, thump, soft, library |
 | sfx | foley | `sfx/foley/boots-on-stone-footsteps.mp3` | 2.0s | footsteps, boots, stone, walking, castle, guard |
 | sfx | foley | `sfx/foley/bow-arrow-release-thwip.mp3` | 1.5s | bow, arrow, release, twang, whoosh, thwip, archery |

@@ -15029,6 +15029,28 @@
       "added": "2026-11-28",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/foley/bicycle-floor-pump-wheeze",
+      "type": "sfx",
+      "file": "sfx/foley/bicycle-floor-pump-wheeze.mp3",
+      "category": "foley",
+      "tags": [
+        "pump",
+        "bicycle",
+        "air",
+        "wheeze",
+        "inflate",
+        "squeak",
+        "balloon"
+      ],
+      "duration_s": 2.5,
+      "prompt": "bicycle floor pump wheezing, three short air pump strokes, squeaky plunger, single clean sound",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "money-explainer (Margin)",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
