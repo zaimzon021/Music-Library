@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-20",
+  "updated": "2026-11-27",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -9882,6 +9882,3790 @@
       "notes": "",
       "energy": "medium",
       "instrumental": true
+    },
+    {
+      "id": "sfx/foley/door-pound-fist",
+      "type": "sfx",
+      "file": "sfx/foley/door-pound-fist.mp3",
+      "category": "foley",
+      "tags": [
+        "door",
+        "knock",
+        "pounding",
+        "fist",
+        "urgent",
+        "banging"
+      ],
+      "duration_s": 3.0,
+      "prompt": "heavy fist pounding on wooden apartment door, three loud bangs",
+      "generator": "ElevenLabs sound effects via AI33 (/v1/task/sound-effect)",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [
+        "animation-series bunker part1 test"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui/phone-vibrate-nightstand",
+      "type": "sfx",
+      "file": "sfx/ui/phone-vibrate-nightstand.mp3",
+      "category": "ui",
+      "tags": [
+        "phone",
+        "vibrate",
+        "buzz",
+        "notification",
+        "text",
+        "alert"
+      ],
+      "duration_s": 2.0,
+      "prompt": "smartphone vibration buzz on wooden nightstand",
+      "generator": "ElevenLabs sound effects via AI33 (/v1/task/sound-effect)",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [
+        "animation-series bunker part1 test"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/crt-tv-power-on-static",
+      "type": "sfx",
+      "file": "sfx/machines/crt-tv-power-on-static.mp3",
+      "category": "machines",
+      "tags": [
+        "tv",
+        "crt",
+        "static",
+        "power-on",
+        "whine",
+        "television"
+      ],
+      "duration_s": 2.0,
+      "prompt": "old CRT television turning on, static crackle and high whine",
+      "generator": "ElevenLabs sound effects via AI33 (/v1/task/sound-effect)",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [
+        "animation-series bunker part1 test"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/radio/eas-attention-tone",
+      "type": "sfx",
+      "file": "sfx/radio/eas-attention-tone.mp3",
+      "category": "radio",
+      "tags": [
+        "emergency",
+        "alert",
+        "broadcast",
+        "eas",
+        "two-tone",
+        "warning",
+        "tv",
+        "beep"
+      ],
+      "duration_s": 3.5,
+      "prompt": "emergency alert broadcast tone, harsh two-tone TV warning beep (853 Hz + 960 Hz)",
+      "generator": "ffmpeg synthesized (free)",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [
+        "animation-series bunker part1 test"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/alarms/air-raid-siren-city-night",
+      "type": "sfx",
+      "file": "sfx/alarms/air-raid-siren-city-night.mp3",
+      "category": "alarms",
+      "tags": [
+        "siren",
+        "air-raid",
+        "civil-defense",
+        "alarm",
+        "city",
+        "night",
+        "emergency"
+      ],
+      "duration_s": 10.0,
+      "prompt": "Air raid civil defense siren wailing over a city at night, long rise and fall, distant echo",
+      "generator": "ai33-eleven-sfx-v3",
+      "added_by": "animation-series",
+      "added": "2026-11-06",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/footsteps-running-concrete-stairs",
+      "type": "sfx",
+      "file": "sfx/foley/footsteps-running-concrete-stairs.mp3",
+      "category": "foley",
+      "tags": [
+        "footsteps",
+        "running",
+        "stairs",
+        "concrete",
+        "sneakers",
+        "echo"
+      ],
+      "duration_s": 4.0,
+      "prompt": "Footsteps running fast down concrete stairwell, sneakers, slight echo",
+      "generator": "ai33-eleven-sfx-v3",
+      "added_by": "animation-series",
+      "added": "2026-11-06",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/marker-draw-circle-squeak",
+      "type": "sfx",
+      "file": "sfx/foley/marker-draw-circle-squeak.mp3",
+      "category": "foley",
+      "tags": [
+        "marker",
+        "pen",
+        "drawing",
+        "circle",
+        "squeak",
+        "paper"
+      ],
+      "duration_s": 2.0,
+      "prompt": "Marker pen quickly drawing a circle on paper, felt tip squeak",
+      "generator": "ai33-eleven-sfx-v3",
+      "added_by": "animation-series",
+      "added": "2026-11-06",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/steel-door-wheel-turn",
+      "type": "sfx",
+      "file": "sfx/foley/steel-door-wheel-turn.mp3",
+      "category": "foley",
+      "tags": [
+        "metal",
+        "door",
+        "wheel",
+        "bunker",
+        "ratchet",
+        "grind"
+      ],
+      "duration_s": 3.0,
+      "prompt": "heavy steel bunker blast door wheel being turned, metal grinding and ratcheting",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/explosions/distant-blast-underground-rumble",
+      "type": "sfx",
+      "file": "sfx/explosions/distant-blast-underground-rumble.mp3",
+      "category": "explosions",
+      "tags": [
+        "explosion",
+        "nuclear",
+        "rumble",
+        "shaking",
+        "debris",
+        "bunker",
+        "underground"
+      ],
+      "duration_s": 7.0,
+      "prompt": "massive distant explosion felt from underground bunker, deep low rumble, walls shaking, dust and debris falling",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/light-bulb-flicker-off",
+      "type": "sfx",
+      "file": "sfx/machines/light-bulb-flicker-off.mp3",
+      "category": "machines",
+      "tags": [
+        "light",
+        "bulb",
+        "flicker",
+        "buzz",
+        "electrical",
+        "power-out"
+      ],
+      "duration_s": 2.5,
+      "prompt": "old light bulb electrical buzz flickering then popping off",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ambience/empty-city-eerie-wind",
+      "type": "sfx",
+      "file": "sfx/ambience/empty-city-eerie-wind.mp3",
+      "category": "ambience",
+      "tags": [
+        "ambience",
+        "wind",
+        "empty",
+        "city",
+        "eerie",
+        "aftermath",
+        "quiet"
+      ],
+      "duration_s": 10.0,
+      "prompt": "quiet empty city after disaster, soft eerie wind ambience, no voices",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/distant-truck-convoy",
+      "type": "sfx",
+      "file": "sfx/vehicles/distant-truck-convoy.mp3",
+      "category": "vehicles",
+      "tags": [
+        "truck",
+        "convoy",
+        "military",
+        "engine",
+        "diesel",
+        "distant",
+        "rescue"
+      ],
+      "duration_s": 8.0,
+      "prompt": "distant convoy of heavy military trucks driving past, diesel engines rumbling",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/steel-door-creak-open",
+      "type": "sfx",
+      "file": "sfx/foley/steel-door-creak-open.mp3",
+      "category": "foley",
+      "tags": [
+        "metal",
+        "door",
+        "creak",
+        "open",
+        "groan",
+        "bunker",
+        "steel"
+      ],
+      "duration_s": 4.0,
+      "prompt": "heavy steel bunker door slowly creaking open, long metal groan",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "animation-video-series",
+      "added": "2026-11-06",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui-cartoon/fail-piano-lose-sting-alt",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/fail-piano-lose-sting-alt.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "fail",
+        "piano",
+        "lose",
+        "sting",
+        "comedic",
+        "game-over",
+        "descending"
+      ],
+      "duration_s": 2.5,
+      "prompt": "fail piano lose sting, descending comedic piano chord, game over",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/magic/angelic-choir-ahh-win-sting",
+      "type": "sfx",
+      "file": "sfx/magic/angelic-choir-ahh-win-sting.mp3",
+      "category": "magic",
+      "tags": [
+        "choir",
+        "ahh",
+        "angelic",
+        "heavenly",
+        "win",
+        "sting",
+        "reveal",
+        "positive"
+      ],
+      "duration_s": 3.0,
+      "prompt": "angelic choir ahh hit, heavenly win sting, short bright choir swell",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/epic-full-choir-orchestra-hit-alt",
+      "type": "sfx",
+      "file": "sfx/impacts/epic-full-choir-orchestra-hit-alt.mp3",
+      "category": "impacts",
+      "tags": [
+        "choir",
+        "orchestra",
+        "epic",
+        "hit",
+        "slam",
+        "cinematic",
+        "dark",
+        "triumphant",
+        "reveal"
+      ],
+      "duration_s": 4.0,
+      "prompt": "epic massive full choir hit with orchestra slam, cinematic, triumphant dark",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/explosions/distant-cannon-boom",
+      "type": "sfx",
+      "file": "sfx/explosions/distant-cannon-boom.mp3",
+      "category": "explosions",
+      "tags": [
+        "cannon",
+        "boom",
+        "distant",
+        "echo",
+        "ceremonial",
+        "deep",
+        "outdoor"
+      ],
+      "duration_s": 3.0,
+      "prompt": "single distant cannon boom echo, deep, ceremonial, outdoor",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/bow-arrow-release-thwip",
+      "type": "sfx",
+      "file": "sfx/foley/bow-arrow-release-thwip.mp3",
+      "category": "foley",
+      "tags": [
+        "bow",
+        "arrow",
+        "release",
+        "twang",
+        "whoosh",
+        "thwip",
+        "archery"
+      ],
+      "duration_s": 1.5,
+      "prompt": "bow and arrow release, string twang and arrow whoosh thwip",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "music/epic-cinematic/dark-villain-anthem-a",
+      "type": "music",
+      "file": "music/epic-cinematic/dark-villain-anthem-a.mp3",
+      "category": "epic-cinematic",
+      "tags": [
+        "dark",
+        "epic",
+        "villain",
+        "anthem",
+        "choir",
+        "taiko",
+        "brass",
+        "regal",
+        "menacing",
+        "climax"
+      ],
+      "duration_s": 213.6,
+      "prompt": "dark epic villain anthem, ominous male choir, low strings, taiko drums, brass, slow menacing build to massive climax, regal and evil, instrumental",
+      "generator": "Suno via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/epic-cinematic/dark-villain-anthem-b",
+      "type": "music",
+      "file": "music/epic-cinematic/dark-villain-anthem-b.mp3",
+      "category": "epic-cinematic",
+      "tags": [
+        "dark",
+        "epic",
+        "villain",
+        "anthem",
+        "choir",
+        "taiko",
+        "brass",
+        "regal",
+        "menacing",
+        "climax"
+      ],
+      "duration_s": 204.8,
+      "prompt": "dark epic villain anthem, ominous male choir, low strings, taiko drums, brass, slow menacing build to massive climax, regal and evil, instrumental",
+      "generator": "Suno via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/holiday-comedy/xmas-elf-caper-a",
+      "type": "music",
+      "file": "music/holiday-comedy/xmas-elf-caper-a.mp3",
+      "category": "holiday-comedy",
+      "tags": [
+        "christmas",
+        "holiday",
+        "sleigh-bells",
+        "celesta",
+        "pizzicato",
+        "bassoon",
+        "sneaky",
+        "mischievous",
+        "comedic",
+        "playful"
+      ],
+      "duration_s": 133.9,
+      "prompt": "Christmas holiday cartoon caper: sleigh bells, celesta, glockenspiel, plucky strings and bassoon, mischievous elf tiptoe, building to a joyful jingle-bell climax, instrumental",
+      "generator": "suno",
+      "added_by": "grading-shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "grading shorts days 33-40"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/phonk-trap/xmas-phonk-sleigh-808-a",
+      "type": "music",
+      "file": "music/phonk-trap/xmas-phonk-sleigh-808-a.mp3",
+      "category": "phonk-trap",
+      "tags": [
+        "phonk",
+        "trap",
+        "christmas",
+        "holiday",
+        "sleigh-bells",
+        "cowbell",
+        "808",
+        "drops",
+        "swagger",
+        "hype"
+      ],
+      "duration_s": 163.6,
+      "prompt": "festive Christmas phonk trap: sleigh bells, cowbell melody, heavy 808 bass, hard drops, swagger, energetic holiday hype, instrumental",
+      "generator": "suno",
+      "added_by": "grading-shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "grading shorts days 33-40"
+      ],
+      "notes": "",
+      "energy": "high",
+      "instrumental": true
+    },
+    {
+      "id": "music/comedic-sad/sad-violin-parody-a",
+      "type": "music",
+      "file": "music/comedic-sad/sad-violin-parody-a.mp3",
+      "category": "comedic-sad",
+      "tags": [
+        "sad",
+        "violin",
+        "melodramatic",
+        "parody",
+        "comedic",
+        "tearjerker",
+        "strings",
+        "fail"
+      ],
+      "duration_s": 188.8,
+      "prompt": "over-the-top melodramatic sad violin solo, comedic tearjerker parody, slow sobbing strings, instrumental",
+      "generator": "suno",
+      "added_by": "grading-shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "grading shorts days 33-40"
+      ],
+      "notes": "",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "music/holiday-comedy/xmas-elf-caper-b",
+      "type": "music",
+      "file": "music/holiday-comedy/xmas-elf-caper-b.mp3",
+      "category": "holiday-comedy",
+      "tags": [
+        "christmas",
+        "holiday",
+        "sleigh-bells",
+        "celesta",
+        "pizzicato",
+        "bassoon",
+        "sneaky",
+        "mischievous",
+        "comedic",
+        "playful"
+      ],
+      "duration_s": 140.0,
+      "prompt": "Christmas holiday cartoon caper: sleigh bells, celesta, glockenspiel, plucky strings and bassoon, mischievous elf tiptoe, building to a joyful jingle-bell climax, instrumental",
+      "generator": "suno",
+      "added_by": "grading-shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "grading shorts days 33-40"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/phonk-trap/xmas-phonk-sleigh-808-b",
+      "type": "music",
+      "file": "music/phonk-trap/xmas-phonk-sleigh-808-b.mp3",
+      "category": "phonk-trap",
+      "tags": [
+        "phonk",
+        "trap",
+        "christmas",
+        "holiday",
+        "sleigh-bells",
+        "cowbell",
+        "808",
+        "drops",
+        "swagger",
+        "hype"
+      ],
+      "duration_s": 156.5,
+      "prompt": "festive Christmas phonk trap: sleigh bells, cowbell melody, heavy 808 bass, hard drops, swagger, energetic holiday hype, instrumental",
+      "generator": "suno",
+      "added_by": "grading-shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "grading shorts days 33-40"
+      ],
+      "notes": "",
+      "energy": "high",
+      "instrumental": true
+    },
+    {
+      "id": "music/comedic-sad/sad-violin-parody-b",
+      "type": "music",
+      "file": "music/comedic-sad/sad-violin-parody-b.mp3",
+      "category": "comedic-sad",
+      "tags": [
+        "sad",
+        "violin",
+        "melodramatic",
+        "parody",
+        "comedic",
+        "tearjerker",
+        "strings",
+        "fail"
+      ],
+      "duration_s": 182.7,
+      "prompt": "over-the-top melodramatic sad violin solo, comedic tearjerker parody, slow sobbing strings, instrumental",
+      "generator": "suno",
+      "added_by": "grading-shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "grading shorts days 33-40"
+      ],
+      "notes": "",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/ui-cartoon/sleigh-bells-accent",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/sleigh-bells-accent.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "sleigh-bells",
+        "christmas",
+        "jingle",
+        "festive",
+        "accent",
+        "holiday"
+      ],
+      "duration_s": 1.5,
+      "prompt": "festive sleigh bells shake, short bright Christmas jingle accent",
+      "generator": "elevenlabs-sfx",
+      "added_by": "grading-shorts",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "music/comedic-documentary/goofy-whistling-ukulele-kazoo-a",
+      "type": "music",
+      "file": "music/comedic-documentary/goofy-whistling-ukulele-kazoo-a.mp3",
+      "category": "comedic-documentary",
+      "tags": [
+        "comedy",
+        "goofy",
+        "ukulele",
+        "whistle",
+        "kazoo",
+        "silly",
+        "bouncy",
+        "cartoon",
+        "fail",
+        "meme"
+      ],
+      "duration_s": 146.1,
+      "prompt": "goofy whistling ukulele comedy, silly bouncy kazoo, cartoon fail, instrumental",
+      "generator": "Suno via AI33",
+      "added_by": "Grading Shorts",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/comedic-documentary/goofy-whistling-ukulele-kazoo-b",
+      "type": "music",
+      "file": "music/comedic-documentary/goofy-whistling-ukulele-kazoo-b.mp3",
+      "category": "comedic-documentary",
+      "tags": [
+        "comedy",
+        "goofy",
+        "ukulele",
+        "whistle",
+        "kazoo",
+        "silly",
+        "bouncy",
+        "cartoon",
+        "fail",
+        "meme"
+      ],
+      "duration_s": 148.8,
+      "prompt": "goofy whistling ukulele comedy, silly bouncy kazoo, cartoon fail, instrumental",
+      "generator": "Suno via AI33",
+      "added_by": "Grading Shorts",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/creatures/racehorse-gallop-pass-by",
+      "type": "sfx",
+      "file": "sfx/creatures/racehorse-gallop-pass-by.mp3",
+      "category": "creatures",
+      "tags": [
+        "horse",
+        "gallop",
+        "hooves",
+        "racehorse",
+        "race",
+        "pass-by",
+        "thundering"
+      ],
+      "duration_s": 4.0,
+      "prompt": "racehorses galloping past close, thundering hooves on dirt track, single pass-by, no crowd, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "historia-oscura-shorts",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/gas-valve-hiss",
+      "type": "sfx",
+      "file": "sfx/machines/gas-valve-hiss.mp3",
+      "category": "machines",
+      "tags": [
+        "gas",
+        "valve",
+        "hiss",
+        "leak",
+        "pipe",
+        "steady"
+      ],
+      "duration_s": 3.0,
+      "prompt": "old gas valve turned on, steady hissing gas escaping from a pipe, quiet room, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "historia-oscura-shorts",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "music/synth-retro/retro-future-synth-comedy-a",
+      "type": "music",
+      "file": "music/synth-retro/retro-future-synth-comedy-a.mp3",
+      "category": "synth-retro",
+      "tags": [
+        "synth",
+        "retro-futuristic",
+        "comedy",
+        "playful",
+        "arpeggio",
+        "upbeat",
+        "future",
+        "sci-fi"
+      ],
+      "duration_s": 157.4,
+      "prompt": "quirky playful retro-futuristic synth comedy bed, bouncy analog arpeggios, plucky bass, light electronic drums, curious and upbeat, instrumental, intro build and climax",
+      "generator": "ai33 suno",
+      "added_by": "Doodle History (Hark)",
+      "added": "2026-11-20",
+      "used_in": [
+        "Doodle History #30"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/synth-retro/retro-future-synth-comedy-b",
+      "type": "music",
+      "file": "music/synth-retro/retro-future-synth-comedy-b.mp3",
+      "category": "synth-retro",
+      "tags": [
+        "synth",
+        "retro-futuristic",
+        "comedy",
+        "playful",
+        "arpeggio",
+        "upbeat",
+        "future",
+        "sci-fi"
+      ],
+      "duration_s": 166.5,
+      "prompt": "quirky playful retro-futuristic synth comedy bed, bouncy analog arpeggios, plucky bass, light electronic drums, curious and upbeat, instrumental, intro build and climax",
+      "generator": "ai33 suno",
+      "added_by": "Doodle History (Hark)",
+      "added": "2026-11-20",
+      "used_in": [
+        "Doodle History #30"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/ui-cartoon/cartoon-straw-slurp",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/cartoon-straw-slurp.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "slurp",
+        "straw",
+        "drink",
+        "cartoon",
+        "comedic",
+        "wet"
+      ],
+      "duration_s": 1.5,
+      "prompt": "short comedic cartoon slurp, someone sucking up liquid through a straw, wet and silly",
+      "generator": "ai33 elevenlabs sfx",
+      "added_by": "Doodle History (Hark)",
+      "added": "2026-11-20",
+      "used_in": [
+        "Doodle History #29"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/weapons/machine-gun-burst-vintage",
+      "type": "sfx",
+      "file": "sfx/weapons/machine-gun-burst-vintage.mp3",
+      "category": "weapons",
+      "tags": [
+        "machine-gun",
+        "gun",
+        "burst",
+        "gunfire",
+        "war",
+        "vintage",
+        "ww1",
+        "military",
+        "rapid-fire"
+      ],
+      "duration_s": 2.0,
+      "prompt": "vintage WWI-era machine gun firing a short rapid burst of about ten rounds outdoors, dry, clean single burst, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "historia-shorts-es",
+      "added": "2026-11-20",
+      "used_in": [
+        "Emu War short (ES history shorts)"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "music/comedic-documentary/sneaky-bassoon-prankster-a",
+      "type": "music",
+      "file": "music/comedic-documentary/sneaky-bassoon-prankster-a.mp3",
+      "category": "comedic-documentary",
+      "tags": [
+        "sneaky",
+        "mischievous",
+        "comedic",
+        "cartoon",
+        "bassoon",
+        "tuba",
+        "pizzicato",
+        "tiptoe",
+        "prankster",
+        "playful",
+        "meme",
+        "shorts"
+      ],
+      "duration_s": 120.0,
+      "prompt": "Sneaky mischievous comedic cartoon underscore, staccato bassoon and tuba melody over plucky pizzicato strings and light snare brushes, tiptoeing prankster mood, playful and bouncy, short phrases with stops for punchlines, intro, build and silly climax, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "Grading Shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "Grading Shorts days 25-32"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/comedic-documentary/sneaky-bassoon-prankster-b",
+      "type": "music",
+      "file": "music/comedic-documentary/sneaky-bassoon-prankster-b.mp3",
+      "category": "comedic-documentary",
+      "tags": [
+        "sneaky",
+        "mischievous",
+        "comedic",
+        "cartoon",
+        "bassoon",
+        "tuba",
+        "pizzicato",
+        "tiptoe",
+        "prankster",
+        "playful",
+        "meme",
+        "shorts"
+      ],
+      "duration_s": 106.7,
+      "prompt": "Sneaky mischievous comedic cartoon underscore, staccato bassoon and tuba melody over plucky pizzicato strings and light snare brushes, tiptoeing prankster mood, playful and bouncy, short phrases with stops for punchlines, intro, build and silly climax, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "Grading Shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "Grading Shorts days 25-32"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/fairy-tale-villain/dark-fairytale-villain-waltz-a",
+      "type": "music",
+      "file": "music/fairy-tale-villain/dark-fairytale-villain-waltz-a.mp3",
+      "category": "fairy-tale-villain",
+      "tags": [
+        "fairy-tale",
+        "villain",
+        "waltz",
+        "celesta",
+        "harp",
+        "pizzicato",
+        "bassoon",
+        "mischievous",
+        "elegant",
+        "sinister",
+        "build",
+        "choir",
+        "climax",
+        "disney-style"
+      ],
+      "duration_s": 184.5,
+      "prompt": "dark fairy tale villain waltz, celesta, harp, pizzicato strings and bassoon, mischievous and elegant, slowly builds to a grand sinister orchestral climax with choir, instrumental",
+      "generator": "Suno via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [
+        "Aura Ranked Day 47"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/fairy-tale-villain/dark-fairytale-villain-waltz-b",
+      "type": "music",
+      "file": "music/fairy-tale-villain/dark-fairytale-villain-waltz-b.mp3",
+      "category": "fairy-tale-villain",
+      "tags": [
+        "fairy-tale",
+        "villain",
+        "waltz",
+        "celesta",
+        "harp",
+        "pizzicato",
+        "bassoon",
+        "mischievous",
+        "elegant",
+        "sinister",
+        "build",
+        "choir",
+        "climax",
+        "disney-style"
+      ],
+      "duration_s": 182.6,
+      "prompt": "dark fairy tale villain waltz, celesta, harp, pizzicato strings and bassoon, mischievous and elegant, slowly builds to a grand sinister orchestral climax with choir, instrumental",
+      "generator": "Suno via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [
+        "Aura Ranked Day 47"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/transitions/storybook-page-turn-sparkle",
+      "type": "sfx",
+      "file": "sfx/transitions/storybook-page-turn-sparkle.mp3",
+      "category": "transitions",
+      "tags": [
+        "page",
+        "turn",
+        "flip",
+        "paper",
+        "storybook",
+        "sparkle",
+        "magic",
+        "shimmer",
+        "transition",
+        "fairy-tale"
+      ],
+      "duration_s": 1.5,
+      "prompt": "storybook page turn, crisp paper flip with a soft magical sparkle shimmer tail",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui-cartoon/chiptune-game-over-jingle",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/chiptune-game-over-jingle.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "8-bit",
+        "chiptune",
+        "game-over",
+        "retro",
+        "video-game",
+        "lose",
+        "fail",
+        "descending",
+        "jingle"
+      ],
+      "duration_s": 2.5,
+      "prompt": "retro 8-bit video game over jingle, short descending chiptune melody, square wave",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/two-note-brand-sting",
+      "type": "sfx",
+      "file": "sfx/impacts/two-note-brand-sting.mp3",
+      "category": "impacts",
+      "tags": [
+        "brand",
+        "sting",
+        "logo",
+        "two-note",
+        "signature",
+        "synth-bass",
+        "bell",
+        "verdict",
+        "stinger"
+      ],
+      "duration_s": 1.5,
+      "prompt": "short two-note signature brand sting, punchy deep synth bass hit and bright bell, logo sound, clean",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui-cartoon/chiptune-blip-select",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/chiptune-blip-select.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "8-bit",
+        "chiptune",
+        "blip",
+        "select",
+        "menu",
+        "retro",
+        "video-game",
+        "ui",
+        "square-wave"
+      ],
+      "duration_s": 0.7,
+      "prompt": "single 8-bit chiptune blip, retro game menu select sound, square wave",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Aura Ranked",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "music/comedic-sneaky/cartoon-sneaky-bassoon-pizzicato-a",
+      "type": "music",
+      "file": "music/comedic-sneaky/cartoon-sneaky-bassoon-pizzicato-a.mp3",
+      "category": "comedic-sneaky",
+      "tags": [
+        "sneaky",
+        "comedic",
+        "cartoon",
+        "bassoon",
+        "pizzicato",
+        "tiptoe",
+        "mischievous",
+        "quiz",
+        "question"
+      ],
+      "duration_s": 126.9,
+      "prompt": "sneaky comedic cartoon underscore, staccato bassoon and pizzicato strings, tiptoeing mischievous mood, light woodblock and soft snare, playful sly build with a cheeky ending, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "Grading Shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "Grading Shorts Day 9"
+      ],
+      "notes": "Question-beat sneak cue; distinct from the oud/darbuka sneaky cue (classic cartoon bassoon). Generated with the guard overridden on purpose: guard matched middle-eastern-sneaky-oud by words only.",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/tragic-dramatic/melodramatic-sad-violin-meme-a",
+      "type": "music",
+      "file": "music/tragic-dramatic/melodramatic-sad-violin-meme-a.mp3",
+      "category": "tragic-dramatic",
+      "tags": [
+        "sad",
+        "violin",
+        "melodramatic",
+        "tragic",
+        "meme",
+        "emotional-damage",
+        "comedic-sadness"
+      ],
+      "duration_s": 207.5,
+      "prompt": "melodramatic sad solo violin, tragic emotional meme mood, slow weeping vibrato melody over soft strings and gentle piano, over-the-top comedic sadness, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "Grading Shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "Grading Shorts Day 9"
+      ],
+      "notes": "Over-the-top sad violin for emotional-damage / bad-grade beats.",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "music/comedic-sneaky/cartoon-sneaky-bassoon-pizzicato-b",
+      "type": "music",
+      "file": "music/comedic-sneaky/cartoon-sneaky-bassoon-pizzicato-b.mp3",
+      "category": "comedic-sneaky",
+      "tags": [
+        "sneaky",
+        "comedic",
+        "cartoon",
+        "bassoon",
+        "pizzicato",
+        "tiptoe",
+        "mischievous",
+        "quiz",
+        "question"
+      ],
+      "duration_s": 108.5,
+      "prompt": "sneaky comedic cartoon underscore, staccato bassoon and pizzicato strings, tiptoeing mischievous mood, light woodblock and soft snare, playful sly build with a cheeky ending, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "Grading Shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "Grading Shorts Day 9"
+      ],
+      "notes": "Question-beat sneak cue; distinct from the oud/darbuka sneaky cue (classic cartoon bassoon). Generated with the guard overridden on purpose: guard matched middle-eastern-sneaky-oud by words only.",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/tragic-dramatic/melodramatic-sad-violin-meme-b",
+      "type": "music",
+      "file": "music/tragic-dramatic/melodramatic-sad-violin-meme-b.mp3",
+      "category": "tragic-dramatic",
+      "tags": [
+        "sad",
+        "violin",
+        "melodramatic",
+        "tragic",
+        "meme",
+        "emotional-damage",
+        "comedic-sadness"
+      ],
+      "duration_s": 199.6,
+      "prompt": "melodramatic sad solo violin, tragic emotional meme mood, slow weeping vibrato melody over soft strings and gentle piano, over-the-top comedic sadness, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "Grading Shorts",
+      "added": "2026-11-20",
+      "used_in": [
+        "Grading Shorts Day 9"
+      ],
+      "notes": "Over-the-top sad violin for emotional-damage / bad-grade beats.",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/creatures/cat-meow-curious",
+      "type": "sfx",
+      "file": "sfx/creatures/cat-meow-curious.mp3",
+      "category": "creatures",
+      "tags": [
+        "cat",
+        "meow",
+        "kitten",
+        "pet",
+        "curious",
+        "animal"
+      ],
+      "duration_s": 1.5,
+      "prompt": "single domestic cat meow, curious short meow, clean, close mic",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Historias Oscuras ES",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/bats-wings-flutter-burst",
+      "type": "sfx",
+      "file": "sfx/creatures/bats-wings-flutter-burst.mp3",
+      "category": "creatures",
+      "tags": [
+        "bats",
+        "wings",
+        "flutter",
+        "flapping",
+        "swarm",
+        "cave",
+        "animal"
+      ],
+      "duration_s": 2.5,
+      "prompt": "flock of bats wings fluttering burst, leathery wing flaps, short",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Historias Oscuras ES",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/pigeon-wings-takeoff-coo",
+      "type": "sfx",
+      "file": "sfx/creatures/pigeon-wings-takeoff-coo.mp3",
+      "category": "creatures",
+      "tags": [
+        "pigeon",
+        "dove",
+        "bird",
+        "wings",
+        "flapping",
+        "takeoff",
+        "coo"
+      ],
+      "duration_s": 2.0,
+      "prompt": "pigeon wings flapping takeoff with a soft coo, clean",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Historias Oscuras ES",
+      "added": "2026-11-20",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/bubblegum-bubble-pop",
+      "type": "sfx",
+      "file": "sfx/foley/bubblegum-bubble-pop.mp3",
+      "category": "foley",
+      "tags": [
+        "bubblegum",
+        "pop",
+        "wet",
+        "snap"
+      ],
+      "duration_s": 1.0,
+      "prompt": "realistic bubblegum bubble popping, wet sticky snap, close-up",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/latex-balloon-pop",
+      "type": "sfx",
+      "file": "sfx/impacts/latex-balloon-pop.mp3",
+      "category": "impacts",
+      "tags": [
+        "balloon",
+        "pop",
+        "burst",
+        "latex"
+      ],
+      "duration_s": 1.0,
+      "prompt": "latex balloon bursting loudly, sharp realistic pop with short room tail",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/transitions/dart-flyby-zip",
+      "type": "sfx",
+      "file": "sfx/transitions/dart-flyby-zip.mp3",
+      "category": "transitions",
+      "tags": [
+        "dart",
+        "flyby",
+        "zip",
+        "whiz",
+        "projectile"
+      ],
+      "duration_s": 1.0,
+      "prompt": "small dart whizzing past the microphone at high speed, short airy fly-by zip",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/fire-ring-flythrough-whoosh",
+      "type": "sfx",
+      "file": "sfx/foley/fire-ring-flythrough-whoosh.mp3",
+      "category": "foley",
+      "tags": [
+        "fire",
+        "whoosh",
+        "flame",
+        "ring",
+        "crackle"
+      ],
+      "duration_s": 2.0,
+      "prompt": "roaring fire whoosh as camera flies through a ring of flames, burst of flame and crackle",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/dart-hit-cork-thunk",
+      "type": "sfx",
+      "file": "sfx/impacts/dart-hit-cork-thunk.mp3",
+      "category": "impacts",
+      "tags": [
+        "dart",
+        "thunk",
+        "target",
+        "cork",
+        "hit"
+      ],
+      "duration_s": 1.2,
+      "prompt": "steel-tipped dart hitting a cork dartboard target, solid tight thunk with slight wobble vibration",
+      "generator": "eleven_text_to_sound_v3",
+      "added_by": "insta-recreation",
+      "added": "2026-11-22",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "music/hip-hop/villain-lofi-trap-commentary-a",
+      "type": "music",
+      "file": "music/hip-hop/villain-lofi-trap-commentary-a.mp3",
+      "category": "hip-hop",
+      "tags": [
+        "lofi",
+        "trap",
+        "villain",
+        "mischievous",
+        "commentary",
+        "pizzicato",
+        "bells",
+        "808",
+        "110bpm",
+        "youtube",
+        "background"
+      ],
+      "duration_s": 162.5,
+      "prompt": "mischievous villain lofi trap beat for YouTube commentary, 110 bpm, plucky pizzicato and muted synth bells, soft 808 and crisp snaps, sly playful minor key, light enough to sit under talking, instrumental, intro build climax",
+      "generator": "Suno via AI33",
+      "added_by": "villain-ranking-channel",
+      "added": "2026-11-26",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/hip-hop/villain-lofi-trap-commentary-b",
+      "type": "music",
+      "file": "music/hip-hop/villain-lofi-trap-commentary-b.mp3",
+      "category": "hip-hop",
+      "tags": [
+        "lofi",
+        "trap",
+        "villain",
+        "mischievous",
+        "commentary",
+        "pizzicato",
+        "bells",
+        "808",
+        "110bpm",
+        "youtube",
+        "background"
+      ],
+      "duration_s": 146.6,
+      "prompt": "mischievous villain lofi trap beat for YouTube commentary, 110 bpm, plucky pizzicato and muted synth bells, soft 808 and crisp snaps, sly playful minor key, light enough to sit under talking, instrumental, intro build climax",
+      "generator": "Suno via AI33",
+      "added_by": "villain-ranking-channel",
+      "added": "2026-11-26",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/lofi/corporate-lofi-rhodes-explainer-bed-a",
+      "type": "music",
+      "file": "music/lofi/corporate-lofi-rhodes-explainer-bed-a.mp3",
+      "category": "lofi",
+      "tags": [
+        "lofi",
+        "corporate",
+        "business",
+        "finance",
+        "explainer",
+        "documentary",
+        "narration-bed",
+        "rhodes",
+        "marimba",
+        "sub-bass",
+        "calm",
+        "curious",
+        "118bpm"
+      ],
+      "duration_s": 196.9,
+      "prompt": "Soft corporate lo-fi business documentary narration bed, warm Rhodes electric piano chords, muted marimba plucks, deep round sub-bass, soft dusty kick and shaker, steady 118 BPM, calm and curious, unobtrusive under voice-over, gentle intro, slow build, warm climax, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Full-length instrumental cue with intro, build and climax; sits well as a constant bed ~24 dB under voice.",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "music/lofi/corporate-lofi-rhodes-explainer-bed-b",
+      "type": "music",
+      "file": "music/lofi/corporate-lofi-rhodes-explainer-bed-b.mp3",
+      "category": "lofi",
+      "tags": [
+        "lofi",
+        "corporate",
+        "business",
+        "finance",
+        "explainer",
+        "documentary",
+        "narration-bed",
+        "rhodes",
+        "marimba",
+        "sub-bass",
+        "calm",
+        "curious",
+        "118bpm"
+      ],
+      "duration_s": 203.2,
+      "prompt": "Soft corporate lo-fi business documentary narration bed, warm Rhodes electric piano chords, muted marimba plucks, deep round sub-bass, soft dusty kick and shaker, steady 118 BPM, calm and curious, unobtrusive under voice-over, gentle intro, slow build, warm climax, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Full-length instrumental cue with intro, build and climax; sits well as a constant bed ~24 dB under voice.",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "music/dark-electronic/dark-tech-finance-pulse-bed-a",
+      "type": "music",
+      "file": "music/dark-electronic/dark-tech-finance-pulse-bed-a.mp3",
+      "category": "dark-electronic",
+      "tags": [
+        "dark",
+        "minimal",
+        "tech",
+        "finance",
+        "business",
+        "documentary",
+        "narration-bed",
+        "sub-bass",
+        "four-on-the-floor",
+        "ticking",
+        "uneasy",
+        "tension",
+        "124bpm"
+      ],
+      "duration_s": 220.1,
+      "prompt": "Dark minimal tech-finance documentary underscore, deep sub-bass pulse, muted four-on-the-floor kick at 124 BPM, ticking hi-hats, sparse detuned synth stabs, uneasy but controlled, slow build to a tense climax, narration bed, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Full-length instrumental cue with intro, build and climax; sits well as a constant bed ~24 dB under voice.",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/dark-electronic/dark-tech-finance-pulse-bed-b",
+      "type": "music",
+      "file": "music/dark-electronic/dark-tech-finance-pulse-bed-b.mp3",
+      "category": "dark-electronic",
+      "tags": [
+        "dark",
+        "minimal",
+        "tech",
+        "finance",
+        "business",
+        "documentary",
+        "narration-bed",
+        "sub-bass",
+        "four-on-the-floor",
+        "ticking",
+        "uneasy",
+        "tension",
+        "124bpm"
+      ],
+      "duration_s": 209.6,
+      "prompt": "Dark minimal tech-finance documentary underscore, deep sub-bass pulse, muted four-on-the-floor kick at 124 BPM, ticking hi-hats, sparse detuned synth stabs, uneasy but controlled, slow build to a tense climax, narration bed, instrumental",
+      "generator": "Suno via AI33 (/v1s/task/music-generation)",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Full-length instrumental cue with intro, build and climax; sits well as a constant bed ~24 dB under voice.",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/foley/paper-clipping-slap-desk-crisp",
+      "type": "sfx",
+      "file": "sfx/foley/paper-clipping-slap-desk-crisp.mp3",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "slap",
+        "clipping",
+        "newspaper",
+        "desk",
+        "crisp",
+        "dry",
+        "collage",
+        "cutout"
+      ],
+      "duration_s": 0.4,
+      "prompt": "Single crisp paper newspaper clipping slapped flat onto a wooden desk, dry close-up slap, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/paper-stack-slap-heavy",
+      "type": "sfx",
+      "file": "sfx/foley/paper-stack-slap-heavy.mp3",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "slap",
+        "documents",
+        "stack",
+        "desk",
+        "thick",
+        "heavy",
+        "collage"
+      ],
+      "duration_s": 0.6,
+      "prompt": "Heavy stack of paper documents slapped down onto a wooden desk, single thick paper slap, dry, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/paper-cutout-slap-light",
+      "type": "sfx",
+      "file": "sfx/foley/paper-cutout-slap-light.mp3",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "slap",
+        "cutout",
+        "photo",
+        "corkboard",
+        "light",
+        "short",
+        "collage"
+      ],
+      "duration_s": 0.3,
+      "prompt": "Light paper photo cutout slapping onto a corkboard, single short paper slap, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/transitions/long-airy-whoosh-passby",
+      "type": "sfx",
+      "file": "sfx/transitions/long-airy-whoosh-passby.mp3",
+      "category": "transitions",
+      "tags": [
+        "whoosh",
+        "swoosh",
+        "long",
+        "airy",
+        "pass-by",
+        "smooth",
+        "transition",
+        "clean"
+      ],
+      "duration_s": 1.4,
+      "prompt": "Long smooth airy whoosh pass-by, two seconds, clean transition, no impact, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/impacts/digital-pixel-shatter",
+      "type": "sfx",
+      "file": "sfx/impacts/digital-pixel-shatter.mp3",
+      "category": "impacts",
+      "tags": [
+        "shatter",
+        "pixel",
+        "digital",
+        "glass",
+        "crystalline",
+        "particles",
+        "sparkle",
+        "disintegrate",
+        "sci-fi",
+        "ui"
+      ],
+      "duration_s": 1.5,
+      "prompt": "Digital pixel shatter, glassy crystalline break dissolving into tiny sparkling particles, sci-fi UI, single sound",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/ui-cartoon/balloon-pixel-burst-shatter",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/balloon-pixel-burst-shatter.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "balloon",
+        "burst",
+        "pop",
+        "pixel",
+        "particles",
+        "glitch",
+        "shatter",
+        "cartoon",
+        "bubble"
+      ],
+      "duration_s": 1.3,
+      "prompt": "Cartoon balloon bursting into digital pixel particles, glitchy crystalline shatter with sparkly tail",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/ui-cartoon/balloon-rubber-squeak-poke",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/balloon-rubber-squeak-poke.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "balloon",
+        "rubber",
+        "squeak",
+        "poke",
+        "stretch",
+        "cartoon",
+        "comedic"
+      ],
+      "duration_s": 1.0,
+      "prompt": "Rubber balloon squeak when poked with a finger, single stretchy squeak, comedic",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/ui-cartoon/sad-violin-sting-melodrama",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/sad-violin-sting-melodrama.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "violin",
+        "sad",
+        "sting",
+        "tearful",
+        "melodrama",
+        "comedic",
+        "descending"
+      ],
+      "duration_s": 2.5,
+      "prompt": "Short soft sad solo violin sting, one tearful descending phrase, comedic melodrama",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/costume-fabric-rip",
+      "type": "sfx",
+      "file": "sfx/foley/costume-fabric-rip.mp3",
+      "category": "foley",
+      "tags": [
+        "fabric",
+        "rip",
+        "tear",
+        "cloth",
+        "costume",
+        "quick"
+      ],
+      "duration_s": 0.8,
+      "prompt": "Cheap thin costume fabric ripping and falling away, single quick fabric rip",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/padlock-snap-shut-click",
+      "type": "sfx",
+      "file": "sfx/foley/padlock-snap-shut-click.mp3",
+      "category": "foley",
+      "tags": [
+        "padlock",
+        "lock",
+        "snap",
+        "click",
+        "metal",
+        "shut",
+        "secure"
+      ],
+      "duration_s": 0.7,
+      "prompt": "Metal padlock snapping shut, single crisp mechanical click",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/foley/envelope-slide-under-door",
+      "type": "sfx",
+      "file": "sfx/foley/envelope-slide-under-door.mp3",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "envelope",
+        "slide",
+        "floor",
+        "door",
+        "letter",
+        "invoice"
+      ],
+      "duration_s": 1.4,
+      "prompt": "Paper envelope sliding across a wooden floor under a door, single paper slide",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/alarms/smoke-detector-chirp",
+      "type": "sfx",
+      "file": "sfx/alarms/smoke-detector-chirp.mp3",
+      "category": "alarms",
+      "tags": [
+        "smoke-alarm",
+        "smoke-detector",
+        "chirp",
+        "beep",
+        "warning",
+        "short",
+        "electronic"
+      ],
+      "duration_s": 0.2,
+      "prompt": "Single high-pitched smoke detector chirp, short electronic beep",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/impacts/cardboard-boxes-tumble-crash",
+      "type": "sfx",
+      "file": "sfx/impacts/cardboard-boxes-tumble-crash.mp3",
+      "category": "impacts",
+      "tags": [
+        "cardboard",
+        "boxes",
+        "tumble",
+        "crash",
+        "pile",
+        "fall",
+        "clutter",
+        "door-burst"
+      ],
+      "duration_s": 2.3,
+      "prompt": "Stack of cardboard boxes bursting out of a doorway and tumbling onto the floor, crash",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/water/underwater-plunge-whoosh",
+      "type": "sfx",
+      "file": "sfx/water/underwater-plunge-whoosh.mp3",
+      "category": "water",
+      "tags": [
+        "underwater",
+        "plunge",
+        "dive",
+        "splash",
+        "whoosh",
+        "bubbles",
+        "muffled",
+        "transition"
+      ],
+      "duration_s": 2.0,
+      "prompt": "Camera plunging underwater, splash into muffled underwater whoosh with bubbles",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "How Money Works clone",
+      "added": "2026-11-26",
+      "used_in": [
+        "How Money Works clone (AI bubble video)"
+      ],
+      "notes": "Trimmed to the single sound and peak-normalised to -1 dBFS from the raw generation."
+    },
+    {
+      "id": "sfx/impacts/meme-vine-boom",
+      "type": "sfx",
+      "file": "sfx/impacts/meme-vine-boom.mp3",
+      "category": "impacts",
+      "tags": [
+        "vine-boom",
+        "meme",
+        "boom",
+        "bass",
+        "stinger",
+        "comedic",
+        "emphasis"
+      ],
+      "duration_s": 1.5,
+      "prompt": "meme vine boom: single deep punchy bass boom stinger with short reverb tail, comedic dramatic emphasis",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "villain-ranking-channel",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/power-grid-shutdown",
+      "type": "sfx",
+      "file": "sfx/machines/power-grid-shutdown.mp3",
+      "category": "machines",
+      "tags": [
+        "power",
+        "shutdown",
+        "blackout",
+        "hum",
+        "wind-down",
+        "electric",
+        "grid",
+        "lights-out"
+      ],
+      "duration_s": 4.0,
+      "prompt": "electrical power failure, big transformer hum winding down to silence with a final heavy relay clunk",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/light-switch-click",
+      "type": "sfx",
+      "file": "sfx/foley/light-switch-click.mp3",
+      "category": "foley",
+      "tags": [
+        "light-switch",
+        "click",
+        "switch",
+        "lights",
+        "off",
+        "on"
+      ],
+      "duration_s": 0.5,
+      "prompt": "single plastic wall light switch click, clean, close mic",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/gas-generator-running-loop",
+      "type": "sfx",
+      "file": "sfx/machines/gas-generator-running-loop.mp3",
+      "category": "machines",
+      "tags": [
+        "generator",
+        "engine",
+        "petrol",
+        "running",
+        "loop",
+        "power",
+        "backup"
+      ],
+      "duration_s": 8.0,
+      "prompt": "small portable gasoline generator starting with pull cord then running steady, loopable",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/hammer-on-anvil",
+      "type": "sfx",
+      "file": "sfx/foley/hammer-on-anvil.mp3",
+      "category": "foley",
+      "tags": [
+        "hammer",
+        "anvil",
+        "blacksmith",
+        "metal",
+        "strike",
+        "forge",
+        "building"
+      ],
+      "duration_s": 2.0,
+      "prompt": "blacksmith hammer striking an anvil three times, metallic ring",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/axe-chopping-wood",
+      "type": "sfx",
+      "file": "sfx/foley/axe-chopping-wood.mp3",
+      "category": "foley",
+      "tags": [
+        "axe",
+        "chop",
+        "wood",
+        "log",
+        "split",
+        "lumber"
+      ],
+      "duration_s": 2.0,
+      "prompt": "axe chopping into a wooden log twice, solid thunk and split",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/hand-saw-wood",
+      "type": "sfx",
+      "file": "sfx/foley/hand-saw-wood.mp3",
+      "category": "foley",
+      "tags": [
+        "saw",
+        "sawing",
+        "wood",
+        "plank",
+        "carpentry",
+        "building"
+      ],
+      "duration_s": 3.0,
+      "prompt": "hand saw sawing through a wooden plank, four strokes",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui-cartoon/cartoon-boing",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/cartoon-boing.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "boing",
+        "spring",
+        "bounce",
+        "cartoon",
+        "comedic"
+      ],
+      "duration_s": 0.8,
+      "prompt": "cartoon spring boing bounce, comedic, short",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/shopping-cart-rattle",
+      "type": "sfx",
+      "file": "sfx/foley/shopping-cart-rattle.mp3",
+      "category": "foley",
+      "tags": [
+        "shopping-cart",
+        "trolley",
+        "supermarket",
+        "rattle",
+        "rolling",
+        "store"
+      ],
+      "duration_s": 3.0,
+      "prompt": "empty metal supermarket shopping cart rolling and rattling across a tiled floor",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/can-opener-crank",
+      "type": "sfx",
+      "file": "sfx/foley/can-opener-crank.mp3",
+      "category": "foley",
+      "tags": [
+        "can",
+        "tin",
+        "can-opener",
+        "crank",
+        "food",
+        "kitchen"
+      ],
+      "duration_s": 2.5,
+      "prompt": "manual can opener cranking open a tin can, metallic clicks and lid pop",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/marker-scribble",
+      "type": "sfx",
+      "file": "sfx/foley/marker-scribble.mp3",
+      "category": "foley",
+      "tags": [
+        "marker",
+        "pen",
+        "scribble",
+        "drawing",
+        "paper",
+        "sketch",
+        "writing"
+      ],
+      "duration_s": 1.5,
+      "prompt": "felt marker pen quickly scribbling and drawing on paper",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/wolf-howl-distant",
+      "type": "sfx",
+      "file": "sfx/creatures/wolf-howl-distant.mp3",
+      "category": "creatures",
+      "tags": [
+        "wolf",
+        "howl",
+        "night",
+        "distant",
+        "lonely",
+        "wild"
+      ],
+      "duration_s": 4.0,
+      "prompt": "single lone wolf howling in the distance at night, echo",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/radio/radio-static-tuning",
+      "type": "sfx",
+      "file": "sfx/radio/radio-static-tuning.mp3",
+      "category": "radio",
+      "tags": [
+        "radio",
+        "static",
+        "tuning",
+        "dial",
+        "hiss",
+        "empty",
+        "signal"
+      ],
+      "duration_s": 4.0,
+      "prompt": "old radio dial tuning through empty static channels, hiss and crackle, no voices",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/stomach-growl",
+      "type": "sfx",
+      "file": "sfx/foley/stomach-growl.mp3",
+      "category": "foley",
+      "tags": [
+        "stomach",
+        "growl",
+        "hungry",
+        "rumble",
+        "comedic",
+        "belly"
+      ],
+      "duration_s": 2.0,
+      "prompt": "loud hungry stomach growl rumble, comedic",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/toaster-pop",
+      "type": "sfx",
+      "file": "sfx/foley/toaster-pop.mp3",
+      "category": "foley",
+      "tags": [
+        "toaster",
+        "pop",
+        "toast",
+        "kitchen",
+        "spring",
+        "ding"
+      ],
+      "duration_s": 1.5,
+      "prompt": "toaster popping up toast, spring clunk and ding",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/control-room-alarm-beeping",
+      "type": "sfx",
+      "file": "sfx/machines/control-room-alarm-beeping.mp3",
+      "category": "machines",
+      "tags": [
+        "alarm",
+        "beeping",
+        "warning",
+        "control-room",
+        "industrial",
+        "power-plant"
+      ],
+      "duration_s": 3.0,
+      "prompt": "industrial control room warning alarm beeping repeatedly, electronic",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/bicycle-bell",
+      "type": "sfx",
+      "file": "sfx/vehicles/bicycle-bell.mp3",
+      "category": "vehicles",
+      "tags": [
+        "bicycle",
+        "bike",
+        "bell",
+        "ring",
+        "cheerful"
+      ],
+      "duration_s": 1.0,
+      "prompt": "bicycle bell ringing twice, bright ring",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/goat-bleat",
+      "type": "sfx",
+      "file": "sfx/creatures/goat-bleat.mp3",
+      "category": "creatures",
+      "tags": [
+        "goat",
+        "bleat",
+        "farm",
+        "animal",
+        "comedic"
+      ],
+      "duration_s": 1.5,
+      "prompt": "single goat bleating, comedic",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui-cartoon/number-counter-rolling",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/number-counter-rolling.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "counter",
+        "ticking",
+        "rolling",
+        "numbers",
+        "scoreboard",
+        "tally",
+        "ui"
+      ],
+      "duration_s": 2.0,
+      "prompt": "fast mechanical number counter rolling and ticking, like a scoreboard or slot machine, ends with a click",
+      "generator": "elevenlabs-sfx via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "music/comedic-documentary/quirky-synth-marimba-explainer-a",
+      "type": "music",
+      "file": "music/comedic-documentary/quirky-synth-marimba-explainer-a.mp3",
+      "category": "comedic-documentary",
+      "tags": [
+        "quirky",
+        "playful",
+        "synth",
+        "marimba",
+        "explainer",
+        "curious",
+        "what-if",
+        "science",
+        "bouncy",
+        "narration-bed"
+      ],
+      "duration_s": 184.5,
+      "prompt": "quirky playful analog synth and marimba explainer bed, bouncy and curious, light electronic percussion, plucky bass, whimsical science what-if mood, steady medium tempo, instrumental, intro build climax",
+      "generator": "elevenlabs-music via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/comedic-documentary/quirky-synth-marimba-explainer-b",
+      "type": "music",
+      "file": "music/comedic-documentary/quirky-synth-marimba-explainer-b.mp3",
+      "category": "comedic-documentary",
+      "tags": [
+        "quirky",
+        "playful",
+        "synth",
+        "marimba",
+        "explainer",
+        "curious",
+        "what-if",
+        "science",
+        "bouncy",
+        "narration-bed"
+      ],
+      "duration_s": 183.9,
+      "prompt": "quirky playful analog synth and marimba explainer bed, bouncy and curious, light electronic percussion, plucky bass, whimsical science what-if mood, steady medium tempo, instrumental, intro build climax",
+      "generator": "elevenlabs-music via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/tragic-dramatic/lonely-empty-world-ambient-a",
+      "type": "music",
+      "file": "music/tragic-dramatic/lonely-empty-world-ambient-a.mp3",
+      "category": "tragic-dramatic",
+      "tags": [
+        "lonely",
+        "empty",
+        "post-apocalyptic",
+        "ambient",
+        "piano",
+        "reverb-guitar",
+        "melancholic",
+        "beautiful",
+        "isolation",
+        "narration-bed"
+      ],
+      "duration_s": 234.0,
+      "prompt": "lonely post-apocalyptic empty city ambient, sparse felt piano, distant reverb guitar, soft airy pads, melancholic and beautiful, slow build to an emotional swell, instrumental",
+      "generator": "elevenlabs-music via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/tragic-dramatic/lonely-empty-world-ambient-b",
+      "type": "music",
+      "file": "music/tragic-dramatic/lonely-empty-world-ambient-b.mp3",
+      "category": "tragic-dramatic",
+      "tags": [
+        "lonely",
+        "empty",
+        "post-apocalyptic",
+        "ambient",
+        "piano",
+        "reverb-guitar",
+        "melancholic",
+        "beautiful",
+        "isolation",
+        "narration-bed"
+      ],
+      "duration_s": 254.0,
+      "prompt": "lonely post-apocalyptic empty city ambient, sparse felt piano, distant reverb guitar, soft airy pads, melancholic and beautiful, slow build to an emotional swell, instrumental",
+      "generator": "elevenlabs-music via ai33",
+      "added_by": "hark",
+      "added": "2026-11-15",
+      "used_in": [
+        "what-if-13-14"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/impacts/meme-bass-boom-thud",
+      "type": "sfx",
+      "file": "sfx/impacts/meme-bass-boom-thud.mp3",
+      "category": "impacts",
+      "tags": [
+        "meme",
+        "boom",
+        "bass",
+        "thud",
+        "reveal",
+        "comedic",
+        "vine-boom"
+      ],
+      "duration_s": 1.5,
+      "prompt": "deep reverberant meme bass boom thud, single hit, comedic dramatic reveal",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Grading Shorts (savage student)",
+      "added": "2026-11-17",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/crowds/sitcom-audience-laugh",
+      "type": "sfx",
+      "file": "sfx/crowds/sitcom-audience-laugh.mp3",
+      "category": "crowds",
+      "tags": [
+        "laugh",
+        "laughter",
+        "sitcom",
+        "audience",
+        "crowd",
+        "comedy",
+        "funny"
+      ],
+      "duration_s": 4.0,
+      "prompt": "sitcom studio audience laughter burst, big laugh then fades",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Grading Shorts (savage student)",
+      "added": "2026-11-17",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/crowds/classroom-oooh-tease",
+      "type": "sfx",
+      "file": "sfx/crowds/classroom-oooh-tease.mp3",
+      "category": "crowds",
+      "tags": [
+        "oooh",
+        "crowd",
+        "students",
+        "classroom",
+        "tease",
+        "reaction",
+        "surprise"
+      ],
+      "duration_s": 2.5,
+      "prompt": "small crowd reacting oooh in surprise, classroom students teasing ooooh",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Grading Shorts (savage student)",
+      "added": "2026-11-17",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/vine-boom",
+      "type": "sfx",
+      "file": "sfx/memes/vine-boom.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "boom",
+        "vine",
+        "reveal"
+      ],
+      "duration_s": 1.3,
+      "prompt": "Vine boom meme sound",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/bruh",
+      "type": "sfx",
+      "file": "sfx/memes/bruh.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "bruh",
+        "voice",
+        "reaction"
+      ],
+      "duration_s": 5.1,
+      "prompt": "Bruh meme voice",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/emotional-damage",
+      "type": "sfx",
+      "file": "sfx/memes/emotional-damage.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "voice",
+        "roast",
+        "damage"
+      ],
+      "duration_s": 3.4,
+      "prompt": "Emotional damage meme voice (Steven He)",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/taco-bell-bong",
+      "type": "sfx",
+      "file": "sfx/memes/taco-bell-bong.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "bong",
+        "reveal"
+      ],
+      "duration_s": 2.0,
+      "prompt": "Taco Bell bong meme",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/metal-pipe-clang",
+      "type": "sfx",
+      "file": "sfx/memes/metal-pipe-clang.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "clang",
+        "fail"
+      ],
+      "duration_s": 2.8,
+      "prompt": "Metal pipe falling clang meme",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/anime-wow",
+      "type": "sfx",
+      "file": "sfx/memes/anime-wow.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "wow",
+        "anime",
+        "impressed"
+      ],
+      "duration_s": 4.2,
+      "prompt": "Anime wow meme",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/huh-cat",
+      "type": "sfx",
+      "file": "sfx/memes/huh-cat.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "huh",
+        "confused",
+        "cat"
+      ],
+      "duration_s": 0.3,
+      "prompt": "Huh cat meme",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/rizz",
+      "type": "sfx",
+      "file": "sfx/memes/rizz.mp3",
+      "category": "memes",
+      "tags": [
+        "meme",
+        "rizz",
+        "sparkle"
+      ],
+      "duration_s": 1.9,
+      "prompt": "Rizz meme sound",
+      "generator": "real internet meme sound (myinstants.com)",
+      "added_by": "Grading Shorts (Joe)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "music/meme-comedy/sneaky-bassoon-pizzicato-mischief-a",
+      "type": "music",
+      "file": "music/meme-comedy/sneaky-bassoon-pizzicato-mischief-a.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "comedy",
+        "sneaky",
+        "bassoon",
+        "pizzicato",
+        "cartoon",
+        "playful"
+      ],
+      "duration_s": 136.9,
+      "prompt": "funny sneaky meme comedy music, bouncy bassoon and pizzicato strings, tiptoe cartoon mischief",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/sneaky-bassoon-pizzicato-mischief-b",
+      "type": "music",
+      "file": "music/meme-comedy/sneaky-bassoon-pizzicato-mischief-b.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "comedy",
+        "sneaky",
+        "bassoon",
+        "pizzicato",
+        "cartoon",
+        "playful"
+      ],
+      "duration_s": 124.1,
+      "prompt": "funny sneaky meme comedy music, bouncy bassoon and pizzicato strings, tiptoe cartoon mischief",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/sad-violin-melodrama-a",
+      "type": "music",
+      "file": "music/meme-comedy/sad-violin-melodrama-a.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "sad",
+        "violin",
+        "melodrama",
+        "comedic",
+        "emotional"
+      ],
+      "duration_s": 204.9,
+      "prompt": "over-the-top sad violin solo, comedic melodrama, meme sad moment",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/sad-violin-melodrama-b",
+      "type": "music",
+      "file": "music/meme-comedy/sad-violin-melodrama-b.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "sad",
+        "violin",
+        "melodrama",
+        "comedic",
+        "emotional"
+      ],
+      "duration_s": 193.6,
+      "prompt": "over-the-top sad violin solo, comedic melodrama, meme sad moment",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/goofy-ukulele-whistle-a",
+      "type": "music",
+      "file": "music/meme-comedy/goofy-ukulele-whistle-a.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "ukulele",
+        "whistle",
+        "goofy",
+        "happy",
+        "claps",
+        "glockenspiel"
+      ],
+      "duration_s": 164.4,
+      "prompt": "quirky ukulele and whistling, happy goofy meme background, light claps and glockenspiel",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/meme-comedy/goofy-ukulele-whistle-b",
+      "type": "music",
+      "file": "music/meme-comedy/goofy-ukulele-whistle-b.mp3",
+      "category": "meme-comedy",
+      "tags": [
+        "meme",
+        "ukulele",
+        "whistle",
+        "goofy",
+        "happy",
+        "claps",
+        "glockenspiel"
+      ],
+      "duration_s": 146.0,
+      "prompt": "quirky ukulele and whistling, happy goofy meme background, light claps and glockenspiel",
+      "generator": "AI33 Suno",
+      "added_by": "Grading Shorts (Joe v3)",
+      "added": "2026-11-18",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/ambience/sailing-ship-at-sea-ambience-loop",
+      "type": "sfx",
+      "file": "sfx/ambience/sailing-ship-at-sea-ambience-loop.mp3",
+      "category": "ambience",
+      "tags": [
+        "ship",
+        "sailing",
+        "ocean",
+        "creak",
+        "waves",
+        "wind",
+        "loop",
+        "historical"
+      ],
+      "duration_s": 20.0,
+      "prompt": "wooden sailing ship at sea ambience loop, creaking hull timbers and rigging, waves splashing against the bow, wind in canvas sails",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/explosions/black-powder-cannon-blast-distant-sea",
+      "type": "sfx",
+      "file": "sfx/explosions/black-powder-cannon-blast-distant-sea.mp3",
+      "category": "explosions",
+      "tags": [
+        "cannon",
+        "black-powder",
+        "blast",
+        "distant",
+        "sea",
+        "historical"
+      ],
+      "duration_s": 3.0,
+      "prompt": "single old black powder cannon blast, distant, across open water",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/weather/storm-at-sea-ambience-loop",
+      "type": "sfx",
+      "file": "sfx/weather/storm-at-sea-ambience-loop.mp3",
+      "category": "weather",
+      "tags": [
+        "storm",
+        "sea",
+        "wind",
+        "rain",
+        "thunder",
+        "waves",
+        "loop"
+      ],
+      "duration_s": 20.0,
+      "prompt": "violent storm at sea, howling wind, heavy rain, crashing waves and thunder, ambience loop",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/factory-steam-whistle-blast",
+      "type": "sfx",
+      "file": "sfx/machines/factory-steam-whistle-blast.mp3",
+      "category": "machines",
+      "tags": [
+        "factory",
+        "whistle",
+        "steam",
+        "shift",
+        "industrial",
+        "1900s"
+      ],
+      "duration_s": 4.0,
+      "prompt": "old factory steam whistle blast, long loud shift whistle",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/textile-loom-machinery-clatter-loop",
+      "type": "sfx",
+      "file": "sfx/machines/textile-loom-machinery-clatter-loop.mp3",
+      "category": "machines",
+      "tags": [
+        "loom",
+        "textile",
+        "factory",
+        "machinery",
+        "clatter",
+        "industrial",
+        "loop"
+      ],
+      "duration_s": 20.0,
+      "prompt": "loud industrial textile loom machinery clattering, rhythmic, factory floor ambience loop",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/antique-time-clock-punch",
+      "type": "sfx",
+      "file": "sfx/machines/antique-time-clock-punch.mp3",
+      "category": "machines",
+      "tags": [
+        "time-clock",
+        "punch",
+        "card",
+        "bell",
+        "office",
+        "factory",
+        "vintage"
+      ],
+      "duration_s": 2.0,
+      "prompt": "antique mechanical time clock punch, card stamped with a heavy clunk and bell ding",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/steam-hiss-pipe-short",
+      "type": "sfx",
+      "file": "sfx/machines/steam-hiss-pipe-short.mp3",
+      "category": "machines",
+      "tags": [
+        "steam",
+        "hiss",
+        "pipe",
+        "release",
+        "industrial"
+      ],
+      "duration_s": 2.0,
+      "prompt": "short steam hiss release from a pipe",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui-cartoon/cartoon-stomach-growl",
+      "type": "sfx",
+      "file": "sfx/ui-cartoon/cartoon-stomach-growl.mp3",
+      "category": "ui-cartoon",
+      "tags": [
+        "stomach",
+        "growl",
+        "hungry",
+        "cartoon",
+        "comedic"
+      ],
+      "duration_s": 2.5,
+      "prompt": "cartoon stomach growl, long gurgling rumble",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/wooden-hull-running-aground",
+      "type": "sfx",
+      "file": "sfx/impacts/wooden-hull-running-aground.mp3",
+      "category": "impacts",
+      "tags": [
+        "ship",
+        "hull",
+        "wood",
+        "grind",
+        "aground",
+        "crash",
+        "scrape"
+      ],
+      "duration_s": 4.0,
+      "prompt": "grinding wooden hull running aground on a reef, crunch and scrape",
+      "generator": "ElevenLabs SFX v2 via AI33",
+      "added_by": "whatif-doodle-history",
+      "added": "2026-11-15",
+      "used_in": [
+        "whatif-17-columbus,whatif-18-factory"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/quill-pen-scratch-paper",
+      "type": "sfx",
+      "file": "sfx/foley/quill-pen-scratch-paper.mp3",
+      "category": "foley",
+      "tags": [
+        "quill",
+        "pen",
+        "nib",
+        "scratch",
+        "writing",
+        "paper",
+        "ledger",
+        "foley"
+      ],
+      "duration_s": 2.0,
+      "prompt": "quill pen nib scratching on thick paper, short handwriting stroke, dry close foley",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/brass-shutter-lever-clank",
+      "type": "sfx",
+      "file": "sfx/foley/brass-shutter-lever-clank.mp3",
+      "category": "foley",
+      "tags": [
+        "shutter",
+        "lever",
+        "brass",
+        "metal",
+        "clank",
+        "latch",
+        "switch-off",
+        "foley"
+      ],
+      "duration_s": 1.5,
+      "prompt": "heavy brass shutter lever pulled down, single metallic clank and latch, close foley",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/phone-handset-pickup",
+      "type": "sfx",
+      "file": "sfx/foley/phone-handset-pickup.mp3",
+      "category": "foley",
+      "tags": [
+        "phone",
+        "telephone",
+        "handset",
+        "pickup",
+        "vintage",
+        "click",
+        "clack",
+        "foley"
+      ],
+      "duration_s": 1.0,
+      "prompt": "vintage telephone handset lifted off cradle, plastic clack and click, close, dry",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/phone-handset-hangup",
+      "type": "sfx",
+      "file": "sfx/foley/phone-handset-hangup.mp3",
+      "category": "foley",
+      "tags": [
+        "phone",
+        "telephone",
+        "handset",
+        "hang-up",
+        "cradle",
+        "clunk",
+        "vintage",
+        "foley"
+      ],
+      "duration_s": 1.0,
+      "prompt": "vintage telephone handset placed down on cradle, plastic clunk, close, dry",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ui/typewriter-single-key-tick",
+      "type": "sfx",
+      "file": "sfx/ui/typewriter-single-key-tick.mp3",
+      "category": "ui",
+      "tags": [
+        "typewriter",
+        "key",
+        "tick",
+        "typing",
+        "single",
+        "text",
+        "ui"
+      ],
+      "duration_s": 0.5,
+      "prompt": "single soft typewriter key strike, one dry mechanical tick, close, no bell",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/alarms/bunker-alarm-klaxon-wail",
+      "type": "sfx",
+      "file": "sfx/alarms/bunker-alarm-klaxon-wail.mp3",
+      "category": "alarms",
+      "tags": [
+        "alarm",
+        "klaxon",
+        "siren",
+        "bunker",
+        "military",
+        "cold-war",
+        "wail",
+        "loop",
+        "interior"
+      ],
+      "duration_s": 8.0,
+      "prompt": "cold war bunker alarm klaxon, wailing electronic siren rising and falling, interior, reverberant concrete room, loopable",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/servo-motor-whir-short",
+      "type": "sfx",
+      "file": "sfx/machines/servo-motor-whir-short.mp3",
+      "category": "machines",
+      "tags": [
+        "servo",
+        "motor",
+        "whir",
+        "camera",
+        "pan",
+        "mechanical",
+        "cctv"
+      ],
+      "duration_s": 1.5,
+      "prompt": "small servo motor whir, short mechanical camera pan, precise, dry",
+      "generator": "elevenlabs sound v3 via ai33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "music/epic-cinematic/ancient-empire-elegy-choir-a",
+      "type": "music",
+      "file": "music/epic-cinematic/ancient-empire-elegy-choir-a.mp3",
+      "category": "epic-cinematic",
+      "tags": [
+        "ancient",
+        "empire",
+        "elegy",
+        "choir",
+        "brass",
+        "war-drums",
+        "drone",
+        "somber",
+        "history",
+        "documentary",
+        "build"
+      ],
+      "duration_s": 244.5,
+      "prompt": "somber ancient empire elegy, slow low male choir, deep brass swells, distant war drums, dark drones, tragic and majestic, slow build to a mournful climax, cinematic history documentary, instrumental",
+      "generator": "suno",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/epic-cinematic/ancient-empire-elegy-choir-b",
+      "type": "music",
+      "file": "music/epic-cinematic/ancient-empire-elegy-choir-b.mp3",
+      "category": "epic-cinematic",
+      "tags": [
+        "ancient",
+        "empire",
+        "elegy",
+        "choir",
+        "brass",
+        "war-drums",
+        "drone",
+        "somber",
+        "history",
+        "documentary",
+        "build"
+      ],
+      "duration_s": 258.4,
+      "prompt": "somber ancient empire elegy, slow low male choir, deep brass swells, distant war drums, dark drones, tragic and majestic, slow build to a mournful climax, cinematic history documentary, instrumental",
+      "generator": "suno",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/impacts/funeral-drum-single-hit",
+      "type": "sfx",
+      "file": "sfx/impacts/funeral-drum-single-hit.mp3",
+      "category": "impacts",
+      "tags": [
+        "drum",
+        "funeral",
+        "solemn",
+        "deep",
+        "muffled",
+        "hit",
+        "reverb"
+      ],
+      "duration_s": 3.0,
+      "prompt": "single deep muffled funeral drum hit, solemn, reverberant hall",
+      "generator": "elevenlabs",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/iron-bar-slide-bracket-clunk",
+      "type": "sfx",
+      "file": "sfx/foley/iron-bar-slide-bracket-clunk.mp3",
+      "category": "foley",
+      "tags": [
+        "iron",
+        "bar",
+        "bolt",
+        "slide",
+        "metal",
+        "door",
+        "lock",
+        "clunk"
+      ],
+      "duration_s": 2.5,
+      "prompt": "heavy iron bar sliding across a door into a metal bracket, ending in a solid clunk",
+      "generator": "elevenlabs",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/marble-column-crack",
+      "type": "sfx",
+      "file": "sfx/impacts/marble-column-crack.mp3",
+      "category": "impacts",
+      "tags": [
+        "marble",
+        "stone",
+        "column",
+        "crack",
+        "split",
+        "debris"
+      ],
+      "duration_s": 2.5,
+      "prompt": "marble stone column cracking, sharp splitting crack with small debris",
+      "generator": "elevenlabs",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/crowds/crowd-booing-whistling",
+      "type": "sfx",
+      "file": "sfx/crowds/crowd-booing-whistling.mp3",
+      "category": "crowds",
+      "tags": [
+        "crowd",
+        "boo",
+        "booing",
+        "whistle",
+        "disapproval",
+        "protest",
+        "outdoor"
+      ],
+      "duration_s": 6.0,
+      "prompt": "large outdoor crowd booing and whistling in disapproval, rising",
+      "generator": "elevenlabs",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "music/wonder-mystery/storybook-clockwork-felt-piano-a",
+      "type": "music",
+      "file": "music/wonder-mystery/storybook-clockwork-felt-piano-a.mp3",
+      "category": "wonder-mystery",
+      "tags": [
+        "storybook",
+        "fable",
+        "felt-piano",
+        "celesta",
+        "music-box",
+        "pizzicato",
+        "clockwork",
+        "ticking",
+        "warm",
+        "melancholy",
+        "72bpm",
+        "narration-bed"
+      ],
+      "duration_s": 183.5,
+      "prompt": "gentle storybook fable underscore, solo felt piano with celesta music box and soft pizzicato strings, slow 72 bpm, curious and warm with a hint of melancholy, subtle clockwork ticking texture, instrumental, quiet intro, gentle build, tender climax, soft ending",
+      "generator": "Suno via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "music/wonder-mystery/storybook-clockwork-felt-piano-b",
+      "type": "music",
+      "file": "music/wonder-mystery/storybook-clockwork-felt-piano-b.mp3",
+      "category": "wonder-mystery",
+      "tags": [
+        "storybook",
+        "fable",
+        "felt-piano",
+        "celesta",
+        "music-box",
+        "pizzicato",
+        "clockwork",
+        "ticking",
+        "warm",
+        "melancholy",
+        "72bpm",
+        "narration-bed"
+      ],
+      "duration_s": 190.0,
+      "prompt": "gentle storybook fable underscore, solo felt piano with celesta music box and soft pizzicato strings, slow 72 bpm, curious and warm with a hint of melancholy, subtle clockwork ticking texture, instrumental, quiet intro, gentle build, tender climax, soft ending",
+      "generator": "Suno via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": "",
+      "energy": "medium",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/foley/small-silver-bell-single-ring",
+      "type": "sfx",
+      "file": "sfx/foley/small-silver-bell-single-ring.mp3",
+      "category": "foley",
+      "tags": [
+        "bell",
+        "small",
+        "silver",
+        "hand-bell",
+        "ring",
+        "single",
+        "clear",
+        "reward"
+      ],
+      "duration_s": 3.0,
+      "prompt": "a single small silver hand bell rung once, clear bright ring with a natural decay, close and clean, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/iron-weight-drop-thud",
+      "type": "sfx",
+      "file": "sfx/impacts/iron-weight-drop-thud.mp3",
+      "category": "impacts",
+      "tags": [
+        "iron",
+        "weight",
+        "drop",
+        "thud",
+        "chain",
+        "heavy",
+        "machine",
+        "penalty"
+      ],
+      "duration_s": 2.0,
+      "prompt": "a heavy iron weight dropping onto a wooden shelf inside a machine, one dull heavy thud with a short chain rattle, close, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/clockwork-gears-whir",
+      "type": "sfx",
+      "file": "sfx/machines/clockwork-gears-whir.mp3",
+      "category": "machines",
+      "tags": [
+        "clockwork",
+        "gears",
+        "whir",
+        "click",
+        "mechanism",
+        "brass",
+        "automaton"
+      ],
+      "duration_s": 3.0,
+      "prompt": "small brass clockwork gears whirring and clicking as a mechanism turns, short mechanical movement, close, clean, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/medieval-war-horn-distant",
+      "type": "sfx",
+      "file": "sfx/foley/medieval-war-horn-distant.mp3",
+      "category": "foley",
+      "tags": [
+        "horn",
+        "war-horn",
+        "medieval",
+        "distant",
+        "hills",
+        "blast",
+        "ominous",
+        "army"
+      ],
+      "duration_s": 5.0,
+      "prompt": "a single long medieval war horn blast echoing from distant hills, low and ominous, outdoor reverb, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/heavy-lever-clunk",
+      "type": "sfx",
+      "file": "sfx/machines/heavy-lever-clunk.mp3",
+      "category": "machines",
+      "tags": [
+        "lever",
+        "clunk",
+        "lock",
+        "iron",
+        "mechanical",
+        "switch",
+        "heavy"
+      ],
+      "duration_s": 2.0,
+      "prompt": "a heavy iron lever pulled along a slot and locking into place with a solid mechanical clunk, close, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/castle-door-battering-boom",
+      "type": "sfx",
+      "file": "sfx/impacts/castle-door-battering-boom.mp3",
+      "category": "impacts",
+      "tags": [
+        "door",
+        "castle",
+        "battering-ram",
+        "boom",
+        "wood",
+        "creak",
+        "siege",
+        "medieval"
+      ],
+      "duration_s": 3.0,
+      "prompt": "a heavy wooden castle door struck from outside by a battering ram, one deep boom with wood creak and iron rattle, interior reverb, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [
+        "OTTO Parables #2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/glass-shatter-fine-shards",
+      "type": "sfx",
+      "file": "sfx/impacts/glass-shatter-fine-shards.mp3",
+      "category": "impacts",
+      "tags": [
+        "glass",
+        "shatter",
+        "shards",
+        "crystal",
+        "break",
+        "tinkle",
+        "delicate"
+      ],
+      "duration_s": 2.0,
+      "prompt": "delicate glassy crystal shatter, a thin glass pane breaking into fine tinkling shards, clean, short tail",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/security-gate-buzzer",
+      "type": "sfx",
+      "file": "sfx/machines/security-gate-buzzer.mp3",
+      "category": "machines",
+      "tags": [
+        "buzzer",
+        "gate",
+        "access",
+        "security",
+        "unlock",
+        "electronic",
+        "border"
+      ],
+      "duration_s": 1.5,
+      "prompt": "electronic security gate buzzer, short low buzz of an access gate unlocking, single clean sound",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/desk-drawer-close-key-lock",
+      "type": "sfx",
+      "file": "sfx/foley/desk-drawer-close-key-lock.mp3",
+      "category": "foley",
+      "tags": [
+        "drawer",
+        "desk",
+        "wood",
+        "close",
+        "key",
+        "lock",
+        "click"
+      ],
+      "duration_s": 2.5,
+      "prompt": "small wooden desk drawer sliding shut, then a small key turning in its lock with a crisp metallic click",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/shop-roller-shutter-down",
+      "type": "sfx",
+      "file": "sfx/foley/shop-roller-shutter-down.mp3",
+      "category": "foley",
+      "tags": [
+        "shutter",
+        "roller",
+        "shop",
+        "metal",
+        "rattle",
+        "close",
+        "clunk",
+        "store"
+      ],
+      "duration_s": 2.5,
+      "prompt": "metal roller shutter pulled down over a shop front, rattling slide ending in a solid clunk",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/mri-scanner-hum-knocking",
+      "type": "sfx",
+      "file": "sfx/machines/mri-scanner-hum-knocking.mp3",
+      "category": "machines",
+      "tags": [
+        "mri",
+        "scanner",
+        "hum",
+        "knocking",
+        "medical",
+        "hospital",
+        "machine",
+        "imaging"
+      ],
+      "duration_s": 6.0,
+      "prompt": "MRI scanner machine hum with rhythmic mechanical knocking pulses, medical imaging room",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/polygraph-chart-recorder-scratch",
+      "type": "sfx",
+      "file": "sfx/machines/polygraph-chart-recorder-scratch.mp3",
+      "category": "machines",
+      "tags": [
+        "polygraph",
+        "chart-recorder",
+        "needle",
+        "pen",
+        "scratch",
+        "paper",
+        "lie-detector",
+        "seismograph"
+      ],
+      "duration_s": 4.0,
+      "prompt": "analog chart recorder, polygraph pen needles scratching across moving paper roll, mechanical motor",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/impacts/steel-caps-rattling-clatter",
+      "type": "sfx",
+      "file": "sfx/impacts/steel-caps-rattling-clatter.mp3",
+      "category": "impacts",
+      "tags": [
+        "metal",
+        "rattle",
+        "clatter",
+        "industrial",
+        "shaking",
+        "lids",
+        "reactor",
+        "disaster"
+      ],
+      "duration_s": 4.0,
+      "prompt": "heavy steel caps rattling and jumping on a metal floor, rapid violent metallic clatter, industrial",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/heavy-emergency-button-press",
+      "type": "sfx",
+      "file": "sfx/machines/heavy-emergency-button-press.mp3",
+      "category": "machines",
+      "tags": [
+        "button",
+        "press",
+        "emergency",
+        "clunk",
+        "mechanical",
+        "industrial",
+        "control-room",
+        "click"
+      ],
+      "duration_s": 1.5,
+      "prompt": "heavy industrial emergency button press, deep mechanical clunk with spring click",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/wooden-printing-press-platen-clank",
+      "type": "sfx",
+      "file": "sfx/machines/wooden-printing-press-platen-clank.mp3",
+      "category": "machines",
+      "tags": [
+        "printing-press",
+        "wooden",
+        "clank",
+        "thud",
+        "platen",
+        "medieval",
+        "history",
+        "impact"
+      ],
+      "duration_s": 2.0,
+      "prompt": "heavy wooden screw printing press platen slamming down, deep wooden clank with metal thud",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/hammer-nail-wooden-door-three-blows",
+      "type": "sfx",
+      "file": "sfx/foley/hammer-nail-wooden-door-three-blows.mp3",
+      "category": "foley",
+      "tags": [
+        "hammer",
+        "nail",
+        "wood",
+        "door",
+        "church",
+        "blows",
+        "knock",
+        "history"
+      ],
+      "duration_s": 2.5,
+      "prompt": "hammer striking an iron nail into a thick wooden church door, three firm blows",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/metal-type-letters-clink-tray",
+      "type": "sfx",
+      "file": "sfx/foley/metal-type-letters-clink-tray.mp3",
+      "category": "foley",
+      "tags": [
+        "metal",
+        "type",
+        "letters",
+        "clink",
+        "tray",
+        "printing",
+        "typesetting",
+        "small"
+      ],
+      "duration_s": 2.0,
+      "prompt": "small lead metal type letters dropping and clinking into a metal tray, delicate",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/server-fans-spin-down-power-off",
+      "type": "sfx",
+      "file": "sfx/machines/server-fans-spin-down-power-off.mp3",
+      "category": "machines",
+      "tags": [
+        "server",
+        "data-center",
+        "fans",
+        "spin-down",
+        "power-off",
+        "shutdown",
+        "whine",
+        "computer"
+      ],
+      "duration_s": 4.0,
+      "prompt": "rack of computer server fans spinning down to silence, electrical whine fading, power off",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     },
     {
       "id": "music/epic-cinematic/gothic-villain-anthem-organ-choir-a",
