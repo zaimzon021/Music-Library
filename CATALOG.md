@@ -361,6 +361,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/steel-door-wheel-turn.mp3` | 3.0s | metal, door, wheel, bunker, ratchet, grind |
 | sfx | foley | `sfx/foley/stomach-growl.mp3` | 2.0s | stomach, growl, hungry, rumble, comedic, belly |
 | sfx | foley | `sfx/foley/tape-measure-pull-retract-snap.mp3` | 2.5s | tape-measure, measuring, zip, retract, snap, click, foley, height |
+| sfx | foley | `sfx/foley/tea-pour-mug.mp3` | 3.0s | tea, pour, teapot, mug, liquid, kitchen, cozy |
 | sfx | foley | `sfx/foley/toaster-pop.mp3` | 1.5s | toaster, pop, toast, kitchen, spring, ding |
 | sfx | foley | `sfx/foley/torch-extinguish-fizzle.mp3` | 1.5s | fire, torch, extinguish, fizzle, hiss, snuff, smoke |
 | sfx | foley | `sfx/foley/torch-fire-crackle.mp3` | 4.0s | fire, torch, flame, crackle, burning, medieval, loop |

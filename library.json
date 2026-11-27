@@ -14070,6 +14070,28 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/foley/tea-pour-mug",
+      "type": "sfx",
+      "file": "sfx/foley/tea-pour-mug.mp3",
+      "category": "foley",
+      "tags": [
+        "tea",
+        "pour",
+        "teapot",
+        "mug",
+        "liquid",
+        "kitchen",
+        "cozy"
+      ],
+      "duration_s": 3.0,
+      "prompt": "pouring hot tea from a teapot into a ceramic mug, gentle liquid pour, close and clean",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
