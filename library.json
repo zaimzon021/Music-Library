@@ -14350,6 +14350,91 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/foley/scissors-snip-paper",
+      "type": "sfx",
+      "file": "sfx/foley/scissors-snip-paper.mp3",
+      "category": "foley",
+      "tags": [
+        "scissors",
+        "snip",
+        "cut",
+        "paper",
+        "metal",
+        "crisp"
+      ],
+      "duration_s": 1.2,
+      "prompt": "scissors snip, single crisp metal scissor cut through paper, close up, dry",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "finance-explainer-margin",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/split-flap-board-clacks",
+      "type": "sfx",
+      "file": "sfx/machines/split-flap-board-clacks.mp3",
+      "category": "machines",
+      "tags": [
+        "split-flap",
+        "departure-board",
+        "clack",
+        "flip",
+        "mechanical",
+        "scoreboard"
+      ],
+      "duration_s": 2.5,
+      "prompt": "split-flap departure board flipping, rapid mechanical plastic clacks settling to a stop",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "finance-explainer-margin",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/space-heater-on-hum",
+      "type": "sfx",
+      "file": "sfx/machines/space-heater-on-hum.mp3",
+      "category": "machines",
+      "tags": [
+        "heater",
+        "space-heater",
+        "fan",
+        "hum",
+        "whir",
+        "switch-on",
+        "warm"
+      ],
+      "duration_s": 4.0,
+      "prompt": "electric space heater switching on, click then warm fan hum and whir",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "finance-explainer-margin",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/robot-footsteps-servo",
+      "type": "sfx",
+      "file": "sfx/creatures/robot-footsteps-servo.mp3",
+      "category": "creatures",
+      "tags": [
+        "robot",
+        "footsteps",
+        "servo",
+        "mechanical",
+        "walking",
+        "metallic"
+      ],
+      "duration_s": 2.5,
+      "prompt": "small robot walking, mechanical servo whir and metallic footsteps on hard floor, four steps",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "finance-explainer-margin",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

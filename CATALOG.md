@@ -262,6 +262,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | creatures | `sfx/creatures/racehorse-gallop-pass-by.mp3` | 4.0s | horse, gallop, hooves, racehorse, race, pass-by, thundering |
 | sfx | creatures | `sfx/creatures/rat-squeak.mp3` | 1.5s | rat, squeak, rodent, small |
 | sfx | creatures | `sfx/creatures/roar.mp3` | 2.5s | roar, monster, kaiju, creature, distorted |
+| sfx | creatures | `sfx/creatures/robot-footsteps-servo.mp3` | 2.5s | robot, footsteps, servo, mechanical, walking, metallic |
 | sfx | creatures | `sfx/creatures/seagull-squawk.mp3` | 1.5s | seagull, gull, bird, squawk, beach, sea, harbour, comedic |
 | sfx | creatures | `sfx/creatures/small-dog-scared-whimper.mp3` | 1.5s | dog, whimper, whine, scared, small-dog, sad |
 | sfx | creatures | `sfx/creatures/smug-man-chuckle.mp3` | 1.5s | chuckle, laugh, smug, man, villain, voice, mischievous |
@@ -357,6 +358,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/running-sand-footsteps.mp3` | 8.0s | footsteps, running, sand, beach, foley |
 | sfx | foley | `sfx/foley/running-through-corn.mp3` | 3.0s | corn, cornfield, running, rustle, foliage, foley |
 | sfx | foley | `sfx/foley/school-handbell-ring.mp3` | 3.0s | bell, handbell, school, classroom, brass, ring |
+| sfx | foley | `sfx/foley/scissors-snip-paper.mp3` | 1.2s | scissors, snip, cut, paper, metal, crisp |
 | sfx | foley | `sfx/foley/ship-bell-three.mp3` | 3.0s | bell, ship, brass, ring, three, alarm, lookout |
 | sfx | foley | `sfx/foley/shop-roller-shutter-down.mp3` | 2.5s | shutter, roller, shop, metal, rattle, close, clunk, store |
 | sfx | foley | `sfx/foley/shopping-cart-rattle.mp3` | 3.0s | shopping-cart, trolley, supermarket, rattle, rolling, store |
@@ -443,6 +445,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/servo-motor-whir-short.mp3` | 1.5s | servo, motor, whir, camera, pan, mechanical, cctv |
 | sfx | machines | `sfx/machines/sewing-machine-burst.mp3` | 2.0s | sewing-machine, stitching, factory, garment, fashion, textile, fast |
 | sfx | machines | `sfx/machines/slot-reels-spin-stop.mp3` | 3.0s | slot-machine, reels, spin, clunk, casino, gambling |
+| sfx | machines | `sfx/machines/space-heater-on-hum.mp3` | 4.0s | heater, space-heater, fan, hum, whir, switch-on, warm |
+| sfx | machines | `sfx/machines/split-flap-board-clacks.mp3` | 2.5s | split-flap, departure-board, clack, flip, mechanical, scoreboard |
 | sfx | machines | `sfx/machines/steam-hiss-pipe-short.mp3` | 2.0s | steam, hiss, pipe, release, industrial |
 | sfx | machines | `sfx/machines/steel-cable-tension-creak.mp3` | 3.0s | cable, steel, creak, groan, metal, elevator, shaft, tension |
 | sfx | machines | `sfx/machines/textile-loom-machinery-clatter-loop.mp3` | 20.0s | loom, textile, factory, machinery, clatter, industrial, loop |
