@@ -14548,6 +14548,127 @@
       "added": "2026-11-28",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/memes/discord-message-ping",
+      "type": "sfx",
+      "file": "sfx/memes/discord-message-ping.mp3",
+      "category": "memes",
+      "tags": [
+        "discord",
+        "ping",
+        "message",
+        "notification",
+        "chat",
+        "meme"
+      ],
+      "duration_s": 0.5,
+      "prompt": "downloaded: Discord new-message notification sound (myinstants.com/media/sounds/discord-notification.mp3)",
+      "generator": "myinstants download (licence unverified)",
+      "added_by": "History Pinged",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/windows-xp-error",
+      "type": "sfx",
+      "file": "sfx/memes/windows-xp-error.mp3",
+      "category": "memes",
+      "tags": [
+        "windows",
+        "xp",
+        "error",
+        "crash",
+        "kicked",
+        "meme"
+      ],
+      "duration_s": 1.1,
+      "prompt": "downloaded: Windows XP error sound (myinstants.com/media/sounds/windows-xp-error.mp3)",
+      "generator": "myinstants download (licence unverified)",
+      "added_by": "History Pinged",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/to-be-continued",
+      "type": "sfx",
+      "file": "sfx/memes/to-be-continued.mp3",
+      "category": "memes",
+      "tags": [
+        "to-be-continued",
+        "jojo",
+        "roundabout",
+        "ending",
+        "meme"
+      ],
+      "duration_s": 3.5,
+      "prompt": "downloaded: To Be Continued meme sting (myinstants.com/media/sounds/to-be-continued.mp3)",
+      "generator": "myinstants download (licence unverified)",
+      "added_by": "History Pinged",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/oh-no-no-no-laugh",
+      "type": "sfx",
+      "file": "sfx/memes/oh-no-no-no-laugh.mp3",
+      "category": "memes",
+      "tags": [
+        "oh-no",
+        "mistake",
+        "tiktok",
+        "laugh",
+        "meme"
+      ],
+      "duration_s": 10.9,
+      "prompt": "downloaded: Oh no no no laugh meme (myinstants.com/media/sounds/oh-no-no-no.mp3)",
+      "generator": "myinstants download (licence unverified)",
+      "added_by": "History Pinged",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/wow",
+      "type": "sfx",
+      "file": "sfx/memes/wow.mp3",
+      "category": "memes",
+      "tags": [
+        "wow",
+        "impressed",
+        "meme",
+        "reaction"
+      ],
+      "duration_s": 2.2,
+      "prompt": "downloaded: wow meme sound (myinstants.com/media/sounds/wow.mp3)",
+      "generator": "myinstants download (licence unverified)",
+      "added_by": "History Pinged",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/memes/crickets-awkward-silence",
+      "type": "sfx",
+      "file": "sfx/memes/crickets-awkward-silence.mp3",
+      "category": "memes",
+      "tags": [
+        "crickets",
+        "silence",
+        "awkward",
+        "no-answer",
+        "meme"
+      ],
+      "duration_s": 5.4,
+      "prompt": "downloaded: crickets awkward silence (myinstants.com/media/sounds/crickets.mp3)",
+      "generator": "myinstants download (licence unverified)",
+      "added_by": "History Pinged",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
