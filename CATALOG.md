@@ -64,6 +64,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | dark-electronic | `music/dark-electronic/toxic-hazard-pulse-b.mp3` | 204.0s | toxic, electronic, bass, alarm, gritty, ominous |
 | music | disaster-thriller | `music/disaster-thriller/disaster-thriller-pulse-a.mp3` | 184.8s | disaster, thriller, pulse, synth-bass, ticking, strings, urgent, climax |
 | music | disaster-thriller | `music/disaster-thriller/disaster-thriller-pulse-b.mp3` | 187.2s | disaster, thriller, pulse, synth-bass, ticking, strings, urgent, climax |
+| music | epic-cinematic | `music/epic-cinematic/ancient-empire-elegy-choir-a.mp3` | 244.5s | ancient, empire, elegy, choir, brass, war-drums, drone, somber, history, documentary, build |
+| music | epic-cinematic | `music/epic-cinematic/ancient-empire-elegy-choir-b.mp3` | 258.4s | ancient, empire, elegy, choir, brass, war-drums, drone, somber, history, documentary, build |
 | music | epic-cinematic | `music/epic-cinematic/choir-clicking-battle-a.mp3` | 218.0s | ominous, choir, brass, dread, battle, monster |
 | music | epic-cinematic | `music/epic-cinematic/choir-clicking-battle-b.mp3` | 203.7s | ominous, choir, brass, dread, battle, monster |
 | music | epic-cinematic | `music/epic-cinematic/cosmic-crystal-kaiju-trailer-a.mp3` | 174.9s | sci-fi, cosmic, crystal, chimes, taiko, choir, brass, epic |
@@ -259,6 +261,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | creatures | `sfx/creatures/snake-hiss.mp3` | 2.0s | snake, hiss, serpent, danger, creepy |
 | sfx | creatures | `sfx/creatures/wolf-howl-distant.mp3` | 4.0s | wolf, howl, night, distant, lonely, wild |
 | sfx | crowds | `sfx/crowds/classroom-oooh-tease.mp3` | 2.5s | oooh, crowd, students, classroom, tease, reaction, surprise |
+| sfx | crowds | `sfx/crowds/crowd-booing-whistling.mp3` | 6.0s | crowd, boo, booing, whistle, disapproval, protest, outdoor |
 | sfx | crowds | `sfx/crowds/crowd-cheer-applause.mp3` | 4.0s | crowd, cheer, applause, celebration, outdoor |
 | sfx | crowds | `sfx/crowds/crowd-panic-screaming.mp3` | 15.0s | crowd, screaming, panic, running, chaos, disaster |
 | sfx | crowds | `sfx/crowds/press-crowd-camera-flashes.mp3` | 6.0s | crowd, reporters, press, camera, shutter, flash, murmur |
@@ -300,6 +303,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/heavy-executioner-footsteps.mp3` | 2.5s | footsteps, heavy, boots, stone, executioner, menacing, dungeon |
 | sfx | foley | `sfx/foley/hourglass-flip-thunk.mp3` | 1.5s | hourglass, flip, wood, thunk, glass, clink, table |
 | sfx | foley | `sfx/foley/hourglass-sand-trickle.mp3` | 4.0s | sand, hourglass, trickle, grains, timer, soft |
+| sfx | foley | `sfx/foley/iron-bar-slide-bracket-clunk.mp3` | 2.5s | iron, bar, bolt, slide, metal, door, lock, clunk |
 | sfx | foley | `sfx/foley/jaunty-innocent-whistle.mp3` | 4.0s | whistle, whistling, innocent, sneaky, carefree, comedic, nothing-to-see-here |
 | sfx | foley | `sfx/foley/jester-bells-jingle.mp3` | 1.5s | bells, jester, jingle, tinkle, playful, medieval |
 | sfx | foley | `sfx/foley/judge-gavel-double-strike.mp3` | 1.5s | gavel, court, judge, courtroom, order, strike, law |
@@ -354,10 +358,12 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/epic-full-choir-orchestra-hit.mp3` | 4.0s | choir, epic, orchestra, timpani, divine, reveal, huge, cinematic, hit |
 | sfx | impacts | `sfx/impacts/epic-full-choir-orchestra-hit-alt.mp3` | 4.0s | choir, orchestra, epic, hit, slam, cinematic, dark, triumphant, reveal |
 | sfx | impacts | `sfx/impacts/full-choir-orchestral-hit.mp3` | 3.5s | choir, orchestral, hit, impact, epic, reveal, stinger |
+| sfx | impacts | `sfx/impacts/funeral-drum-single-hit.mp3` | 3.0s | drum, funeral, solemn, deep, muffled, hit, reverb |
 | sfx | impacts | `sfx/impacts/hammer-plastic-clonk.mp3` | 1.0s | hammer, smash, plastic, clonk, hit, heavy |
 | sfx | impacts | `sfx/impacts/hull-ice-scrape.mp3` | 5.0s | ship, hull, ice, scrape, grind, metal, groan, crack |
 | sfx | impacts | `sfx/impacts/impact.mp3` | 1.2s | impact, hit, metal, heavy, stinger |
 | sfx | impacts | `sfx/impacts/latex-balloon-pop.mp3` | 1.0s | balloon, pop, burst, latex |
+| sfx | impacts | `sfx/impacts/marble-column-crack.mp3` | 2.5s | marble, stone, column, crack, split, debris |
 | sfx | impacts | `sfx/impacts/mechanical-net-launch-thunk.mp3` | 1.5s | mechanical, launch, thunk, net, whip, spring |
 | sfx | impacts | `sfx/impacts/meme-bass-boom-thud.mp3` | 1.5s | meme, boom, bass, thud, reveal, comedic, vine-boom |
 | sfx | impacts | `sfx/impacts/meme-vine-boom.mp3` | 1.5s | vine-boom, meme, boom, bass, stinger, comedic, emphasis |
