@@ -13393,6 +13393,95 @@
         "OTTO Parables #2"
       ],
       "notes": ""
+    },
+    {
+      "id": "sfx/impacts/glass-shatter-fine-shards",
+      "type": "sfx",
+      "file": "sfx/impacts/glass-shatter-fine-shards.mp3",
+      "category": "impacts",
+      "tags": [
+        "glass",
+        "shatter",
+        "shards",
+        "crystal",
+        "break",
+        "tinkle",
+        "delicate"
+      ],
+      "duration_s": 2.0,
+      "prompt": "delicate glassy crystal shatter, a thin glass pane breaking into fine tinkling shards, clean, short tail",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/security-gate-buzzer",
+      "type": "sfx",
+      "file": "sfx/machines/security-gate-buzzer.mp3",
+      "category": "machines",
+      "tags": [
+        "buzzer",
+        "gate",
+        "access",
+        "security",
+        "unlock",
+        "electronic",
+        "border"
+      ],
+      "duration_s": 1.5,
+      "prompt": "electronic security gate buzzer, short low buzz of an access gate unlocking, single clean sound",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/desk-drawer-close-key-lock",
+      "type": "sfx",
+      "file": "sfx/foley/desk-drawer-close-key-lock.mp3",
+      "category": "foley",
+      "tags": [
+        "drawer",
+        "desk",
+        "wood",
+        "close",
+        "key",
+        "lock",
+        "click"
+      ],
+      "duration_s": 2.5,
+      "prompt": "small wooden desk drawer sliding shut, then a small key turning in its lock with a crisp metallic click",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/shop-roller-shutter-down",
+      "type": "sfx",
+      "file": "sfx/foley/shop-roller-shutter-down.mp3",
+      "category": "foley",
+      "tags": [
+        "shutter",
+        "roller",
+        "shop",
+        "metal",
+        "rattle",
+        "close",
+        "clunk",
+        "store"
+      ],
+      "duration_s": 2.5,
+      "prompt": "metal roller shutter pulled down over a shop front, rattling slide ending in a solid clunk",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "otto-long-view",
+      "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

@@ -291,6 +291,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/church-bell-distant-medieval.mp3` | 5.0s | bell, church, medieval, distant, village |
 | sfx | foley | `sfx/foley/costume-fabric-rip.mp3` | 0.8s | fabric, rip, tear, cloth, costume, quick |
 | sfx | foley | `sfx/foley/crowd-cheer-joyful.mp3` | 6.0s | crowd, cheer, applause, joy, celebration, outdoor |
+| sfx | foley | `sfx/foley/desk-drawer-close-key-lock.mp3` | 2.5s | drawer, desk, wood, close, key, lock, click |
 | sfx | foley | `sfx/foley/door-pound-fist.mp3` | 3.0s | door, knock, pounding, fist, urgent, banging |
 | sfx | foley | `sfx/foley/envelope-slide-under-door.mp3` | 1.4s | paper, envelope, slide, floor, door, letter, invoice |
 | sfx | foley | `sfx/foley/espresso-steam-wand-hiss.mp3` | 3.0s | espresso, coffee, cafe, steam, milk-frothing, barista |
@@ -339,6 +340,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/running-sand-footsteps.mp3` | 8.0s | footsteps, running, sand, beach, foley |
 | sfx | foley | `sfx/foley/running-through-corn.mp3` | 3.0s | corn, cornfield, running, rustle, foliage, foley |
 | sfx | foley | `sfx/foley/ship-bell-three.mp3` | 3.0s | bell, ship, brass, ring, three, alarm, lookout |
+| sfx | foley | `sfx/foley/shop-roller-shutter-down.mp3` | 2.5s | shutter, roller, shop, metal, rattle, close, clunk, store |
 | sfx | foley | `sfx/foley/shopping-cart-rattle.mp3` | 3.0s | shopping-cart, trolley, supermarket, rattle, rolling, store |
 | sfx | foley | `sfx/foley/small-silver-bell-single-ring.mp3` | 3.0s | bell, small, silver, hand-bell, ring, single, clear, reward |
 | sfx | foley | `sfx/foley/soda-bottle-pop-fizz.mp3` | 2.0s | soda, bottle, cap, pop, open, fizz, carbonated, drink, cola |
@@ -364,6 +366,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/epic-full-choir-orchestra-hit-alt.mp3` | 4.0s | choir, orchestra, epic, hit, slam, cinematic, dark, triumphant, reveal |
 | sfx | impacts | `sfx/impacts/full-choir-orchestral-hit.mp3` | 3.5s | choir, orchestral, hit, impact, epic, reveal, stinger |
 | sfx | impacts | `sfx/impacts/funeral-drum-single-hit.mp3` | 3.0s | drum, funeral, solemn, deep, muffled, hit, reverb |
+| sfx | impacts | `sfx/impacts/glass-shatter-fine-shards.mp3` | 2.0s | glass, shatter, shards, crystal, break, tinkle, delicate |
 | sfx | impacts | `sfx/impacts/hammer-plastic-clonk.mp3` | 1.0s | hammer, smash, plastic, clonk, hit, heavy |
 | sfx | impacts | `sfx/impacts/hull-ice-scrape.mp3` | 5.0s | ship, hull, ice, scrape, grind, metal, groan, crack |
 | sfx | impacts | `sfx/impacts/impact.mp3` | 1.2s | impact, hit, metal, heavy, stinger |
@@ -404,6 +407,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/light-bulb-flicker-off.mp3` | 2.5s | light, bulb, flicker, buzz, electrical, power-out |
 | sfx | machines | `sfx/machines/milkshake-spindle-mixer-whir.mp3` | 5.0s | milkshake, mixer, blender, motor, whir, diner, 1950s, kitchen |
 | sfx | machines | `sfx/machines/power-grid-shutdown.mp3` | 4.0s | power, shutdown, blackout, hum, wind-down, electric, grid, lights-out |
+| sfx | machines | `sfx/machines/security-gate-buzzer.mp3` | 1.5s | buzzer, gate, access, security, unlock, electronic, border |
 | sfx | machines | `sfx/machines/servo-motor-whir-short.mp3` | 1.5s | servo, motor, whir, camera, pan, mechanical, cctv |
 | sfx | machines | `sfx/machines/sewing-machine-burst.mp3` | 2.0s | sewing-machine, stitching, factory, garment, fashion, textile, fast |
 | sfx | machines | `sfx/machines/slot-reels-spin-stop.mp3` | 3.0s | slot-machine, reels, spin, clunk, casino, gambling |
