@@ -218,14 +218,18 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | uplifting-corporate | `music/uplifting-corporate/edu-travel-uplift-pop-b.mp3` | 180.0s | uplifting, corporate, pop, motivational, education, travel, vlog, positive, guitar, piano, claps |
 | music | wonder-mystery | `music/wonder-mystery/ancient-wonder-reveal-a.mp3` | 240.0s | wonder, ancient, discovery, choir, awe, reveal |
 | music | wonder-mystery | `music/wonder-mystery/ancient-wonder-reveal-b.mp3` | 234.8s | wonder, ancient, discovery, choir, awe, reveal |
+| music | wonder-mystery | `music/wonder-mystery/hopeful-cinematic-wonder-a.mp3` | 205.1s | hopeful, wonder, cinematic, warm, strings, celesta, felt-piano, major-key, build, climax, stars, narration-bed |
+| music | wonder-mystery | `music/wonder-mystery/hopeful-cinematic-wonder-b.mp3` | 220.0s | hopeful, wonder, cinematic, warm, strings, celesta, felt-piano, major-key, build, climax, stars, narration-bed |
 | music | wonder-mystery | `music/wonder-mystery/storybook-clockwork-felt-piano-a.mp3` | 183.5s | storybook, fable, felt-piano, celesta, music-box, pizzicato, clockwork, ticking, warm, melancholy, 72bpm, narration-bed |
 | music | wonder-mystery | `music/wonder-mystery/storybook-clockwork-felt-piano-b.mp3` | 190.0s | storybook, fable, felt-piano, celesta, music-box, pizzicato, clockwork, ticking, warm, melancholy, 72bpm, narration-bed |
 | sfx | alarms | `sfx/alarms/air-raid-siren-city-night.mp3` | 10.0s | siren, air-raid, civil-defense, alarm, city, night, emergency |
 | sfx | alarms | `sfx/alarms/bunker-alarm-klaxon-wail.mp3` | 8.0s | alarm, klaxon, siren, bunker, military, cold-war, wail, loop, interior |
 | sfx | alarms | `sfx/alarms/elevator-alarm-bell-ring.mp3` | 3.0s | alarm, bell, elevator, lift, emergency, ring, electric |
+| sfx | alarms | `sfx/alarms/server-rack-alarm.mp3` | 4.0s | alarm, beep, server, data-center, warning, electronic, repeating |
 | sfx | alarms | `sfx/alarms/smoke-detector-chirp.mp3` | 0.2s | smoke-alarm, smoke-detector, chirp, beep, warning, short, electronic |
 | sfx | ambience | `sfx/ambience/beach-ambience-waves-gulls.mp3` | 20.0s | beach, waves, ocean, seagulls, chatter, summer, ambience, loop |
 | sfx | ambience | `sfx/ambience/city-street-ambience-loop.mp3` | 22.0s | city, street, traffic, crowd, murmur, ambience, loop |
+| sfx | ambience | `sfx/ambience/clock-tower-bells-chime.mp3` | 8.0s | bells, clock-tower, chime, hour, night, cold, reverb, city |
 | sfx | ambience | `sfx/ambience/crowd-murmur-outdoor.mp3` | 15.0s | crowd, murmur, outdoor, ambience, loop, anxious |
 | sfx | ambience | `sfx/ambience/crowd-murmur-tv-news.mp3` | 8.0s | crowd, murmur, reporters, news, cameras, outdoor |
 | sfx | ambience | `sfx/ambience/empty-city-eerie-wind.mp3` | 10.0s | ambience, wind, empty, city, eerie, aftermath, quiet |
@@ -236,6 +240,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ambience | `sfx/ambience/night-crickets-ambience-loop.mp3` | 15.0s | night, crickets, ambience, calm, loop, dogs |
 | sfx | ambience | `sfx/ambience/sailing-ship-at-sea-ambience-loop.mp3` | 20.0s | ship, sailing, ocean, creak, waves, wind, loop, historical |
 | sfx | ambience | `sfx/ambience/seagulls-calling.mp3` | 6.0s | seagull, gulls, birds, beach, coast |
+| sfx | ambience | `sfx/ambience/soft-wind-chimes.mp3` | 5.0s | wind-chimes, chimes, breeze, winter, gentle, delicate |
 | sfx | ambience | `sfx/ambience/station-interior-hum-loop.mp3` | 20.0s | room-tone, hum, ventilation, interior, station, ambience, loop |
 | sfx | ambience | `sfx/ambience/underwater-ambience.mp3` | 15.0s | underwater, ocean, bubbles, ambience, loop |
 | sfx | ambience | `sfx/ambience/ww1-trench-night-loop.mp3` | 15.0s | night, war, front-line, wind, distant-rifle, ambience, loop, ww1 |
@@ -280,6 +285,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/boots-on-stone-footsteps.mp3` | 2.0s | footsteps, boots, stone, walking, castle, guard |
 | sfx | foley | `sfx/foley/bow-arrow-release-thwip.mp3` | 1.5s | bow, arrow, release, twang, whoosh, thwip, archery |
 | sfx | foley | `sfx/foley/brass-shutter-lever-clank.mp3` | 1.5s | shutter, lever, brass, metal, clank, latch, switch-off, foley |
+| sfx | foley | `sfx/foley/briefcase-latch-open.mp3` | 1.5s | briefcase, latch, click, snap, open, metal |
 | sfx | foley | `sfx/foley/bubblegum-bubble-pop.mp3` | 1.0s | bubblegum, pop, wet, snap |
 | sfx | foley | `sfx/foley/calendar-page-flip.mp3` | 1.5s | paper, page, flip, calendar, tear, time-jump |
 | sfx | foley | `sfx/foley/can-opener-crank.mp3` | 2.5s | can, tin, can-opener, crank, food, kitchen |
@@ -343,9 +349,11 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/roulette-ball-spin-drop.mp3` | 4.0s | casino, roulette, wheel, ball, rattle, gambling |
 | sfx | foley | `sfx/foley/running-sand-footsteps.mp3` | 8.0s | footsteps, running, sand, beach, foley |
 | sfx | foley | `sfx/foley/running-through-corn.mp3` | 3.0s | corn, cornfield, running, rustle, foliage, foley |
+| sfx | foley | `sfx/foley/school-handbell-ring.mp3` | 3.0s | bell, handbell, school, classroom, brass, ring |
 | sfx | foley | `sfx/foley/ship-bell-three.mp3` | 3.0s | bell, ship, brass, ring, three, alarm, lookout |
 | sfx | foley | `sfx/foley/shop-roller-shutter-down.mp3` | 2.5s | shutter, roller, shop, metal, rattle, close, clunk, store |
 | sfx | foley | `sfx/foley/shopping-cart-rattle.mp3` | 3.0s | shopping-cart, trolley, supermarket, rattle, rolling, store |
+| sfx | foley | `sfx/foley/small-chain-fall-clink.mp3` | 2.5s | chain, clink, metal, fall, drop, unlock, floor |
 | sfx | foley | `sfx/foley/small-silver-bell-single-ring.mp3` | 3.0s | bell, small, silver, hand-bell, ring, single, clear, reward |
 | sfx | foley | `sfx/foley/soda-bottle-pop-fizz.mp3` | 2.0s | soda, bottle, cap, pop, open, fizz, carbonated, drink, cola |
 | sfx | foley | `sfx/foley/soda-pour-fizz-ice.mp3` | 3.0s | soda, pour, fizz, bubbles, ice, glass, drink, cola, carbonated |
@@ -551,6 +559,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | vehicles | `sfx/vehicles/ship-horn.mp3` | 4.0s | ship, horn, foghorn, steamship, harbour, low |
 | sfx | vehicles | `sfx/vehicles/spike-strip-tire-pop.mp3` | 2.0s | spike-strip, stop-sticks, tire, pop, hiss, pursuit |
 | sfx | vehicles | `sfx/vehicles/straight-pipe-exhaust-rev-backfire.mp3` | 4.0s | exhaust, muffler, rev, v8, rumble, backfire, pops, loud, car |
+| sfx | vehicles | `sfx/vehicles/tank-tracks-pass.mp3` | 7.0s | tank, tracks, clank, diesel, engine, rumble, military, pass-by, cobblestones |
 | sfx | vehicles | `sfx/vehicles/tire-screech-skid.mp3` | 2.5s | tires, screech, skid, brakes, car |
 | sfx | vehicles | `sfx/vehicles/tow-truck-winch-chain-ratchet.mp3` | 2.5s | tow-truck, winch, chain, ratchet, clank, mechanical, repo |
 | sfx | vehicles | `sfx/vehicles/traffic-jam-many-horns-honking.mp3` | 4.0s | traffic-jam, horns, honking, gridlock, city, cars, impatient |
