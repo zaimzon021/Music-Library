@@ -589,6 +589,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | vehicles | `sfx/vehicles/f1-car-flyby-doppler.mp3` | 3.0s | formula-one, f1, race-car, engine, flyby, doppler, pass-by, fast |
 | sfx | vehicles | `sfx/vehicles/helicopter-rotor-hover-loop.mp3` | 8.0s | helicopter, rotor, hover, loop, military, night |
 | sfx | vehicles | `sfx/vehicles/high-speed-train-pass-by.mp3` | 6.0s | train, high-speed, rail, pass-by, doppler, wind, electric |
+| sfx | vehicles | `sfx/vehicles/jet-engine-spool-down.mp3` | 6.0s | jet, engine, turbine, spool-down, whine, falling, aviation, power-loss |
 | sfx | vehicles | `sfx/vehicles/jet-takeoff-roar.mp3` | 7.0s | jet, plane, takeoff, engine, roar, military, cargo |
 | sfx | vehicles | `sfx/vehicles/patrol-car-engine-acceleration-road.mp3` | 8.0s | engine, police, car, acceleration, road-noise, pursuit, exterior, loop |
 | sfx | vehicles | `sfx/vehicles/prop-cargo-plane-takeoff.mp3` | 9.0s | plane, propeller, cargo, takeoff, flyby, aircraft, engine |

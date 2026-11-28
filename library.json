@@ -14982,6 +14982,29 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/jet-engine-spool-down",
+      "type": "sfx",
+      "file": "sfx/vehicles/jet-engine-spool-down.mp3",
+      "category": "vehicles",
+      "tags": [
+        "jet",
+        "engine",
+        "turbine",
+        "spool-down",
+        "whine",
+        "falling",
+        "aviation",
+        "power-loss"
+      ],
+      "duration_s": 6.0,
+      "prompt": "jet turbofan engine spooling down, turbine whine falling in pitch and fading, distant, outdoor, no explosion",
+      "generator": "elevenlabs sfx v3 via ai33",
+      "added_by": "mapped.",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
