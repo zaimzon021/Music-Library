@@ -14801,6 +14801,51 @@
         "textstory days 41-48"
       ],
       "notes": ""
+    },
+    {
+      "id": "sfx/machines/vintage-switchboard-buzzer",
+      "type": "sfx",
+      "file": "sfx/machines/vintage-switchboard-buzzer.mp3",
+      "category": "machines",
+      "tags": [
+        "switchboard",
+        "telephone",
+        "buzzer",
+        "vintage",
+        "relay",
+        "click",
+        "electric"
+      ],
+      "duration_s": 3.0,
+      "prompt": "vintage telephone switchboard buzzer, electric buzz with relay click, single clean sound",
+      "generator": "elevenlabs-sfx-v3 (AI33)",
+      "added_by": "Horror Scares channel",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/tension/shamanic-ritual-drums-gong",
+      "type": "sfx",
+      "file": "sfx/tension/shamanic-ritual-drums-gong.mp3",
+      "category": "tension",
+      "tags": [
+        "drums",
+        "ritual",
+        "shaman",
+        "gong",
+        "cymbals",
+        "frantic",
+        "tense",
+        "percussion"
+      ],
+      "duration_s": 5.0,
+      "prompt": "frantic shamanic ritual drums with clanging brass cymbals and gong, tense, single clean phrase",
+      "generator": "elevenlabs-sfx-v3 (AI33)",
+      "added_by": "Horror Scares channel",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

@@ -460,6 +460,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/steel-cable-tension-creak.mp3` | 3.0s | cable, steel, creak, groan, metal, elevator, shaft, tension |
 | sfx | machines | `sfx/machines/textile-loom-machinery-clatter-loop.mp3` | 20.0s | loom, textile, factory, machinery, clatter, industrial, loop |
 | sfx | machines | `sfx/machines/typewriter-line-bell.mp3` | 3.0s | typewriter, typing, keys, carriage-return, bell, vintage |
+| sfx | machines | `sfx/machines/vintage-switchboard-buzzer.mp3` | 3.0s | switchboard, telephone, buzzer, vintage, relay, click, electric |
 | sfx | machines | `sfx/machines/wooden-printing-press-platen-clank.mp3` | 2.0s | printing-press, wooden, clank, thud, platen, medieval, history, impact |
 | sfx | magic | `sfx/magic/angelic-choir-ahh-hit.mp3` | 2.5s | choir, ahh, angelic, heavenly, vocal, positive, reveal |
 | sfx | magic | `sfx/magic/angelic-choir-ahh-stinger.mp3` | 2.5s | choir, ahh, angelic, heavenly, stinger, positive, verdict |
@@ -493,6 +494,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | radio | `sfx/radio/radio-static-tuning.mp3` | 4.0s | radio, static, tuning, dial, hiss, empty, signal |
 | sfx | risers | `sfx/risers/cinematic-riser-abrupt.mp3` | 4.0s | cinematic, riser, abrupt |
 | sfx | risers | `sfx/risers/riser.mp3` | 2.5s | riser, tension, build, transition |
+| sfx | tension | `sfx/tension/shamanic-ritual-drums-gong.mp3` | 5.0s | drums, ritual, shaman, gong, cymbals, frantic, tense, percussion |
 | sfx | tension | `sfx/tension/slow-heavy-heartbeat.mp3` | 4.0s | slow, heavy, heartbeat |
 | sfx | tension | `sfx/tension/tense-clock-ticking.mp3` | 4.0s | tense, clock, ticking |
 | sfx | transitions | `sfx/transitions/air-whoosh-clean.mp3` | 1.2s | air, whoosh, clean |
