@@ -15005,6 +15005,30 @@
       "added": "2026-11-28",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/impacts/deep-ship-hull-groan",
+      "type": "sfx",
+      "file": "sfx/impacts/deep-ship-hull-groan.mp3",
+      "category": "impacts",
+      "tags": [
+        "ship",
+        "hull",
+        "groan",
+        "metal",
+        "steel",
+        "creak",
+        "stress",
+        "low",
+        "deep"
+      ],
+      "duration_s": 5.0,
+      "prompt": "deep low metal ship hull groan, massive steel structure stress creak, slow, no ice",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped.",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

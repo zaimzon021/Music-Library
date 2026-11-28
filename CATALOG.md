@@ -392,6 +392,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/cardboard-boxes-tumble-crash.mp3` | 2.3s | cardboard, boxes, tumble, crash, pile, fall, clutter, door-burst |
 | sfx | impacts | `sfx/impacts/castle-door-battering-boom.mp3` | 3.0s | door, castle, battering-ram, boom, wood, creak, siege, medieval |
 | sfx | impacts | `sfx/impacts/dart-hit-cork-thunk.mp3` | 1.2s | dart, thunk, target, cork, hit |
+| sfx | impacts | `sfx/impacts/deep-ship-hull-groan.mp3` | 5.0s | ship, hull, groan, metal, steel, creak, stress, low, deep |
 | sfx | impacts | `sfx/impacts/digital-pixel-shatter.mp3` | 1.5s | shatter, pixel, digital, glass, crystalline, particles, sparkle, disintegrate, sci-fi, ui |
 | sfx | impacts | `sfx/impacts/distant-single-gunshot.mp3` | 2.5s | gunshot, distant, single, echo, rural |
 | sfx | impacts | `sfx/impacts/epic-choir-orchestra-hit.mp3` | 3.5s | choir, orchestra, epic, hit, impact, sub-boom, trailer, finale, number-one |
