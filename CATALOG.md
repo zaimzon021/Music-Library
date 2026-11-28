@@ -311,6 +311,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/chalk-mark-scrape.mp3` | 1.0s | chalk, scrape, mark, line |
 | sfx | foley | `sfx/foley/chocolate-bar-snap.mp3` | 1.0s | chocolate, snap, crack, break, candy, crisp, food |
 | sfx | foley | `sfx/foley/church-bell-distant-medieval.mp3` | 5.0s | bell, church, medieval, distant, village |
+| sfx | foley | `sfx/foley/clown-bulb-horn-squeak.mp3` | 2.0s | clown, horn, bulb-horn, squeak, honk, circus, comedic |
 | sfx | foley | `sfx/foley/costume-fabric-rip.mp3` | 0.8s | fabric, rip, tear, cloth, costume, quick |
 | sfx | foley | `sfx/foley/crowd-cheer-joyful.mp3` | 6.0s | crowd, cheer, applause, joy, celebration, outdoor |
 | sfx | foley | `sfx/foley/desk-drawer-close-key-lock.mp3` | 2.5s | drawer, desk, wood, close, key, lock, click |

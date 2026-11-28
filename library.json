@@ -15251,6 +15251,28 @@
       "notes": "~172 BPM feel; break at 43.25-44.5s then big drop at ~44.65s (good for a reveal)",
       "energy": "high",
       "instrumental": true
+    },
+    {
+      "id": "sfx/foley/clown-bulb-horn-squeak",
+      "type": "sfx",
+      "file": "sfx/foley/clown-bulb-horn-squeak.mp3",
+      "category": "foley",
+      "tags": [
+        "clown",
+        "horn",
+        "bulb-horn",
+        "squeak",
+        "honk",
+        "circus",
+        "comedic"
+      ],
+      "duration_s": 2.0,
+      "prompt": "squeaky clown bicycle bulb horn, two honks, circus, clean single sound",
+      "generator": "elevenlabs-sfx-v3",
+      "added_by": "Actually Scared Me (horror channel)",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
