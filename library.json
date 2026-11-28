@@ -15092,6 +15092,56 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/ui/sonar-ping-deep-single",
+      "type": "sfx",
+      "file": "sfx/ui/sonar-ping-deep-single.mp3",
+      "category": "ui",
+      "tags": [
+        "sonar",
+        "ping",
+        "submarine",
+        "underwater",
+        "deep",
+        "reverb",
+        "single"
+      ],
+      "duration_s": 5.0,
+      "prompt": "single deep submarine sonar ping underwater, long reverberant tail, clean",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped.",
+      "added": "2026-11-28",
+      "used_in": [
+        "Mapping the Titan Submersible Implosion"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/ambience/ocean-surf-dusk-calm-loop",
+      "type": "sfx",
+      "file": "sfx/ambience/ocean-surf-dusk-calm-loop.mp3",
+      "category": "ambience",
+      "tags": [
+        "ocean",
+        "waves",
+        "surf",
+        "beach",
+        "calm",
+        "dusk",
+        "ambience",
+        "loop",
+        "no-people"
+      ],
+      "duration_s": 22.0,
+      "prompt": "calm ocean waves breaking on a sandy beach at dusk, gentle surf, no people, no birds, ambience loop",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped.",
+      "added": "2026-11-28",
+      "used_in": [
+        "Mapping the Titan Submersible Implosion; Mapping the Bondi Beach Attack, One Year On"
+      ],
+      "notes": ""
     }
   ]
 }

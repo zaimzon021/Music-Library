@@ -241,6 +241,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ambience | `sfx/ambience/medieval-village-ambience-loop.mp3` | 15.0s | medieval, village, ambience, rooster, morning, loop |
 | sfx | ambience | `sfx/ambience/mountain-wind-howl-loop.mp3` | 20.0s | wind, mountain, howling, gusts, snow, cold, ambience, loop |
 | sfx | ambience | `sfx/ambience/night-crickets-ambience-loop.mp3` | 15.0s | night, crickets, ambience, calm, loop, dogs |
+| sfx | ambience | `sfx/ambience/ocean-surf-dusk-calm-loop.mp3` | 22.0s | ocean, waves, surf, beach, calm, dusk, ambience, loop, no-people |
 | sfx | ambience | `sfx/ambience/sailing-ship-at-sea-ambience-loop.mp3` | 20.0s | ship, sailing, ocean, creak, waves, wind, loop, historical |
 | sfx | ambience | `sfx/ambience/seagulls-calling.mp3` | 6.0s | seagull, gulls, birds, beach, coast |
 | sfx | ambience | `sfx/ambience/soft-wind-chimes.mp3` | 5.0s | wind-chimes, chimes, breeze, winter, gentle, delicate |
@@ -533,6 +534,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui | `sfx/ui/smart-speaker-wake-chime.mp3` | 1.5s | chime, smart-speaker, assistant, wake, bell, soft, device |
 | sfx | ui | `sfx/ui/soft-ding.mp3` | 1.0s | ding, notification, soft, bright, ui |
 | sfx | ui | `sfx/ui/soft-ui-tap.mp3` | 0.5s | tap, click, soft, ui, minimal |
+| sfx | ui | `sfx/ui/sonar-ping-deep-single.mp3` | 5.0s | sonar, ping, submarine, underwater, deep, reverb, single |
 | sfx | ui | `sfx/ui/text-message-sent-swoosh.mp3` | 0.7s | text, message, sent, swoosh, whoosh, imessage, phone, ui, chat |
 | sfx | ui | `sfx/ui/tv-static-burst.mp3` | 1.5s | static, tv, crt, noise, hiss, broadcast |
 | sfx | ui | `sfx/ui/typewriter-single-key-tick.mp3` | 0.5s | typewriter, key, tick, typing, single, text, ui |
