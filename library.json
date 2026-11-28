@@ -14823,6 +14823,96 @@
       "added": "2026-11-28",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/transitions/minimal-digital-logo-sting",
+      "type": "sfx",
+      "file": "sfx/transitions/minimal-digital-logo-sting.mp3",
+      "category": "transitions",
+      "tags": [
+        "logo",
+        "sting",
+        "intro",
+        "digital",
+        "synth",
+        "shimmer",
+        "documentary",
+        "channel"
+      ],
+      "duration_s": 3.0,
+      "prompt": "minimal digital logo sting, soft synth swell with clean data shimmer and gentle low tone, corporate documentary channel intro, no voice",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped.",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/high-speed-train-pass-by",
+      "type": "sfx",
+      "file": "sfx/vehicles/high-speed-train-pass-by.mp3",
+      "category": "vehicles",
+      "tags": [
+        "train",
+        "high-speed",
+        "rail",
+        "pass-by",
+        "doppler",
+        "wind",
+        "electric"
+      ],
+      "duration_s": 6.0,
+      "prompt": "high-speed electric train passing by at speed, rail hum and wind rush, doppler pass-by",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped.",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/machines/angle-grinder-cutting-burst",
+      "type": "sfx",
+      "file": "sfx/machines/angle-grinder-cutting-burst.mp3",
+      "category": "machines",
+      "tags": [
+        "angle-grinder",
+        "disc-cutter",
+        "cutting",
+        "metal",
+        "glass",
+        "sparks",
+        "power-tool",
+        "heist"
+      ],
+      "duration_s": 4.0,
+      "prompt": "angle grinder disc cutter cutting through metal and glass, short burst, sparks",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped.",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/scooter-start-ride-away",
+      "type": "sfx",
+      "file": "sfx/vehicles/scooter-start-ride-away.mp3",
+      "category": "vehicles",
+      "tags": [
+        "scooter",
+        "moped",
+        "motorbike",
+        "start",
+        "accelerate",
+        "ride-away",
+        "getaway"
+      ],
+      "duration_s": 5.0,
+      "prompt": "small motor scooter starting and accelerating away down a street",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped.",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

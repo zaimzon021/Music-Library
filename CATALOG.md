@@ -425,6 +425,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/vault-door-slam-bolts.mp3` | 5.0s | vault, door, blast-door, bunker, slam, bolts, metal, lock |
 | sfx | impacts | `sfx/impacts/wooden-hull-running-aground.mp3` | 4.0s | ship, hull, wood, grind, aground, crash, scrape |
 | sfx | impacts | `sfx/impacts/wooden-plank-snap-fall.mp3` | 2.5s | wood, plank, snap, crack, break, fall, bridge, chasm |
+| sfx | machines | `sfx/machines/angle-grinder-cutting-burst.mp3` | 4.0s | angle-grinder, disc-cutter, cutting, metal, glass, sparks, power-tool, heist |
 | sfx | machines | `sfx/machines/antique-time-clock-punch.mp3` | 2.0s | time-clock, punch, card, bell, office, factory, vintage |
 | sfx | machines | `sfx/machines/bunker-ventilation-hum.mp3` | 20.0s | ventilation, fan, hum, bunker, air, underground, loop, ambience |
 | sfx | machines | `sfx/machines/casino-slot-lever-reels-spin.mp3` | 3.0s | slot-machine, casino, lever, reels, spin, gambling, jackpot |
@@ -501,6 +502,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | transitions | `sfx/transitions/deep-swoosh-rumble.mp3` | 1.5s | deep, swoosh, rumble |
 | sfx | transitions | `sfx/transitions/digital-glitch-stutter.mp3` | 0.8s | digital, glitch, stutter |
 | sfx | transitions | `sfx/transitions/long-airy-whoosh-passby.mp3` | 1.4s | whoosh, swoosh, long, airy, pass-by, smooth, transition, clean |
+| sfx | transitions | `sfx/transitions/minimal-digital-logo-sting.mp3` | 3.0s | logo, sting, intro, digital, synth, shimmer, documentary, channel |
 | sfx | transitions | `sfx/transitions/soft-ui-swipe.mp3` | 1.0s | swipe, whoosh, soft, ui, minimal, transition |
 | sfx | transitions | `sfx/transitions/storybook-page-turn-sparkle.mp3` | 1.5s | page, turn, flip, paper, storybook, sparkle, magic, shimmer, transition, fairy-tale |
 | sfx | transitions | `sfx/transitions/time-warp-whoosh.mp3` | 2.5s | time-travel, warp, whoosh, sci-fi, reverse, impact |
@@ -583,12 +585,14 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | vehicles | `sfx/vehicles/engine-sputter-out-of-fuel.mp3` | 3.0s | engine, sputter, cough, stall, out-of-gas, fuel, dying, car, comedic |
 | sfx | vehicles | `sfx/vehicles/f1-car-flyby-doppler.mp3` | 3.0s | formula-one, f1, race-car, engine, flyby, doppler, pass-by, fast |
 | sfx | vehicles | `sfx/vehicles/helicopter-rotor-hover-loop.mp3` | 8.0s | helicopter, rotor, hover, loop, military, night |
+| sfx | vehicles | `sfx/vehicles/high-speed-train-pass-by.mp3` | 6.0s | train, high-speed, rail, pass-by, doppler, wind, electric |
 | sfx | vehicles | `sfx/vehicles/jet-takeoff-roar.mp3` | 7.0s | jet, plane, takeoff, engine, roar, military, cargo |
 | sfx | vehicles | `sfx/vehicles/patrol-car-engine-acceleration-road.mp3` | 8.0s | engine, police, car, acceleration, road-noise, pursuit, exterior, loop |
 | sfx | vehicles | `sfx/vehicles/prop-cargo-plane-takeoff.mp3` | 9.0s | plane, propeller, cargo, takeoff, flyby, aircraft, engine |
 | sfx | vehicles | `sfx/vehicles/propeller-plane-flyby.mp3` | 6.0s | plane, propeller, vintage, aircraft, flyby, overhead |
 | sfx | vehicles | `sfx/vehicles/quadcopter-drone-hover.mp3` | 6.0s | quadcopter, drone, hover |
 | sfx | vehicles | `sfx/vehicles/rocket-launch-roar.mp3` | 4.0s | rocket, launch, ignition, blast-off, roar, rumble, space, cartoon |
+| sfx | vehicles | `sfx/vehicles/scooter-start-ride-away.mp3` | 5.0s | scooter, moped, motorbike, start, accelerate, ride-away, getaway |
 | sfx | vehicles | `sfx/vehicles/ship-horn.mp3` | 4.0s | ship, horn, foghorn, steamship, harbour, low |
 | sfx | vehicles | `sfx/vehicles/spike-strip-tire-pop.mp3` | 2.0s | spike-strip, stop-sticks, tire, pop, hiss, pursuit |
 | sfx | vehicles | `sfx/vehicles/straight-pipe-exhaust-rev-backfire.mp3` | 4.0s | exhaust, muffler, rev, v8, rumble, backfire, pops, loud, car |
