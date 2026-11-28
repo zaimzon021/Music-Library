@@ -14825,6 +14825,7 @@
       "notes": ""
     },
     {
+<<<<<<< HEAD
       "id": "sfx/transitions/minimal-digital-logo-sting",
       "type": "sfx",
       "file": "sfx/transitions/minimal-digital-logo-sting.mp3",
@@ -14844,10 +14845,32 @@
       "generator": "ElevenLabs SFX v3 via AI33",
       "added_by": "mapped.",
       "added": "2026-11-28",
+=======
+      "id": "sfx/foley/stage-curtain-swish-open",
+      "type": "sfx",
+      "file": "sfx/foley/stage-curtain-swish-open.mp3",
+      "category": "foley",
+      "tags": [
+        "curtain",
+        "theatre",
+        "stage",
+        "swish",
+        "velvet",
+        "fabric",
+        "reveal",
+        "open"
+      ],
+      "duration_s": 1.5,
+      "prompt": "heavy theatre stage curtain swish, velvet fabric pulled open quickly, single clean sound",
+      "generator": "elevenlabs eleven_text_to_sound_v3 via ai33",
+      "added_by": "[CHANNEL] finance explainers",
+      "added": "2026-11-27",
+>>>>>>> 5479971dcb782eadce9e09a72c1925bb61aa0d8e
       "used_in": [],
       "notes": ""
     },
     {
+<<<<<<< HEAD
       "id": "sfx/vehicles/high-speed-train-pass-by",
       "type": "sfx",
       "file": "sfx/vehicles/high-speed-train-pass-by.mp3",
@@ -14911,6 +14934,27 @@
       "generator": "ElevenLabs SFX v3 via AI33",
       "added_by": "mapped.",
       "added": "2026-11-28",
+=======
+      "id": "sfx/machines/thermal-receipt-printer-chatter",
+      "type": "sfx",
+      "file": "sfx/machines/thermal-receipt-printer-chatter.mp3",
+      "category": "machines",
+      "tags": [
+        "receipt",
+        "printer",
+        "thermal",
+        "till",
+        "checkout",
+        "printing",
+        "chatter",
+        "shop"
+      ],
+      "duration_s": 3.0,
+      "prompt": "small thermal receipt printer printing a long till receipt, fast mechanical chatter, single clean sound",
+      "generator": "elevenlabs eleven_text_to_sound_v3 via ai33",
+      "added_by": "[CHANNEL] finance explainers",
+      "added": "2026-11-27",
+>>>>>>> 5479971dcb782eadce9e09a72c1925bb61aa0d8e
       "used_in": [],
       "notes": ""
     }
