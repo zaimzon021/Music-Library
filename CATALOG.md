@@ -232,6 +232,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ambience | `sfx/ambience/clock-tower-bells-chime.mp3` | 8.0s | bells, clock-tower, chime, hour, night, cold, reverb, city |
 | sfx | ambience | `sfx/ambience/crowd-murmur-outdoor.mp3` | 15.0s | crowd, murmur, outdoor, ambience, loop, anxious |
 | sfx | ambience | `sfx/ambience/crowd-murmur-tv-news.mp3` | 8.0s | crowd, murmur, reporters, news, cameras, outdoor |
+| sfx | ambience | `sfx/ambience/distant-children-playground.mp3` | 6.0s | children, playground, distant, laughing, summer, echo, ambience, eerie |
 | sfx | ambience | `sfx/ambience/empty-city-eerie-wind.mp3` | 10.0s | ambience, wind, empty, city, eerie, aftermath, quiet |
 | sfx | ambience | `sfx/ambience/howling-wind-gorge.mp3` | 6.0s | wind, howling, gorge, chasm, night, eerie, ambience, mountain |
 | sfx | ambience | `sfx/ambience/jungle-ambience-loop.mp3` | 22.0s | jungle, tropical, ambience, insects, birds, loop, humid |

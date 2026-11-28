@@ -14669,6 +14669,29 @@
       "added": "2026-11-27",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/ambience/distant-children-playground",
+      "type": "sfx",
+      "file": "sfx/ambience/distant-children-playground.mp3",
+      "category": "ambience",
+      "tags": [
+        "children",
+        "playground",
+        "distant",
+        "laughing",
+        "summer",
+        "echo",
+        "ambience",
+        "eerie"
+      ],
+      "duration_s": 6.0,
+      "prompt": "distant children playing and laughing on a playground far away, summer, faint echo between apartment buildings",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Horror Movies Ranking",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
