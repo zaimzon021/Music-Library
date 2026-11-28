@@ -305,6 +305,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/dominoes-toppling-chain.mp3` | 4.0s | dominoes, toppling, chain-reaction, clicks, cascade, wood |
 | sfx | foley | `sfx/foley/door-pound-fist.mp3` | 3.0s | door, knock, pounding, fist, urgent, banging |
 | sfx | foley | `sfx/foley/duct-tape-rip.mp3` | 1.5s | duct-tape, tape, rip, tear, strip, quick |
+| sfx | foley | `sfx/foley/electric-kettle-boil-click.mp3` | 4.0s | kettle, electric, boil, click, kitchen, domestic, tea |
 | sfx | foley | `sfx/foley/envelope-slide-under-door.mp3` | 1.4s | paper, envelope, slide, floor, door, letter, invoice |
 | sfx | foley | `sfx/foley/espresso-steam-wand-hiss.mp3` | 3.0s | espresso, coffee, cafe, steam, milk-frothing, barista |
 | sfx | foley | `sfx/foley/fire-ring-flythrough-whoosh.mp3` | 2.0s | fire, whoosh, flame, ring, crackle |
@@ -321,6 +322,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/heavy-executioner-footsteps.mp3` | 2.5s | footsteps, heavy, boots, stone, executioner, menacing, dungeon |
 | sfx | foley | `sfx/foley/hourglass-flip-thunk.mp3` | 1.5s | hourglass, flip, wood, thunk, glass, clink, table |
 | sfx | foley | `sfx/foley/hourglass-sand-trickle.mp3` | 4.0s | sand, hourglass, trickle, grains, timer, soft |
+| sfx | foley | `sfx/foley/house-door-open-close-soft.mp3` | 2.5s | door, wooden, interior, house, open, close, latch, soft |
 | sfx | foley | `sfx/foley/iron-bar-slide-bracket-clunk.mp3` | 2.5s | iron, bar, bolt, slide, metal, door, lock, clunk |
 | sfx | foley | `sfx/foley/jaunty-innocent-whistle.mp3` | 4.0s | whistle, whistling, innocent, sneaky, carefree, comedic, nothing-to-see-here |
 | sfx | foley | `sfx/foley/jester-bells-jingle.mp3` | 1.5s | bells, jester, jingle, tinkle, playful, medieval |

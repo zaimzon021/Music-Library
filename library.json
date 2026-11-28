@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -14433,6 +14433,51 @@
       "generator": "ElevenLabs SFX v3 via AI33",
       "added_by": "finance-explainer-margin",
       "added": "2026-11-27",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/house-door-open-close-soft",
+      "type": "sfx",
+      "file": "sfx/foley/house-door-open-close-soft.mp3",
+      "category": "foley",
+      "tags": [
+        "door",
+        "wooden",
+        "interior",
+        "house",
+        "open",
+        "close",
+        "latch",
+        "soft"
+      ],
+      "duration_s": 2.5,
+      "prompt": "interior wooden house door opening and closing softly, latch click",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/electric-kettle-boil-click",
+      "type": "sfx",
+      "file": "sfx/foley/electric-kettle-boil-click.mp3",
+      "category": "foley",
+      "tags": [
+        "kettle",
+        "electric",
+        "boil",
+        "click",
+        "kitchen",
+        "domestic",
+        "tea"
+      ],
+      "duration_s": 4.0,
+      "prompt": "electric kettle coming to the boil and clicking off, kitchen",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "OTTO's Long View",
+      "added": "2026-11-28",
       "used_in": [],
       "notes": ""
     }
