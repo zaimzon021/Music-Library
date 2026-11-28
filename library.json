@@ -14801,6 +14801,28 @@
         "textstory days 41-48"
       ],
       "notes": ""
+    },
+    {
+      "id": "sfx/crowds/single-sarcastic-slow-clap",
+      "type": "sfx",
+      "file": "sfx/crowds/single-sarcastic-slow-clap.mp3",
+      "category": "crowds",
+      "tags": [
+        "slow-clap",
+        "clap",
+        "sarcastic",
+        "applause",
+        "single",
+        "dry",
+        "reaction"
+      ],
+      "duration_s": 4.0,
+      "prompt": "single person slow clap, sarcastic, sparse claps in a quiet room, dry, no crowd",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "Villain Board",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }

@@ -278,6 +278,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | crowds | `sfx/crowds/crowd-cheer-applause.mp3` | 4.0s | crowd, cheer, applause, celebration, outdoor |
 | sfx | crowds | `sfx/crowds/crowd-panic-screaming.mp3` | 15.0s | crowd, screaming, panic, running, chaos, disaster |
 | sfx | crowds | `sfx/crowds/press-crowd-camera-flashes.mp3` | 6.0s | crowd, reporters, press, camera, shutter, flash, murmur |
+| sfx | crowds | `sfx/crowds/single-sarcastic-slow-clap.mp3` | 4.0s | slow-clap, clap, sarcastic, applause, single, dry, reaction |
 | sfx | crowds | `sfx/crowds/sitcom-audience-laugh.mp3` | 4.0s | laugh, laughter, sitcom, audience, crowd, comedy, funny |
 | sfx | crowds | `sfx/crowds/sitcom-audience-laughter.mp3` | 4.0s | laugh, laughter, sitcom, audience, crowd, comedy, reaction, funny |
 | sfx | crowds | `sfx/crowds/small-crowd-shocked-gasp.mp3` | 1.5s | crowd, gasp, shock, breath, reaction, group |
