@@ -252,6 +252,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | creatures | `sfx/creatures/chickens-clucking-yard.mp3` | 5.0s | chicken, cluck, farm, yard, animals |
 | sfx | creatures | `sfx/creatures/corgi-happy-bark-double.mp3` | 1.5s | dog, corgi, bark, happy, excited, small-dog, cartoon |
 | sfx | creatures | `sfx/creatures/cow-moo-single.mp3` | 2.5s | cow, moo, farm, animal |
+| sfx | creatures | `sfx/creatures/creature-echolocation-clicks.mp3` | 3.0s | creature, clicks, echolocation, monster, blind, horror, throat |
 | sfx | creatures | `sfx/creatures/crow-caw-distant.mp3` | 2.5s | crow, caw, bird, distant, morning |
 | sfx | creatures | `sfx/creatures/fox-snarl-snap.mp3` | 1.5s | fox, snarl, growl, bite, snap, predator |
 | sfx | creatures | `sfx/creatures/goat-bleat.mp3` | 1.5s | goat, bleat, farm, animal, comedic |
@@ -260,6 +261,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | creatures | `sfx/creatures/pig-oink-grunt.mp3` | 2.5s | pig, oink, grunt, farm, animal, comedic |
 | sfx | creatures | `sfx/creatures/pigeon-wings-takeoff-coo.mp3` | 2.0s | pigeon, dove, bird, wings, flapping, takeoff, coo |
 | sfx | creatures | `sfx/creatures/racehorse-gallop-pass-by.mp3` | 4.0s | horse, gallop, hooves, racehorse, race, pass-by, thundering |
+| sfx | creatures | `sfx/creatures/raspy-monster-chant-knocks.mp3` | 4.0s | monster, voice, raspy, croak, chant, knock, horror, creepy |
 | sfx | creatures | `sfx/creatures/rat-squeak.mp3` | 1.5s | rat, squeak, rodent, small |
 | sfx | creatures | `sfx/creatures/roar.mp3` | 2.5s | roar, monster, kaiju, creature, distorted |
 | sfx | creatures | `sfx/creatures/robot-footsteps-servo.mp3` | 2.5s | robot, footsteps, servo, mechanical, walking, metallic |
@@ -373,6 +375,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/stomach-growl.mp3` | 2.0s | stomach, growl, hungry, rumble, comedic, belly |
 | sfx | foley | `sfx/foley/tape-measure-pull-retract-snap.mp3` | 2.5s | tape-measure, measuring, zip, retract, snap, click, foley, height |
 | sfx | foley | `sfx/foley/tea-pour-mug.mp3` | 3.0s | tea, pour, teapot, mug, liquid, kitchen, cozy |
+| sfx | foley | `sfx/foley/three-slow-door-knocks.mp3` | 3.0s | door, knock, three, slow, night, wooden, horror, home-invasion |
 | sfx | foley | `sfx/foley/toaster-pop.mp3` | 1.5s | toaster, pop, toast, kitchen, spring, ding |
 | sfx | foley | `sfx/foley/torch-extinguish-fizzle.mp3` | 1.5s | fire, torch, extinguish, fizzle, hiss, snuff, smoke |
 | sfx | foley | `sfx/foley/torch-fire-crackle.mp3` | 4.0s | fire, torch, flame, crackle, burning, medieval, loop |

@@ -14480,6 +14480,74 @@
       "added": "2026-11-28",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "sfx/creatures/creature-echolocation-clicks",
+      "type": "sfx",
+      "file": "sfx/creatures/creature-echolocation-clicks.mp3",
+      "category": "creatures",
+      "tags": [
+        "creature",
+        "clicks",
+        "echolocation",
+        "monster",
+        "blind",
+        "horror",
+        "throat"
+      ],
+      "duration_s": 3.0,
+      "prompt": "creepy creature echolocation clicks, rapid wet throat clicking from a blind monster in a dark room, dry, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "horror-scared-me",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/raspy-monster-chant-knocks",
+      "type": "sfx",
+      "file": "sfx/creatures/raspy-monster-chant-knocks.mp3",
+      "category": "creatures",
+      "tags": [
+        "monster",
+        "voice",
+        "raspy",
+        "croak",
+        "chant",
+        "knock",
+        "horror",
+        "creepy"
+      ],
+      "duration_s": 4.0,
+      "prompt": "raspy guttural croaking monster voice chanting three syllables then three deep knocks, ba ba dook dook dook, dry, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "horror-scared-me",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "sfx/foley/three-slow-door-knocks",
+      "type": "sfx",
+      "file": "sfx/foley/three-slow-door-knocks.mp3",
+      "category": "foley",
+      "tags": [
+        "door",
+        "knock",
+        "three",
+        "slow",
+        "night",
+        "wooden",
+        "horror",
+        "home-invasion"
+      ],
+      "duration_s": 3.0,
+      "prompt": "three slow heavy knocks on a wooden front door at night, dry, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "horror-scared-me",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
     }
   ]
 }
