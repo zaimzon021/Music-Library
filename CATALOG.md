@@ -241,6 +241,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ambience | `sfx/ambience/medieval-village-ambience-loop.mp3` | 15.0s | medieval, village, ambience, rooster, morning, loop |
 | sfx | ambience | `sfx/ambience/mountain-wind-howl-loop.mp3` | 20.0s | wind, mountain, howling, gusts, snow, cold, ambience, loop |
 | sfx | ambience | `sfx/ambience/night-crickets-ambience-loop.mp3` | 15.0s | night, crickets, ambience, calm, loop, dogs |
+| sfx | ambience | `sfx/ambience/ocean-surf-dusk-calm-loop.mp3` | 22.0s | ocean, waves, surf, beach, calm, dusk, ambience, loop, no-people |
 | sfx | ambience | `sfx/ambience/sailing-ship-at-sea-ambience-loop.mp3` | 20.0s | ship, sailing, ocean, creak, waves, wind, loop, historical |
 | sfx | ambience | `sfx/ambience/seagulls-calling.mp3` | 6.0s | seagull, gulls, birds, beach, coast |
 | sfx | ambience | `sfx/ambience/soft-wind-chimes.mp3` | 5.0s | wind-chimes, chimes, breeze, winter, gentle, delicate |
@@ -278,6 +279,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | crowds | `sfx/crowds/crowd-cheer-applause.mp3` | 4.0s | crowd, cheer, applause, celebration, outdoor |
 | sfx | crowds | `sfx/crowds/crowd-panic-screaming.mp3` | 15.0s | crowd, screaming, panic, running, chaos, disaster |
 | sfx | crowds | `sfx/crowds/press-crowd-camera-flashes.mp3` | 6.0s | crowd, reporters, press, camera, shutter, flash, murmur |
+| sfx | crowds | `sfx/crowds/single-sarcastic-slow-clap.mp3` | 4.0s | slow-clap, clap, sarcastic, applause, single, dry, reaction |
 | sfx | crowds | `sfx/crowds/sitcom-audience-laugh.mp3` | 4.0s | laugh, laughter, sitcom, audience, crowd, comedy, funny |
 | sfx | crowds | `sfx/crowds/sitcom-audience-laughter.mp3` | 4.0s | laugh, laughter, sitcom, audience, crowd, comedy, reaction, funny |
 | sfx | crowds | `sfx/crowds/small-crowd-shocked-gasp.mp3` | 1.5s | crowd, gasp, shock, breath, reaction, group |
@@ -288,6 +290,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | explosions | `sfx/explosions/distant-cannon-boom.mp3` | 3.0s | cannon, boom, distant, echo, ceremonial, deep, outdoor |
 | sfx | foley | `sfx/foley/axe-chopping-wood.mp3` | 2.0s | axe, chop, wood, log, split, lumber |
 | sfx | foley | `sfx/foley/axe-drag-on-stone.mp3` | 2.5s | axe, metal, scrape, drag, stone, executioner, menacing, dungeon |
+| sfx | foley | `sfx/foley/battery-cover-snap-click.mp3` | 1.0s | battery, click, snap, plastic, cover, smoke-alarm |
+| sfx | foley | `sfx/foley/bicycle-floor-pump-wheeze.mp3` | 2.5s | pump, bicycle, air, wheeze, inflate, squeak, balloon |
 | sfx | foley | `sfx/foley/book-close-soft.mp3` | 1.5s | book, close, hardcover, thump, soft, library |
 | sfx | foley | `sfx/foley/boots-on-stone-footsteps.mp3` | 2.0s | footsteps, boots, stone, walking, castle, guard |
 | sfx | foley | `sfx/foley/bow-arrow-release-thwip.mp3` | 1.5s | bow, arrow, release, twang, whoosh, thwip, archery |
@@ -308,6 +312,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/crowd-cheer-joyful.mp3` | 6.0s | crowd, cheer, applause, joy, celebration, outdoor |
 | sfx | foley | `sfx/foley/desk-drawer-close-key-lock.mp3` | 2.5s | drawer, desk, wood, close, key, lock, click |
 | sfx | foley | `sfx/foley/dominoes-toppling-chain.mp3` | 4.0s | dominoes, toppling, chain-reaction, clicks, cascade, wood |
+| sfx | foley | `sfx/foley/door-knock-wooden-three.mp3` | 2.0s | door, knock, wooden, apartment, three-knocks |
 | sfx | foley | `sfx/foley/door-pound-fist.mp3` | 3.0s | door, knock, pounding, fist, urgent, banging |
 | sfx | foley | `sfx/foley/duct-tape-rip.mp3` | 1.5s | duct-tape, tape, rip, tear, strip, quick |
 | sfx | foley | `sfx/foley/electric-kettle-boil-click.mp3` | 4.0s | kettle, electric, boil, click, kitchen, domestic, tea |
@@ -373,6 +378,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/small-silver-bell-single-ring.mp3` | 3.0s | bell, small, silver, hand-bell, ring, single, clear, reward |
 | sfx | foley | `sfx/foley/soda-bottle-pop-fizz.mp3` | 2.0s | soda, bottle, cap, pop, open, fizz, carbonated, drink, cola |
 | sfx | foley | `sfx/foley/soda-pour-fizz-ice.mp3` | 3.0s | soda, pour, fizz, bubbles, ice, glass, drink, cola, carbonated |
+| sfx | foley | `sfx/foley/stage-curtain-swish-open.mp3` | 1.5s | curtain, theatre, stage, swish, velvet, fabric, reveal, open |
 | sfx | foley | `sfx/foley/steel-door-creak-open.mp3` | 4.0s | metal, door, creak, open, groan, bunker, steel |
 | sfx | foley | `sfx/foley/steel-door-wheel-turn.mp3` | 3.0s | metal, door, wheel, bunker, ratchet, grind |
 | sfx | foley | `sfx/foley/stomach-growl.mp3` | 2.0s | stomach, growl, hungry, rumble, comedic, belly |
@@ -390,6 +396,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/cardboard-boxes-tumble-crash.mp3` | 2.3s | cardboard, boxes, tumble, crash, pile, fall, clutter, door-burst |
 | sfx | impacts | `sfx/impacts/castle-door-battering-boom.mp3` | 3.0s | door, castle, battering-ram, boom, wood, creak, siege, medieval |
 | sfx | impacts | `sfx/impacts/dart-hit-cork-thunk.mp3` | 1.2s | dart, thunk, target, cork, hit |
+| sfx | impacts | `sfx/impacts/deep-ship-hull-groan.mp3` | 5.0s | ship, hull, groan, metal, steel, creak, stress, low, deep |
 | sfx | impacts | `sfx/impacts/digital-pixel-shatter.mp3` | 1.5s | shatter, pixel, digital, glass, crystalline, particles, sparkle, disintegrate, sci-fi, ui |
 | sfx | impacts | `sfx/impacts/distant-single-gunshot.mp3` | 2.5s | gunshot, distant, single, echo, rural |
 | sfx | impacts | `sfx/impacts/epic-choir-orchestra-hit.mp3` | 3.5s | choir, orchestra, epic, hit, impact, sub-boom, trailer, finale, number-one |
@@ -424,6 +431,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | impacts | `sfx/impacts/vault-door-slam-bolts.mp3` | 5.0s | vault, door, blast-door, bunker, slam, bolts, metal, lock |
 | sfx | impacts | `sfx/impacts/wooden-hull-running-aground.mp3` | 4.0s | ship, hull, wood, grind, aground, crash, scrape |
 | sfx | impacts | `sfx/impacts/wooden-plank-snap-fall.mp3` | 2.5s | wood, plank, snap, crack, break, fall, bridge, chasm |
+| sfx | machines | `sfx/machines/angle-grinder-cutting-burst.mp3` | 4.0s | angle-grinder, disc-cutter, cutting, metal, glass, sparks, power-tool, heist |
 | sfx | machines | `sfx/machines/antique-time-clock-punch.mp3` | 2.0s | time-clock, punch, card, bell, office, factory, vintage |
 | sfx | machines | `sfx/machines/bunker-ventilation-hum.mp3` | 20.0s | ventilation, fan, hum, bunker, air, underground, loop, ambience |
 | sfx | machines | `sfx/machines/casino-slot-lever-reels-spin.mp3` | 3.0s | slot-machine, casino, lever, reels, spin, gambling, jackpot |
@@ -440,6 +448,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/gas-valve-hiss.mp3` | 3.0s | gas, valve, hiss, leak, pipe, steady |
 | sfx | machines | `sfx/machines/heavy-emergency-button-press.mp3` | 1.5s | button, press, emergency, clunk, mechanical, industrial, control-room, click |
 | sfx | machines | `sfx/machines/heavy-lever-clunk.mp3` | 2.0s | lever, clunk, lock, iron, mechanical, switch, heavy |
+| sfx | machines | `sfx/machines/high-voltage-transformer-hum.mp3` | 4.0s | electrical, hum, buzz, transformer, power-lines, grid, substation, drone |
 | sfx | machines | `sfx/machines/iron-portcullis-grinding-down.mp3` | 4.0s | portcullis, gate, iron, grinding, chains, castle, medieval |
 | sfx | machines | `sfx/machines/iron-ratchet-gear-single-click.mp3` | 1.0s | ratchet, gear, click, pawl, mechanical, iron, tick, escalation |
 | sfx | machines | `sfx/machines/light-bulb-flicker-off.mp3` | 2.5s | light, bulb, flicker, buzz, electrical, power-out |
@@ -459,6 +468,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | machines | `sfx/machines/steam-hiss-pipe-short.mp3` | 2.0s | steam, hiss, pipe, release, industrial |
 | sfx | machines | `sfx/machines/steel-cable-tension-creak.mp3` | 3.0s | cable, steel, creak, groan, metal, elevator, shaft, tension |
 | sfx | machines | `sfx/machines/textile-loom-machinery-clatter-loop.mp3` | 20.0s | loom, textile, factory, machinery, clatter, industrial, loop |
+| sfx | machines | `sfx/machines/thermal-receipt-printer-chatter.mp3` | 3.0s | receipt, printer, thermal, till, checkout, printing, chatter, shop |
 | sfx | machines | `sfx/machines/typewriter-line-bell.mp3` | 3.0s | typewriter, typing, keys, carriage-return, bell, vintage |
 | sfx | machines | `sfx/machines/vintage-switchboard-buzzer.mp3` | 3.0s | switchboard, telephone, buzzer, vintage, relay, click, electric |
 | sfx | machines | `sfx/machines/wooden-printing-press-platen-clank.mp3` | 2.0s | printing-press, wooden, clank, thud, platen, medieval, history, impact |
@@ -502,6 +512,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | transitions | `sfx/transitions/deep-swoosh-rumble.mp3` | 1.5s | deep, swoosh, rumble |
 | sfx | transitions | `sfx/transitions/digital-glitch-stutter.mp3` | 0.8s | digital, glitch, stutter |
 | sfx | transitions | `sfx/transitions/long-airy-whoosh-passby.mp3` | 1.4s | whoosh, swoosh, long, airy, pass-by, smooth, transition, clean |
+| sfx | transitions | `sfx/transitions/minimal-digital-logo-sting.mp3` | 3.0s | logo, sting, intro, digital, synth, shimmer, documentary, channel |
 | sfx | transitions | `sfx/transitions/soft-ui-swipe.mp3` | 1.0s | swipe, whoosh, soft, ui, minimal, transition |
 | sfx | transitions | `sfx/transitions/storybook-page-turn-sparkle.mp3` | 1.5s | page, turn, flip, paper, storybook, sparkle, magic, shimmer, transition, fairy-tale |
 | sfx | transitions | `sfx/transitions/time-warp-whoosh.mp3` | 2.5s | time-travel, warp, whoosh, sci-fi, reverse, impact |
@@ -525,6 +536,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui | `sfx/ui/smart-speaker-wake-chime.mp3` | 1.5s | chime, smart-speaker, assistant, wake, bell, soft, device |
 | sfx | ui | `sfx/ui/soft-ding.mp3` | 1.0s | ding, notification, soft, bright, ui |
 | sfx | ui | `sfx/ui/soft-ui-tap.mp3` | 0.5s | tap, click, soft, ui, minimal |
+| sfx | ui | `sfx/ui/sonar-ping-deep-single.mp3` | 5.0s | sonar, ping, submarine, underwater, deep, reverb, single |
 | sfx | ui | `sfx/ui/text-message-sent-swoosh.mp3` | 0.7s | text, message, sent, swoosh, whoosh, imessage, phone, ui, chat |
 | sfx | ui | `sfx/ui/tv-static-burst.mp3` | 1.5s | static, tv, crt, noise, hiss, broadcast |
 | sfx | ui | `sfx/ui/typewriter-single-key-tick.mp3` | 0.5s | typewriter, key, tick, typing, single, text, ui |
@@ -584,12 +596,15 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | vehicles | `sfx/vehicles/engine-sputter-out-of-fuel.mp3` | 3.0s | engine, sputter, cough, stall, out-of-gas, fuel, dying, car, comedic |
 | sfx | vehicles | `sfx/vehicles/f1-car-flyby-doppler.mp3` | 3.0s | formula-one, f1, race-car, engine, flyby, doppler, pass-by, fast |
 | sfx | vehicles | `sfx/vehicles/helicopter-rotor-hover-loop.mp3` | 8.0s | helicopter, rotor, hover, loop, military, night |
+| sfx | vehicles | `sfx/vehicles/high-speed-train-pass-by.mp3` | 6.0s | train, high-speed, rail, pass-by, doppler, wind, electric |
+| sfx | vehicles | `sfx/vehicles/jet-engine-spool-down.mp3` | 6.0s | jet, engine, turbine, spool-down, whine, falling, aviation, power-loss |
 | sfx | vehicles | `sfx/vehicles/jet-takeoff-roar.mp3` | 7.0s | jet, plane, takeoff, engine, roar, military, cargo |
 | sfx | vehicles | `sfx/vehicles/patrol-car-engine-acceleration-road.mp3` | 8.0s | engine, police, car, acceleration, road-noise, pursuit, exterior, loop |
 | sfx | vehicles | `sfx/vehicles/prop-cargo-plane-takeoff.mp3` | 9.0s | plane, propeller, cargo, takeoff, flyby, aircraft, engine |
 | sfx | vehicles | `sfx/vehicles/propeller-plane-flyby.mp3` | 6.0s | plane, propeller, vintage, aircraft, flyby, overhead |
 | sfx | vehicles | `sfx/vehicles/quadcopter-drone-hover.mp3` | 6.0s | quadcopter, drone, hover |
 | sfx | vehicles | `sfx/vehicles/rocket-launch-roar.mp3` | 4.0s | rocket, launch, ignition, blast-off, roar, rumble, space, cartoon |
+| sfx | vehicles | `sfx/vehicles/scooter-start-ride-away.mp3` | 5.0s | scooter, moped, motorbike, start, accelerate, ride-away, getaway |
 | sfx | vehicles | `sfx/vehicles/ship-horn.mp3` | 4.0s | ship, horn, foghorn, steamship, harbour, low |
 | sfx | vehicles | `sfx/vehicles/spike-strip-tire-pop.mp3` | 2.0s | spike-strip, stop-sticks, tire, pop, hiss, pursuit |
 | sfx | vehicles | `sfx/vehicles/straight-pipe-exhaust-rev-backfire.mp3` | 4.0s | exhaust, muffler, rev, v8, rumble, backfire, pops, loud, car |
