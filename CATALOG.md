@@ -258,6 +258,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | creatures | `sfx/creatures/cow-moo-single.mp3` | 2.5s | cow, moo, farm, animal |
 | sfx | creatures | `sfx/creatures/creature-echolocation-clicks.mp3` | 3.0s | creature, clicks, echolocation, monster, blind, horror, throat |
 | sfx | creatures | `sfx/creatures/crow-caw-distant.mp3` | 2.5s | crow, caw, bird, distant, morning |
+| sfx | creatures | `sfx/creatures/duck-flock-takeoff-wings.mp3` | 4.0s | ducks, flock, birds, wings, flapping, takeoff, water, wetland, outdoor |
 | sfx | creatures | `sfx/creatures/fox-snarl-snap.mp3` | 1.5s | fox, snarl, growl, bite, snap, predator |
 | sfx | creatures | `sfx/creatures/goat-bleat.mp3` | 1.5s | goat, bleat, farm, animal, comedic |
 | sfx | creatures | `sfx/creatures/goose-panicked-honk.mp3` | 1.5s | goose, honk, bird, panic, farm, cartoon |
@@ -580,6 +581,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui-cartoon | `sfx/ui-cartoon/target-lock-beeps.mp3` | 1.5s | ui, beep, target, lock-on, hud, electronic, confirm |
 | sfx | ui-cartoon | `sfx/ui-cartoon/thermal-camera-zoom.mp3` | 1.5s | thermal, camera, zoom, servo, whir, chirp, ui, hud, infrared |
 | sfx | ui-cartoon | `sfx/ui-cartoon/victory-win-sting-brass.mp3` | 2.0s | win, victory, sting, brass, fanfare, success, game-show |
+| sfx | vehicles | `sfx/vehicles/airliner-approach-flyover.mp3` | 7.0s | airliner, jet, turbofan, approach, flyover, doppler, aviation, outdoor, distant |
 | sfx | vehicles | `sfx/vehicles/bicycle-bell.mp3` | 1.0s | bicycle, bike, bell, ring, cheerful |
 | sfx | vehicles | `sfx/vehicles/box-truck-rollover-side-slam.mp3` | 4.0s | truck, rollover, crash, metal, crunch, scrape, slide, debris |
 | sfx | vehicles | `sfx/vehicles/car-alarm-siren-burst.mp3` | 2.5s | car, alarm, siren, whoop, wail, comedic |
