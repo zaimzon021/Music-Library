@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -15140,6 +15140,58 @@
       "added": "2026-11-28",
       "used_in": [
         "Mapping the Titan Submersible Implosion; Mapping the Bondi Beach Attack, One Year On"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/airliner-approach-flyover",
+      "type": "sfx",
+      "file": "sfx/vehicles/airliner-approach-flyover.mp3",
+      "category": "vehicles",
+      "tags": [
+        "airliner",
+        "jet",
+        "turbofan",
+        "approach",
+        "flyover",
+        "doppler",
+        "aviation",
+        "outdoor",
+        "distant"
+      ],
+      "duration_s": 7.0,
+      "prompt": "distant passenger airliner flyover on final approach, high-bypass turbofan hum passing overhead, smooth doppler, outdoors, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped",
+      "added": "2026-11-30",
+      "used_in": [
+        "mapped day30 Jeju Air"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/duck-flock-takeoff-wings",
+      "type": "sfx",
+      "file": "sfx/creatures/duck-flock-takeoff-wings.mp3",
+      "category": "creatures",
+      "tags": [
+        "ducks",
+        "flock",
+        "birds",
+        "wings",
+        "flapping",
+        "takeoff",
+        "water",
+        "wetland",
+        "outdoor"
+      ],
+      "duration_s": 4.0,
+      "prompt": "flock of ducks taking off from water, many wings flapping, outdoors, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped",
+      "added": "2026-11-30",
+      "used_in": [
+        "mapped day30 Jeju Air"
       ],
       "notes": ""
     }
