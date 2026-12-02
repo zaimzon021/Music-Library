@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -15194,6 +15194,63 @@
         "mapped day30 Jeju Air"
       ],
       "notes": ""
+    },
+    {
+      "id": "music/synth-retro/miami-cops-80s-retrowave-pixabay",
+      "type": "music",
+      "file": "music/synth-retro/miami-cops-80s-retrowave-pixabay.mp3",
+      "category": "synth-retro",
+      "tags": [
+        "synthwave",
+        "retrowave",
+        "80s",
+        "miami",
+        "vice-city",
+        "gta",
+        "driving",
+        "energetic",
+        "action",
+        "instrumental"
+      ],
+      "duration_s": 139.1,
+      "prompt": "NOT GENERATED. Downloaded from Pixabay: 'Miami Cops (80s retrowave music) - without sounds' by Luis_Humanoide, https://pixabay.com/music/synthwave-miami-cops-80s-retrowave-music-without-sounds-296632/ . Pixabay Content License (free, no attribution required; credit appreciated). Not Content ID registered per Pixabay page (Dec 2 2026); artist says no AI used.",
+      "generator": "Pixabay (Luis_Humanoide, human-made)",
+      "added_by": "GTA comparison Shorts",
+      "added": "2026-12-02",
+      "used_in": [
+        "gta_jets_short_v2"
+      ],
+      "notes": "~112 BPM driving 80s retrowave, full beat from ~9.7s; GTA/Vice City comparison-channel style bed",
+      "energy": "high",
+      "instrumental": true
+    },
+    {
+      "id": "music/synth-retro/epic-synthwave-combat-pixabay",
+      "type": "music",
+      "file": "music/synth-retro/epic-synthwave-combat-pixabay.mp3",
+      "category": "synth-retro",
+      "tags": [
+        "synthwave",
+        "epic",
+        "combat",
+        "drop",
+        "build",
+        "cyberpunk",
+        "action",
+        "energetic",
+        "instrumental"
+      ],
+      "duration_s": 108.7,
+      "prompt": "NOT GENERATED. Downloaded from Pixabay: 'Epic Synthwave Combat Music' by NickPanek, https://pixabay.com/music/synthwave-epic-synthwave-combat-music-253078/ . Pixabay Content License. Page labelled 'AI generated'; author states he does not Content ID anything.",
+      "generator": "Pixabay (NickPanek, AI-assisted)",
+      "added_by": "GTA comparison Shorts",
+      "added": "2026-12-02",
+      "used_in": [
+        "gta_jets_short_v2"
+      ],
+      "notes": "~172 BPM feel; break at 43.25-44.5s then big drop at ~44.65s (good for a reveal)",
+      "energy": "high",
+      "instrumental": true
     }
   ]
 }

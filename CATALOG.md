@@ -168,6 +168,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | retro-japanese | `music/retro-japanese/hero-vs-monster-showdown-b.mp3` | 179.0s | retro, japanese, hero, showdown, brass, fast-drums, triumphant |
 | music | synth-retro | `music/synth-retro/chiptune-arcade-chaos-comedy-a.mp3` | 123.6s | chiptune, 8-bit, arcade, retro, video-game, comedic, chaotic, fast, playful, panic |
 | music | synth-retro | `music/synth-retro/chiptune-arcade-chaos-comedy-b.mp3` | 156.4s | chiptune, 8-bit, arcade, retro, video-game, comedic, chaotic, fast, playful, panic |
+| music | synth-retro | `music/synth-retro/epic-synthwave-combat-pixabay.mp3` | 108.7s | synthwave, epic, combat, drop, build, cyberpunk, action, energetic, instrumental |
+| music | synth-retro | `music/synth-retro/miami-cops-80s-retrowave-pixabay.mp3` | 139.1s | synthwave, retrowave, 80s, miami, vice-city, gta, driving, energetic, action, instrumental |
 | music | synth-retro | `music/synth-retro/optimistic-night-drive-synthwave-a.mp3` | 229.9s | synthwave, retro, night-drive, neon, optimistic, tech, startup, arpeggio, driving, instrumental |
 | music | synth-retro | `music/synth-retro/optimistic-night-drive-synthwave-b.mp3` | 219.7s | synthwave, retro, night-drive, neon, optimistic, tech, startup, arpeggio, driving, instrumental |
 | music | synth-retro | `music/synth-retro/psychedelic-70s-sludge-a.mp3` | 219.8s | psychedelic, 1970s, synth, eerie, weird, dark |
