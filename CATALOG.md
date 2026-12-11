@@ -166,6 +166,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | retro-japanese | `music/retro-japanese/1960s-monster-march-b.mp3` | 146.3s | retro, japanese, march, brass, playful, heroic, triumphant |
 | music | retro-japanese | `music/retro-japanese/hero-vs-monster-showdown-a.mp3` | 184.8s | retro, japanese, hero, showdown, brass, fast-drums, triumphant |
 | music | retro-japanese | `music/retro-japanese/hero-vs-monster-showdown-b.mp3` | 179.0s | retro, japanese, hero, showdown, brass, fast-drums, triumphant |
+| music | space-cosmic | `music/space-cosmic/cosmic-documentary-drone-bed-a.mp3` | 222.9s | space, cosmic, ambient, drone, synth-pads, piano, mystery, wonder, documentary, narration-bed, science |
+| music | space-cosmic | `music/space-cosmic/cosmic-documentary-drone-bed-b.mp3` | 223.7s | space, cosmic, ambient, drone, synth-pads, piano, mystery, wonder, documentary, narration-bed, science |
 | music | synth-retro | `music/synth-retro/chiptune-arcade-chaos-comedy-a.mp3` | 123.6s | chiptune, 8-bit, arcade, retro, video-game, comedic, chaotic, fast, playful, panic |
 | music | synth-retro | `music/synth-retro/chiptune-arcade-chaos-comedy-b.mp3` | 156.4s | chiptune, 8-bit, arcade, retro, video-game, comedic, chaotic, fast, playful, panic |
 | music | synth-retro | `music/synth-retro/epic-synthwave-combat-pixabay.mp3` | 108.7s | synthwave, epic, combat, drop, build, cyberpunk, action, energetic, instrumental |

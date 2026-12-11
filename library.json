@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-11",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -15273,6 +15273,66 @@
       "added": "2026-11-28",
       "used_in": [],
       "notes": ""
+    },
+    {
+      "id": "music/space-cosmic/cosmic-documentary-drone-bed-a",
+      "type": "music",
+      "file": "music/space-cosmic/cosmic-documentary-drone-bed-a.mp3",
+      "category": "space-cosmic",
+      "tags": [
+        "space",
+        "cosmic",
+        "ambient",
+        "drone",
+        "synth-pads",
+        "piano",
+        "mystery",
+        "wonder",
+        "documentary",
+        "narration-bed",
+        "science"
+      ],
+      "duration_s": 222.9,
+      "prompt": "slow dark ambient space documentary score, deep cosmic drones, soft evolving synth pads, distant sparse piano notes, subtle shimmering textures, quiet sense of wonder and mystery, gentle build to an awe-inspiring swell then calm, instrumental, narration bed",
+      "generator": "suno-via-ai33",
+      "added_by": "Proof-style space doc (Hark)",
+      "added": "2026-12-11",
+      "used_in": [
+        "New Horizons proof"
+      ],
+      "notes": "",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "music/space-cosmic/cosmic-documentary-drone-bed-b",
+      "type": "music",
+      "file": "music/space-cosmic/cosmic-documentary-drone-bed-b.mp3",
+      "category": "space-cosmic",
+      "tags": [
+        "space",
+        "cosmic",
+        "ambient",
+        "drone",
+        "synth-pads",
+        "piano",
+        "mystery",
+        "wonder",
+        "documentary",
+        "narration-bed",
+        "science"
+      ],
+      "duration_s": 223.7,
+      "prompt": "slow dark ambient space documentary score, deep cosmic drones, soft evolving synth pads, distant sparse piano notes, subtle shimmering textures, quiet sense of wonder and mystery, gentle build to an awe-inspiring swell then calm, instrumental, narration bed",
+      "generator": "suno-via-ai33",
+      "added_by": "Proof-style space doc (Hark)",
+      "added": "2026-12-11",
+      "used_in": [
+        "New Horizons proof"
+      ],
+      "notes": "",
+      "energy": "low",
+      "instrumental": true
     }
   ]
 }
