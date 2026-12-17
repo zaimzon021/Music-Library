@@ -266,6 +266,8 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | creatures | `sfx/creatures/fox-snarl-snap.mp3` | 1.5s | fox, snarl, growl, bite, snap, predator |
 | sfx | creatures | `sfx/creatures/goat-bleat.mp3` | 1.5s | goat, bleat, farm, animal, comedic |
 | sfx | creatures | `sfx/creatures/goose-panicked-honk.mp3` | 1.5s | goose, honk, bird, panic, farm, cartoon |
+| sfx | creatures | `sfx/creatures/gorilla-chest-beat-real.mp3` | 1.5s | gorilla, silverback, chest-beat, drumming, real, field-recording, wildlife, ape, cc-by |
+| sfx | creatures | `sfx/creatures/grizzly-bear-roar-real.mp3` | 3.3s | bear, grizzly, roar, growl, real, field-recording, wildlife, predator, public-domain |
 | sfx | creatures | `sfx/creatures/humpback-whale-call.mp3` | 5.0s | whale, humpback, whale-song, call, moan, underwater, ocean |
 | sfx | creatures | `sfx/creatures/pig-oink-grunt.mp3` | 2.5s | pig, oink, grunt, farm, animal, comedic |
 | sfx | creatures | `sfx/creatures/pigeon-wings-takeoff-coo.mp3` | 2.0s | pigeon, dove, bird, wings, flapping, takeoff, coo |

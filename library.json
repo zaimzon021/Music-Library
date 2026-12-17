@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -15333,6 +15333,58 @@
       "notes": "",
       "energy": "low",
       "instrumental": true
+    },
+    {
+      "id": "sfx/creatures/grizzly-bear-roar-real",
+      "type": "sfx",
+      "file": "sfx/creatures/grizzly-bear-roar-real.mp3",
+      "category": "creatures",
+      "tags": [
+        "bear",
+        "grizzly",
+        "roar",
+        "growl",
+        "real",
+        "field-recording",
+        "wildlife",
+        "predator",
+        "public-domain"
+      ],
+      "duration_s": 3.3,
+      "prompt": "Real grizzly bear roar (field recording, not generated). Source: Yellowstone sound library - Grizzly Bears Roar - 001, NPS & MSU Acoustic Atlas / Jennifer Jerrett, public domain, https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Grizzly_Bears_Roar_-_001.mp3 ; trimmed 1.5-4.8 s, fades, loudnorm -16 LUFS",
+      "generator": "Field recording (NPS, public domain) via Wikimedia Commons",
+      "added_by": "animal-niche (Gorilla vs Bear)",
+      "added": "2026-12-17",
+      "used_in": [
+        "animal-niche Gorilla vs Bear"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/gorilla-chest-beat-real",
+      "type": "sfx",
+      "file": "sfx/creatures/gorilla-chest-beat-real.mp3",
+      "category": "creatures",
+      "tags": [
+        "gorilla",
+        "silverback",
+        "chest-beat",
+        "drumming",
+        "real",
+        "field-recording",
+        "wildlife",
+        "ape",
+        "cc-by"
+      ],
+      "duration_s": 1.5,
+      "prompt": "Real silverback gorilla chest beat (field recording, not generated). Source: 'Dominant Silverback Musilikale Displays', Dian Fossey Gorilla Fund (video James Munyawera), YouTube CC BY, https://www.youtube.com/watch?v=dW6SpmtMS20 ; audio 6.35-7.8 s, highpass 50 Hz, fades, loudnorm -16 LUFS. CC BY: credit Dian Fossey Gorilla Fund when used.",
+      "generator": "Field recording (Dian Fossey Gorilla Fund, CC BY) from YouTube",
+      "added_by": "animal-niche (Gorilla vs Bear)",
+      "added": "2026-12-17",
+      "used_in": [
+        "animal-niche Gorilla vs Bear"
+      ],
+      "notes": ""
     }
   ]
 }
