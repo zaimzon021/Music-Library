@@ -166,8 +166,12 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | music | retro-japanese | `music/retro-japanese/1960s-monster-march-b.mp3` | 146.3s | retro, japanese, march, brass, playful, heroic, triumphant |
 | music | retro-japanese | `music/retro-japanese/hero-vs-monster-showdown-a.mp3` | 184.8s | retro, japanese, hero, showdown, brass, fast-drums, triumphant |
 | music | retro-japanese | `music/retro-japanese/hero-vs-monster-showdown-b.mp3` | 179.0s | retro, japanese, hero, showdown, brass, fast-drums, triumphant |
+| music | space-cosmic | `music/space-cosmic/cosmic-documentary-drone-bed-a.mp3` | 222.9s | space, cosmic, ambient, drone, synth-pads, piano, mystery, wonder, documentary, narration-bed, science |
+| music | space-cosmic | `music/space-cosmic/cosmic-documentary-drone-bed-b.mp3` | 223.7s | space, cosmic, ambient, drone, synth-pads, piano, mystery, wonder, documentary, narration-bed, science |
 | music | synth-retro | `music/synth-retro/chiptune-arcade-chaos-comedy-a.mp3` | 123.6s | chiptune, 8-bit, arcade, retro, video-game, comedic, chaotic, fast, playful, panic |
 | music | synth-retro | `music/synth-retro/chiptune-arcade-chaos-comedy-b.mp3` | 156.4s | chiptune, 8-bit, arcade, retro, video-game, comedic, chaotic, fast, playful, panic |
+| music | synth-retro | `music/synth-retro/epic-synthwave-combat-pixabay.mp3` | 108.7s | synthwave, epic, combat, drop, build, cyberpunk, action, energetic, instrumental |
+| music | synth-retro | `music/synth-retro/miami-cops-80s-retrowave-pixabay.mp3` | 139.1s | synthwave, retrowave, 80s, miami, vice-city, gta, driving, energetic, action, instrumental |
 | music | synth-retro | `music/synth-retro/optimistic-night-drive-synthwave-a.mp3` | 229.9s | synthwave, retro, night-drive, neon, optimistic, tech, startup, arpeggio, driving, instrumental |
 | music | synth-retro | `music/synth-retro/optimistic-night-drive-synthwave-b.mp3` | 219.7s | synthwave, retro, night-drive, neon, optimistic, tech, startup, arpeggio, driving, instrumental |
 | music | synth-retro | `music/synth-retro/psychedelic-70s-sludge-a.mp3` | 219.8s | psychedelic, 1970s, synth, eerie, weird, dark |
@@ -258,9 +262,12 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | creatures | `sfx/creatures/cow-moo-single.mp3` | 2.5s | cow, moo, farm, animal |
 | sfx | creatures | `sfx/creatures/creature-echolocation-clicks.mp3` | 3.0s | creature, clicks, echolocation, monster, blind, horror, throat |
 | sfx | creatures | `sfx/creatures/crow-caw-distant.mp3` | 2.5s | crow, caw, bird, distant, morning |
+| sfx | creatures | `sfx/creatures/duck-flock-takeoff-wings.mp3` | 4.0s | ducks, flock, birds, wings, flapping, takeoff, water, wetland, outdoor |
 | sfx | creatures | `sfx/creatures/fox-snarl-snap.mp3` | 1.5s | fox, snarl, growl, bite, snap, predator |
 | sfx | creatures | `sfx/creatures/goat-bleat.mp3` | 1.5s | goat, bleat, farm, animal, comedic |
 | sfx | creatures | `sfx/creatures/goose-panicked-honk.mp3` | 1.5s | goose, honk, bird, panic, farm, cartoon |
+| sfx | creatures | `sfx/creatures/gorilla-chest-beat-real.mp3` | 1.5s | gorilla, silverback, chest-beat, drumming, real, field-recording, wildlife, ape, cc-by |
+| sfx | creatures | `sfx/creatures/grizzly-bear-roar-real.mp3` | 3.3s | bear, grizzly, roar, growl, real, field-recording, wildlife, predator, public-domain |
 | sfx | creatures | `sfx/creatures/humpback-whale-call.mp3` | 5.0s | whale, humpback, whale-song, call, moan, underwater, ocean |
 | sfx | creatures | `sfx/creatures/pig-oink-grunt.mp3` | 2.5s | pig, oink, grunt, farm, animal, comedic |
 | sfx | creatures | `sfx/creatures/pigeon-wings-takeoff-coo.mp3` | 2.0s | pigeon, dove, bird, wings, flapping, takeoff, coo |
@@ -308,6 +315,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | foley | `sfx/foley/chalk-mark-scrape.mp3` | 1.0s | chalk, scrape, mark, line |
 | sfx | foley | `sfx/foley/chocolate-bar-snap.mp3` | 1.0s | chocolate, snap, crack, break, candy, crisp, food |
 | sfx | foley | `sfx/foley/church-bell-distant-medieval.mp3` | 5.0s | bell, church, medieval, distant, village |
+| sfx | foley | `sfx/foley/clown-bulb-horn-squeak.mp3` | 2.0s | clown, horn, bulb-horn, squeak, honk, circus, comedic |
 | sfx | foley | `sfx/foley/costume-fabric-rip.mp3` | 0.8s | fabric, rip, tear, cloth, costume, quick |
 | sfx | foley | `sfx/foley/crowd-cheer-joyful.mp3` | 6.0s | crowd, cheer, applause, joy, celebration, outdoor |
 | sfx | foley | `sfx/foley/desk-drawer-close-key-lock.mp3` | 2.5s | drawer, desk, wood, close, key, lock, click |
@@ -582,6 +590,7 @@ Auto-generated from `library.json`. Regenerate with `python3 tools/catalog.py`.
 | sfx | ui-cartoon | `sfx/ui-cartoon/target-lock-beeps.mp3` | 1.5s | ui, beep, target, lock-on, hud, electronic, confirm |
 | sfx | ui-cartoon | `sfx/ui-cartoon/thermal-camera-zoom.mp3` | 1.5s | thermal, camera, zoom, servo, whir, chirp, ui, hud, infrared |
 | sfx | ui-cartoon | `sfx/ui-cartoon/victory-win-sting-brass.mp3` | 2.0s | win, victory, sting, brass, fanfare, success, game-show |
+| sfx | vehicles | `sfx/vehicles/airliner-approach-flyover.mp3` | 7.0s | airliner, jet, turbofan, approach, flyover, doppler, aviation, outdoor, distant |
 | sfx | vehicles | `sfx/vehicles/bicycle-bell.mp3` | 1.0s | bicycle, bike, bell, ring, cheerful |
 | sfx | vehicles | `sfx/vehicles/box-truck-rollover-side-slam.mp3` | 4.0s | truck, rollover, crash, metal, crunch, scrape, slide, debris |
 | sfx | vehicles | `sfx/vehicles/car-alarm-siren-burst.mp3` | 2.5s | car, alarm, siren, whoop, wail, comedic |

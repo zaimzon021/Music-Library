@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "music/epic-cinematic/kaiju-trailer-taiko-brass-a",
@@ -15140,6 +15140,249 @@
       "added": "2026-11-28",
       "used_in": [
         "Mapping the Titan Submersible Implosion; Mapping the Bondi Beach Attack, One Year On"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/vehicles/airliner-approach-flyover",
+      "type": "sfx",
+      "file": "sfx/vehicles/airliner-approach-flyover.mp3",
+      "category": "vehicles",
+      "tags": [
+        "airliner",
+        "jet",
+        "turbofan",
+        "approach",
+        "flyover",
+        "doppler",
+        "aviation",
+        "outdoor",
+        "distant"
+      ],
+      "duration_s": 7.0,
+      "prompt": "distant passenger airliner flyover on final approach, high-bypass turbofan hum passing overhead, smooth doppler, outdoors, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped",
+      "added": "2026-11-30",
+      "used_in": [
+        "mapped day30 Jeju Air"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/duck-flock-takeoff-wings",
+      "type": "sfx",
+      "file": "sfx/creatures/duck-flock-takeoff-wings.mp3",
+      "category": "creatures",
+      "tags": [
+        "ducks",
+        "flock",
+        "birds",
+        "wings",
+        "flapping",
+        "takeoff",
+        "water",
+        "wetland",
+        "outdoor"
+      ],
+      "duration_s": 4.0,
+      "prompt": "flock of ducks taking off from water, many wings flapping, outdoors, no music",
+      "generator": "ElevenLabs SFX v3 via AI33",
+      "added_by": "mapped",
+      "added": "2026-11-30",
+      "used_in": [
+        "mapped day30 Jeju Air"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "music/synth-retro/miami-cops-80s-retrowave-pixabay",
+      "type": "music",
+      "file": "music/synth-retro/miami-cops-80s-retrowave-pixabay.mp3",
+      "category": "synth-retro",
+      "tags": [
+        "synthwave",
+        "retrowave",
+        "80s",
+        "miami",
+        "vice-city",
+        "gta",
+        "driving",
+        "energetic",
+        "action",
+        "instrumental"
+      ],
+      "duration_s": 139.1,
+      "prompt": "NOT GENERATED. Downloaded from Pixabay: 'Miami Cops (80s retrowave music) - without sounds' by Luis_Humanoide, https://pixabay.com/music/synthwave-miami-cops-80s-retrowave-music-without-sounds-296632/ . Pixabay Content License (free, no attribution required; credit appreciated). Not Content ID registered per Pixabay page (Dec 2 2026); artist says no AI used.",
+      "generator": "Pixabay (Luis_Humanoide, human-made)",
+      "added_by": "GTA comparison Shorts",
+      "added": "2026-12-02",
+      "used_in": [
+        "gta_jets_short_v2"
+      ],
+      "notes": "~112 BPM driving 80s retrowave, full beat from ~9.7s; GTA/Vice City comparison-channel style bed",
+      "energy": "high",
+      "instrumental": true
+    },
+    {
+      "id": "music/synth-retro/epic-synthwave-combat-pixabay",
+      "type": "music",
+      "file": "music/synth-retro/epic-synthwave-combat-pixabay.mp3",
+      "category": "synth-retro",
+      "tags": [
+        "synthwave",
+        "epic",
+        "combat",
+        "drop",
+        "build",
+        "cyberpunk",
+        "action",
+        "energetic",
+        "instrumental"
+      ],
+      "duration_s": 108.7,
+      "prompt": "NOT GENERATED. Downloaded from Pixabay: 'Epic Synthwave Combat Music' by NickPanek, https://pixabay.com/music/synthwave-epic-synthwave-combat-music-253078/ . Pixabay Content License. Page labelled 'AI generated'; author states he does not Content ID anything.",
+      "generator": "Pixabay (NickPanek, AI-assisted)",
+      "added_by": "GTA comparison Shorts",
+      "added": "2026-12-02",
+      "used_in": [
+        "gta_jets_short_v2"
+      ],
+      "notes": "~172 BPM feel; break at 43.25-44.5s then big drop at ~44.65s (good for a reveal)",
+      "energy": "high",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/foley/clown-bulb-horn-squeak",
+      "type": "sfx",
+      "file": "sfx/foley/clown-bulb-horn-squeak.mp3",
+      "category": "foley",
+      "tags": [
+        "clown",
+        "horn",
+        "bulb-horn",
+        "squeak",
+        "honk",
+        "circus",
+        "comedic"
+      ],
+      "duration_s": 2.0,
+      "prompt": "squeaky clown bicycle bulb horn, two honks, circus, clean single sound",
+      "generator": "elevenlabs-sfx-v3",
+      "added_by": "Actually Scared Me (horror channel)",
+      "added": "2026-11-28",
+      "used_in": [],
+      "notes": ""
+    },
+    {
+      "id": "music/space-cosmic/cosmic-documentary-drone-bed-a",
+      "type": "music",
+      "file": "music/space-cosmic/cosmic-documentary-drone-bed-a.mp3",
+      "category": "space-cosmic",
+      "tags": [
+        "space",
+        "cosmic",
+        "ambient",
+        "drone",
+        "synth-pads",
+        "piano",
+        "mystery",
+        "wonder",
+        "documentary",
+        "narration-bed",
+        "science"
+      ],
+      "duration_s": 222.9,
+      "prompt": "slow dark ambient space documentary score, deep cosmic drones, soft evolving synth pads, distant sparse piano notes, subtle shimmering textures, quiet sense of wonder and mystery, gentle build to an awe-inspiring swell then calm, instrumental, narration bed",
+      "generator": "suno-via-ai33",
+      "added_by": "Proof-style space doc (Hark)",
+      "added": "2026-12-11",
+      "used_in": [
+        "New Horizons proof"
+      ],
+      "notes": "",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "music/space-cosmic/cosmic-documentary-drone-bed-b",
+      "type": "music",
+      "file": "music/space-cosmic/cosmic-documentary-drone-bed-b.mp3",
+      "category": "space-cosmic",
+      "tags": [
+        "space",
+        "cosmic",
+        "ambient",
+        "drone",
+        "synth-pads",
+        "piano",
+        "mystery",
+        "wonder",
+        "documentary",
+        "narration-bed",
+        "science"
+      ],
+      "duration_s": 223.7,
+      "prompt": "slow dark ambient space documentary score, deep cosmic drones, soft evolving synth pads, distant sparse piano notes, subtle shimmering textures, quiet sense of wonder and mystery, gentle build to an awe-inspiring swell then calm, instrumental, narration bed",
+      "generator": "suno-via-ai33",
+      "added_by": "Proof-style space doc (Hark)",
+      "added": "2026-12-11",
+      "used_in": [
+        "New Horizons proof"
+      ],
+      "notes": "",
+      "energy": "low",
+      "instrumental": true
+    },
+    {
+      "id": "sfx/creatures/grizzly-bear-roar-real",
+      "type": "sfx",
+      "file": "sfx/creatures/grizzly-bear-roar-real.mp3",
+      "category": "creatures",
+      "tags": [
+        "bear",
+        "grizzly",
+        "roar",
+        "growl",
+        "real",
+        "field-recording",
+        "wildlife",
+        "predator",
+        "public-domain"
+      ],
+      "duration_s": 3.3,
+      "prompt": "Real grizzly bear roar (field recording, not generated). Source: Yellowstone sound library - Grizzly Bears Roar - 001, NPS & MSU Acoustic Atlas / Jennifer Jerrett, public domain, https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_Grizzly_Bears_Roar_-_001.mp3 ; trimmed 1.5-4.8 s, fades, loudnorm -16 LUFS",
+      "generator": "Field recording (NPS, public domain) via Wikimedia Commons",
+      "added_by": "animal-niche (Gorilla vs Bear)",
+      "added": "2026-12-17",
+      "used_in": [
+        "animal-niche Gorilla vs Bear"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sfx/creatures/gorilla-chest-beat-real",
+      "type": "sfx",
+      "file": "sfx/creatures/gorilla-chest-beat-real.mp3",
+      "category": "creatures",
+      "tags": [
+        "gorilla",
+        "silverback",
+        "chest-beat",
+        "drumming",
+        "real",
+        "field-recording",
+        "wildlife",
+        "ape",
+        "cc-by"
+      ],
+      "duration_s": 1.5,
+      "prompt": "Real silverback gorilla chest beat (field recording, not generated). Source: 'Dominant Silverback Musilikale Displays', Dian Fossey Gorilla Fund (video James Munyawera), YouTube CC BY, https://www.youtube.com/watch?v=dW6SpmtMS20 ; audio 6.35-7.8 s, highpass 50 Hz, fades, loudnorm -16 LUFS. CC BY: credit Dian Fossey Gorilla Fund when used.",
+      "generator": "Field recording (Dian Fossey Gorilla Fund, CC BY) from YouTube",
+      "added_by": "animal-niche (Gorilla vs Bear)",
+      "added": "2026-12-17",
+      "used_in": [
+        "animal-niche Gorilla vs Bear"
       ],
       "notes": ""
     },
